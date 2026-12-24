@@ -3202,9 +3202,9 @@ void play_star_fanfare_and_flash_hud(s32 arg, u8 starNum) {
 void render_course_complete_lvl_info_and_hud_str(void) {
 #if defined(VERSION_JP)
     u8 textSymStar[] = { GLYPH_STAR, GLYPH_SPACE };
-    u8 textCourse[] = { TEXT_COURSE };
-    u8 textCatch[] = { TEXT_CATCH };
-    u8 textClear[] = { TEXT_CLEAR };
+    INGAME_TEXT_COPY(textCourse, TEXT_COURSE);
+    INGAME_TEXT_COPY(textCatch, TEXT_CATCH);
+    INGAME_TEXT_COPY(textClear, TEXT_CLEAR);
 #elif defined(VERSION_EU)
     UNUSED u8 textCatch[] = { TEXT_CATCH }; // unused in EU
     u8 textSymStar[] = { GLYPH_STAR, GLYPH_SPACE };

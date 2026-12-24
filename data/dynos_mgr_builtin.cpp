@@ -1691,7 +1691,9 @@ static const DynosBuiltinFunction sDynosBuiltinFuncs[] = {
     define_builtin_function(bhv_bbh_tilting_trap_platform_loop, FUNCTION_BHV),
     define_builtin_function(bhv_haunted_bookshelf_loop, FUNCTION_BHV),
     define_builtin_function(bhv_merry_go_round_loop, FUNCTION_BHV),
+#ifndef VERSION_JP
     define_builtin_function(bhv_play_music_track_when_touched_loop, FUNCTION_BHV),
+#endif
     define_builtin_function(bhv_beta_bowser_anchor_loop, FUNCTION_BHV),
     define_builtin_function(bhv_static_checkered_platform_loop, FUNCTION_BHV),
     define_builtin_function(bhv_castle_floor_trap_init, FUNCTION_BHV),

@@ -254,7 +254,9 @@ DISPLAY_LIST(bowser_seg6_dl_0603B038)
 DISPLAY_LIST(bowser_seg6_dl_0603B208)
 DISPLAY_LIST(bowser_seg6_dl_0603B718)
 DISPLAY_LIST(bowser_seg6_dl_0603B8D0)
+#ifndef VERSION_JP
 DISPLAY_LIST(bowser_seg6_dl_0603B948)
+#endif
 DISPLAY_LIST(bowser_seg6_dl_0603BDF8)
 DISPLAY_LIST(bowser_seg6_dl_0603BEA0)
 DISPLAY_LIST(bowser_seg6_dl_0603BF48)
@@ -280,7 +282,9 @@ DISPLAY_LIST(bowser_seg6_dl_0603FFA8)
 DISPLAY_LIST(bowser_seg6_dl_06040180)
 DISPLAY_LIST(bowser_seg6_dl_060401F0)
 DISPLAY_LIST(bowser_seg6_dl_06040210)
+#ifndef VERSION_JP
 DISPLAY_LIST(bowser_seg6_dl_06040358)
+#endif
 DISPLAY_LIST(bowser_seg6_dl_06041A28)
 DISPLAY_LIST(bowser_seg6_dl_06041BA0)
 DISPLAY_LIST(bowser_seg6_dl_06041E48)
@@ -401,7 +405,9 @@ DISPLAY_LIST(castle_grounds_seg7_dl_0700C6E8)
 DISPLAY_LIST(castle_grounds_seg7_dl_0700C728)
 DISPLAY_LIST(castle_grounds_seg7_dl_0700C768)
 DISPLAY_LIST(castle_grounds_seg7_dl_0700EA58)
+#ifndef VERSION_JP
 DISPLAY_LIST(castle_grounds_seg7_us_dl_0700F2E8)
+#endif
 DISPLAY_LIST(ccm_seg7_dl_0700B090)
 DISPLAY_LIST(ccm_seg7_dl_0700B1D8)
 DISPLAY_LIST(ccm_seg7_dl_0700C380)
@@ -1709,8 +1715,10 @@ DISPLAY_LIST(peach_seg5_dl_050097C0)
 DISPLAY_LIST(peach_seg5_dl_05009940)
 DISPLAY_LIST(peach_seg5_dl_05009E20)
 DISPLAY_LIST(peach_seg5_dl_0500A0A8)
+#ifndef VERSION_JP
 DISPLAY_LIST(peach_seg5_us_dl_05007288)
 DISPLAY_LIST(peach_seg5_us_dl_0500A188)
+#endif
 DISPLAY_LIST(pebble_seg3_dl_0301CB00)
 DISPLAY_LIST(penguin_seg5_dl_05006188)
 DISPLAY_LIST(penguin_seg5_dl_050061C8)
@@ -2179,9 +2187,11 @@ DISPLAY_LIST(toad_seg6_dl_06008748)
 DISPLAY_LIST(toad_seg6_dl_06008890)
 DISPLAY_LIST(toad_seg6_dl_06008A90)
 DISPLAY_LIST(toad_seg6_dl_06008BD8)
+#ifndef VERSION_JP
 DISPLAY_LIST(toad_seg6_us_dl_06007788)
 DISPLAY_LIST(toad_seg6_us_dl_06007B00)
 DISPLAY_LIST(toad_seg6_us_dl_06008608)
+#endif
 DISPLAY_LIST(tornado_seg5_dl_05014450)
 DISPLAY_LIST(tornado_seg5_dl_050145C0)
 DISPLAY_LIST(totwc_seg7_dl_07005D28)

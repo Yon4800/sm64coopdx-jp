@@ -69,14 +69,10 @@ ROM_ASSET_LOAD_TEXTURE(inside_castle_seg7_texture_0700F800, "levels/castle_insid
 
 #ifdef VERSION_JP
 // 0x07010800 - 0x07011800
-ALIGNED8 const Texture inside_castle_seg7_texture_07010800[] = {
-#include "levels/castle_inside/23.rgba16.inc.c"
-};
+ROM_ASSET_LOAD_TEXTURE(inside_castle_seg7_texture_07010800, "levels/castle_inside/23.rgba16.inc.c", 0x00396340, 232834, 0x00010800, 4096);
 
 // 0x07011800 - 0x0701200
-ALIGNED8 const Texture inside_castle_seg7_texture_07011800[] = {
-#include "levels/castle_inside/24.rgba16.inc.c"
-};
+ROM_ASSET_LOAD_TEXTURE(inside_castle_seg7_texture_07011800, "levels/castle_inside/24.rgba16.inc.c", 0x00396340, 232834, 0x00011800, 4096);
 
 #else
 // 0x07010800 - 0x07011800

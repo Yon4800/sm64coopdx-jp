@@ -30,9 +30,12 @@ struct VanillaMD5 {
 // lookup table for vanilla sm64 roms
 static struct VanillaMD5 sVanillaMD5[] = {
     // { "eu", "45676429ef6b90e65b517129b700308e" },
-    // { "jp", "85d61f5525af708c9f1e84dce6dc10e9" },
+#if defined(VERSION_JP)
+    { "jp", "85d61f5525af708c9f1e84dce6dc10e9" },
+#else
     // { "sh", "2d727c3278aa232d94f2fb45aec4d303" },
     { "us", "20b854b239203baf6c961b850a4a51a2" },
+#endif
     { NULL, NULL },
 };
 

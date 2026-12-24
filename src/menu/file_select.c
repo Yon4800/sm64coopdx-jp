@@ -2691,7 +2691,7 @@ void print_save_file_scores(s8 fileIndex) {
 #ifndef VERSION_EU
     INGAME_TEXT_COPY(textMario, TEXT_MARIO);
 #ifdef VERSION_JP
-    unsigned char textFileLetter[] = { TEXT_ZERO };
+    INGAME_TEXT_COPY(textFileLetter, TEXT_ZERO);
     void **levelNameTable = segmented_to_virtual(seg2_course_name_table);
 #endif
     INGAME_TEXT_COPY(textHiScore, TEXT_HI_SCORE);

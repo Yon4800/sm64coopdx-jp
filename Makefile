@@ -86,7 +86,7 @@ WINDOWS_AUTO_BUILDER ?= 0
 # Setup extra cflags
 EXTRA_CFLAGS ?=
 EXTRA_CPP_FLAGS ?=
-EXTRA_CFLAGS += -Wno-format-security -Wno-trigraphs -Wno-missing-braces -Wno-missing-field-initializers
+EXTRA_CFLAGS += -Wno-format-security -Wno-trigraphs -Wno-missing-braces -Wno-missing-field-initializers -D_WIN32_WINNT=0x0600
 
 dev:; @$(MAKE) DEVELOPMENT=1
 
@@ -192,7 +192,7 @@ endif
 #   eu - builds the 1997 PAL version
 #   sh - builds the 1997 Japanese Shindou version, with rumble pak support
 VERSION ?= us
-$(eval $(call validate-option,VERSION,us))
+$(eval $(call validate-option,VERSION,jp us))
 
 # Graphics microcode used
 GRUCODE ?= f3dex2e
