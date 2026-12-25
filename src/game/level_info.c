@@ -404,6 +404,14 @@ const char *get_level_name_ascii(s16 courseNum, s16 levelNum, s16 areaIndex, s16
 }
 
 const u8 *get_level_name_sm64(s16 courseNum, s16 levelNum, s16 areaIndex, s16 charCase) {
+#ifdef VERSION_JP
+    if (courseNum >= COURSE_MIN && courseNum <= COURSE_MAX &&
+        gReplacedCourseActNameTable[courseNum].courseName.modNum == 0 &&
+        smlua_level_util_get_info(levelNum) == NULL) {
+        void **courseNameTbl = get_course_name_table();
+        return segmented_to_virtual(courseNameTbl[courseNum - COURSE_BOB]);
+    }
+#endif
     static u8 output[256];
     char levelName[256];
     snprintf(levelName, 256, " %d %s", courseNum, get_level_name_ascii(courseNum, levelNum, areaIndex, charCase));
@@ -471,6 +479,14 @@ const char *get_star_name_ascii(s16 courseNum, s16 starNum, s16 charCase) {
 }
 
 const u8 *get_star_name_sm64(s16 courseNum, s16 starNum, s16 charCase) {
+#ifdef VERSION_JP
+    s16 starIndex = starNum - 1;
+    if (COURSE_IS_MAIN_COURSE(courseNum) && starIndex >= 0 && starIndex < MAX_ACTS &&
+        gReplacedCourseActNameTable[courseNum].actName[starIndex].modNum == 0) {
+        void **actNameTable = get_act_name_table();
+        return segmented_to_virtual(actNameTable[(courseNum - COURSE_BOB) * MAX_ACTS + starIndex]);
+    }
+#endif
     static u8 output[256];
     const char *starName = get_star_name_ascii(courseNum, starNum, charCase);
     convert_string_ascii_to_sm64(output, starName, true);

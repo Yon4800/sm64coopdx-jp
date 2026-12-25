@@ -1256,7 +1256,7 @@ const Gfx dl_menu_texture_kurs_upper[] = {
 #endif
 
 // 0x0700F2F8 - 0x0700F328
-ROM_ASSET_LOAD_COLLISION(main_menu_seg7_collision, 0x002a4730, 23312, 0x0000f2f8, 40);
+ROM_ASSET_LOAD_COLLISION(main_menu_seg7_collision, 0x002a4730, 23312, 0x0000f2f8, 48);
 
 #ifdef VERSION_EU
 
