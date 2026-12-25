@@ -8,7 +8,7 @@ static const Lights1 transparent_star_seg3_lights_0302C488 = gdSPDefLights1(
 );
 
 // 0x0302C4A0
-ROM_ASSET_LOAD_VTX(transparent_star_seg3_vertex_0302C4A0, 0x00201410, 96653, 0x0002b6f0, 192);
+ROM_ASSET_LOAD_VTX(transparent_star_seg3_vertex_0302C4A0, 0x001ff740, 96656, 0x0002b6f0, 192);
 
 // 0x0302C560 - 0x0302C620
 const Gfx transparent_star_seg3_dl_0302C560[] = {

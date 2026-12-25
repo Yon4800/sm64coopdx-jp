@@ -1,6 +1,6 @@
 #include "pc/rom_assets.h"
 // 0x07008FD0 - 0x07009010
-ROM_ASSET_LOAD_VTX(ddd_seg7_vertex_07008FD0, 0x0048d930, 33063, 0x00008fd0, 64);
+ROM_ASSET_LOAD_VTX(ddd_seg7_vertex_07008FD0, 0x0048b8d0, 33072, 0x00008fd0, 64);
 
 // 0x07009010 - 0x07009030
 static const Gfx ddd_seg7_dl_07009010[] = {

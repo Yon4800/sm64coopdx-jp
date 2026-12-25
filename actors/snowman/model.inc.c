@@ -29,19 +29,19 @@ UNUSED static const Lights1 snowman_lights_unused4 = gdSPDefLights1(
 );
 
 // 0x05008C70
-ROM_ASSET_LOAD_TEXTURE(snowman_seg5_texture_05008C70, "actors/snowman/mr_blizzard_mitten.rgba16.inc.c", 0x00160670, 20585, 0x00008c70, 2048);
+ROM_ASSET_LOAD_TEXTURE(snowman_seg5_texture_05008C70, "actors/snowman/mr_blizzard_mitten.rgba16.inc.c", 0x0015ea70, 20592, 0x00008c70, 2048);
 
 // 0x05009470
-ROM_ASSET_LOAD_TEXTURE(snowman_seg5_texture_05009470, "actors/snowman/mr_blizzard_left_side.rgba16.inc.c", 0x00160670, 20585, 0x00009470, 4096);
+ROM_ASSET_LOAD_TEXTURE(snowman_seg5_texture_05009470, "actors/snowman/mr_blizzard_left_side.rgba16.inc.c", 0x0015ea70, 20592, 0x00009470, 4096);
 
 // 0x0500A470
-ROM_ASSET_LOAD_TEXTURE(snowman_seg5_texture_0500A470, "actors/snowman/mr_blizzard_right_side.rgba16.inc.c", 0x00160670, 20585, 0x0000a470, 4096);
+ROM_ASSET_LOAD_TEXTURE(snowman_seg5_texture_0500A470, "actors/snowman/mr_blizzard_right_side.rgba16.inc.c", 0x0015ea70, 20592, 0x0000a470, 4096);
 
 // 0x0500B470
-ROM_ASSET_LOAD_TEXTURE(snowman_seg5_texture_0500B470, "actors/snowman/mr_blizzard_eye.rgba16.inc.c", 0x00160670, 20585, 0x0000b470, 2048);
+ROM_ASSET_LOAD_TEXTURE(snowman_seg5_texture_0500B470, "actors/snowman/mr_blizzard_eye.rgba16.inc.c", 0x0015ea70, 20592, 0x0000b470, 2048);
 
 // 0x0500BC70
-ROM_ASSET_LOAD_TEXTURE(snowman_seg5_texture_0500BC70, "actors/snowman/mr_blizzard_mouth.rgba16.inc.c", 0x00160670, 20585, 0x0000bc70, 2048);
+ROM_ASSET_LOAD_TEXTURE(snowman_seg5_texture_0500BC70, "actors/snowman/mr_blizzard_mouth.rgba16.inc.c", 0x0015ea70, 20592, 0x0000bc70, 2048);
 
 // 0x0500C470
 static const Lights1 snowman_seg5_lights_0500C470 = gdSPDefLights1(
@@ -50,7 +50,7 @@ static const Lights1 snowman_seg5_lights_0500C470 = gdSPDefLights1(
 );
 
 // 0x0500C488
-ROM_ASSET_LOAD_VTX(snowman_seg5_vertex_0500C488, 0x00160670, 20585, 0x0000c488, 64);
+ROM_ASSET_LOAD_VTX(snowman_seg5_vertex_0500C488, 0x0015ea70, 20592, 0x0000c488, 64);
 
 // 0x0500C4C8 - 0x0500C500
 const Gfx snowman_seg5_dl_0500C4C8[] = {
@@ -73,10 +73,10 @@ const Gfx snowman_seg5_dl_0500C500[] = {
 };
 
 // 0x0500C530
-ROM_ASSET_LOAD_VTX(snowman_seg5_vertex_0500C530, 0x00160670, 20585, 0x0000c530, 64);
+ROM_ASSET_LOAD_VTX(snowman_seg5_vertex_0500C530, 0x0015ea70, 20592, 0x0000c530, 64);
 
 // 0x0500C570
-ROM_ASSET_LOAD_VTX(snowman_seg5_vertex_0500C570, 0x00160670, 20585, 0x0000c570, 64);
+ROM_ASSET_LOAD_VTX(snowman_seg5_vertex_0500C570, 0x0015ea70, 20592, 0x0000c570, 64);
 
 // 0x0500C5B0 - 0x0500C5E8
 const Gfx snowman_seg5_dl_0500C5B0[] = {
@@ -118,7 +118,7 @@ const Gfx snowman_seg5_dl_0500C620[] = {
 };
 
 // 0x0500C698
-ROM_ASSET_LOAD_VTX(snowman_seg5_vertex_0500C698, 0x00160670, 20585, 0x0000c698, 128);
+ROM_ASSET_LOAD_VTX(snowman_seg5_vertex_0500C698, 0x0015ea70, 20592, 0x0000c698, 128);
 
 // 0x0500C718 - 0x0500C760
 const Gfx snowman_seg5_dl_0500C718[] = {
@@ -156,10 +156,10 @@ static const Lights1 snowman_seg5_lights_0500C7D0 = gdSPDefLights1(
 );
 
 // 0x0500C7E8
-ROM_ASSET_LOAD_VTX(snowman_seg5_vertex_0500C7E8, 0x00160670, 20585, 0x0000c7e8, 256);
+ROM_ASSET_LOAD_VTX(snowman_seg5_vertex_0500C7E8, 0x0015ea70, 20592, 0x0000c7e8, 256);
 
 // 0x0500C8E8
-ROM_ASSET_LOAD_VTX(snowman_seg5_vertex_0500C8E8, 0x00160670, 20585, 0x0000c8e8, 144);
+ROM_ASSET_LOAD_VTX(snowman_seg5_vertex_0500C8E8, 0x0015ea70, 20592, 0x0000c8e8, 144);
 
 // 0x0500C978 - 0x0500CAA8
 const Gfx snowman_seg5_dl_0500C978[] = {
@@ -205,10 +205,10 @@ const Gfx snowman_seg5_dl_0500CAA8[] = {
 };
 
 // 0x0500CB08
-ROM_ASSET_LOAD_VTX(snowman_seg5_vertex_0500CB08, 0x00160670, 20585, 0x0000cb08, 64);
+ROM_ASSET_LOAD_VTX(snowman_seg5_vertex_0500CB08, 0x0015ea70, 20592, 0x0000cb08, 64);
 
 // 0x0500CB48
-ROM_ASSET_LOAD_VTX(snowman_seg5_vertex_0500CB48, 0x00160670, 20585, 0x0000cb48, 64);
+ROM_ASSET_LOAD_VTX(snowman_seg5_vertex_0500CB48, 0x0015ea70, 20592, 0x0000cb48, 64);
 
 // 0x0500CB88 - 0x0500CBC0
 const Gfx snowman_seg5_dl_0500CB88[] = {
@@ -250,7 +250,7 @@ const Gfx snowman_seg5_dl_0500CBF8[] = {
 };
 
 // 0x0500CC70
-ROM_ASSET_LOAD_VTX(snowman_seg5_vertex_0500CC70, 0x00160670, 20585, 0x0000cc70, 64);
+ROM_ASSET_LOAD_VTX(snowman_seg5_vertex_0500CC70, 0x0015ea70, 20592, 0x0000cc70, 64);
 
 // 0x0500CCB0 - 0x0500CCE8
 const Gfx snowman_seg5_dl_0500CCB0[] = {

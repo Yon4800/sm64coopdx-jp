@@ -19,7 +19,7 @@ static const Vtx rr_seg7_vertex_0701B290[] = {
     {{{  -306,      0,    768}, 0, {  1076,   1924}, {0x63, 0x80, 0x88, 0xff}}},
 };
 #else// increase from 14 to 16
-ROM_ASSET_LOAD_VTX(rr_seg7_vertex_0701B290, 0x00437870, 75979, 0x0001b0c8, 256);
+ROM_ASSET_LOAD_VTX(rr_seg7_vertex_0701B290, 0x004358d0, 76080, 0x0001b0c8, 256);
 #endif
 
 // US: 0x0701B1C8
@@ -40,7 +40,7 @@ static const Vtx rr_seg7_vertex_0701B370[] = {
     {{{  -306,      0,    768}, 0, {  1076,   1924}, {0x79, 0x9c, 0x9f, 0xff}}},
 };
 #else// reduced from 12 to 8
-ROM_ASSET_LOAD_VTX(rr_seg7_vertex_0701B370, 0x00437870, 75979, 0x0001b1c8, 128);
+ROM_ASSET_LOAD_VTX(rr_seg7_vertex_0701B370, 0x004358d0, 76080, 0x0001b1c8, 128);
 #endif
 
 // 0x0701B430 - 0x0701B4C0

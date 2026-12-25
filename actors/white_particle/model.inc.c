@@ -2,10 +2,10 @@
 // White Particle
 
 // 0x0302C660
-ROM_ASSET_LOAD_VTX(white_particle_vertex, 0x00201410, 96653, 0x0002c660, 64);
+ROM_ASSET_LOAD_VTX(white_particle_vertex, 0x001ff740, 96656, 0x0002c660, 64);
 
 // 0x0302C6A0
-ROM_ASSET_LOAD_TEXTURE(white_particle_texture, "actors/white_particle/snow_particle.rgba16.inc.c", 0x00201410, 96653, 0x0002c6a0, 512);
+ROM_ASSET_LOAD_TEXTURE(white_particle_texture, "actors/white_particle/snow_particle.rgba16.inc.c", 0x001ff740, 96656, 0x0002c6a0, 512);
 
 // 0x0302C8A0 - 0x0302C938
 const Gfx white_particle_dl[] = {

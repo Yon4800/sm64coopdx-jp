@@ -8,28 +8,28 @@ static const Lights1 thwomp_seg5_lights_050098E8 = gdSPDefLights1(
 );
 
 // 0x05009900
-ROM_ASSET_LOAD_TEXTURE(thwomp_seg5_texture_05009900, "actors/thwomp/thwomp_face.rgba16.inc.c", 0x0012a7e0, 32879, 0x00009900, 4096);
+ROM_ASSET_LOAD_TEXTURE(thwomp_seg5_texture_05009900, "actors/thwomp/thwomp_face.rgba16.inc.c", 0x00128be0, 32880, 0x00009900, 4096);
 
 // 0x0500A900
-ROM_ASSET_LOAD_TEXTURE(thwomp_seg5_texture_0500A900, "actors/thwomp/thwomp_surface.rgba16.inc.c", 0x0012a7e0, 32879, 0x0000a900, 2048);
+ROM_ASSET_LOAD_TEXTURE(thwomp_seg5_texture_0500A900, "actors/thwomp/thwomp_surface.rgba16.inc.c", 0x00128be0, 32880, 0x0000a900, 2048);
 
 // 0x0500B100
-ROM_ASSET_LOAD_VTX(thwomp_seg5_vertex_0500B100, 0x0012a7e0, 32879, 0x0000b100, 240);
+ROM_ASSET_LOAD_VTX(thwomp_seg5_vertex_0500B100, 0x00128be0, 32880, 0x0000b100, 240);
 
 // 0x0500B1F0
-ROM_ASSET_LOAD_VTX(thwomp_seg5_vertex_0500B1F0, 0x0012a7e0, 32879, 0x0000b1f0, 256);
+ROM_ASSET_LOAD_VTX(thwomp_seg5_vertex_0500B1F0, 0x00128be0, 32880, 0x0000b1f0, 256);
 
 // 0x0500B2F0
-ROM_ASSET_LOAD_VTX(thwomp_seg5_vertex_0500B2F0, 0x0012a7e0, 32879, 0x0000b2f0, 224);
+ROM_ASSET_LOAD_VTX(thwomp_seg5_vertex_0500B2F0, 0x00128be0, 32880, 0x0000b2f0, 224);
 
 // 0x0500B3D0
-ROM_ASSET_LOAD_VTX(thwomp_seg5_vertex_0500B3D0, 0x0012a7e0, 32879, 0x0000b3d0, 256);
+ROM_ASSET_LOAD_VTX(thwomp_seg5_vertex_0500B3D0, 0x00128be0, 32880, 0x0000b3d0, 256);
 
 // 0x0500B4D0
-ROM_ASSET_LOAD_VTX(thwomp_seg5_vertex_0500B4D0, 0x0012a7e0, 32879, 0x0000b4d0, 96);
+ROM_ASSET_LOAD_VTX(thwomp_seg5_vertex_0500B4D0, 0x00128be0, 32880, 0x0000b4d0, 96);
 
 // 0x0500B530
-ROM_ASSET_LOAD_VTX(thwomp_seg5_vertex_0500B530, 0x0012a7e0, 32879, 0x0000b530, 64);
+ROM_ASSET_LOAD_VTX(thwomp_seg5_vertex_0500B530, 0x00128be0, 32880, 0x0000b530, 64);
 
 // 0x0500B570 - 0x0500B718
 const Gfx thwomp_seg5_dl_0500B570[] = {

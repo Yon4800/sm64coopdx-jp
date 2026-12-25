@@ -2,10 +2,10 @@
 // Monty Mole Hole
 
 // 0x05000000
-ROM_ASSET_LOAD_VTX(monty_mole_hole_seg5_vertex_05000000, 0x001521d0, 57608, 0x00000000, 64);
+ROM_ASSET_LOAD_VTX(monty_mole_hole_seg5_vertex_05000000, 0x001505d0, 57616, 0x00000000, 64);
 
 // 0x05000040
-ROM_ASSET_LOAD_TEXTURE(monty_mole_hole_seg5_texture_05000040, "actors/monty_mole_hole/monty_mole_hole.ia16.inc.c", 0x001521d0, 57608, 0x00000040, 2048);
+ROM_ASSET_LOAD_TEXTURE(monty_mole_hole_seg5_texture_05000040, "actors/monty_mole_hole/monty_mole_hole.ia16.inc.c", 0x001505d0, 57616, 0x00000040, 2048);
 
 // 0x05000840 - 0x050008D8
 const Gfx monty_mole_hole_seg5_dl_05000840[] = {

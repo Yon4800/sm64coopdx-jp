@@ -14,10 +14,10 @@ UNUSED static const Lights1 clam_shell_lights_unused2 = gdSPDefLights1(
 );
 
 // 0x05000030
-ROM_ASSET_LOAD_TEXTURE(clam_shell_seg5_texture_05000030, "actors/clam_shell/clam_shell.rgba16.inc.c", 0x0013b910, 41727, 0x00000030, 2048);
+ROM_ASSET_LOAD_TEXTURE(clam_shell_seg5_texture_05000030, "actors/clam_shell/clam_shell.rgba16.inc.c", 0x00139d10, 41728, 0x00000030, 2048);
 
 // 0x05000830
-ROM_ASSET_LOAD_TEXTURE(clam_shell_seg5_texture_05000830, "actors/clam_shell/clam_shell_mouth.rgba16.inc.c", 0x0013b910, 41727, 0x00000830, 2048);
+ROM_ASSET_LOAD_TEXTURE(clam_shell_seg5_texture_05000830, "actors/clam_shell/clam_shell_mouth.rgba16.inc.c", 0x00139d10, 41728, 0x00000830, 2048);
 
 // 0x05001030
 static const Lights1 clam_shell_seg5_lights_05001030 = gdSPDefLights1(
@@ -26,10 +26,10 @@ static const Lights1 clam_shell_seg5_lights_05001030 = gdSPDefLights1(
 );
 
 // 0x05001048
-ROM_ASSET_LOAD_VTX(clam_shell_seg5_vertex_05001048, 0x0013b910, 41727, 0x00001048, 176);
+ROM_ASSET_LOAD_VTX(clam_shell_seg5_vertex_05001048, 0x00139d10, 41728, 0x00001048, 176);
 
 // 0x050010F8
-ROM_ASSET_LOAD_VTX(clam_shell_seg5_vertex_050010F8, 0x0013b910, 41727, 0x000010f8, 176);
+ROM_ASSET_LOAD_VTX(clam_shell_seg5_vertex_050010F8, 0x00139d10, 41728, 0x000010f8, 176);
 
 // 0x050011A8 - 0x05001238
 const Gfx clam_shell_seg5_dl_050011A8[] = {
@@ -87,10 +87,10 @@ static const Lights1 clam_shell_seg5_lights_05001320 = gdSPDefLights1(
 );
 
 // 0x05001338
-ROM_ASSET_LOAD_VTX(clam_shell_seg5_vertex_05001338, 0x0013b910, 41727, 0x00001338, 160);
+ROM_ASSET_LOAD_VTX(clam_shell_seg5_vertex_05001338, 0x00139d10, 41728, 0x00001338, 160);
 
 // 0x050013D8
-ROM_ASSET_LOAD_VTX(clam_shell_seg5_vertex_050013D8, 0x0013b910, 41727, 0x000013d8, 160);
+ROM_ASSET_LOAD_VTX(clam_shell_seg5_vertex_050013D8, 0x00139d10, 41728, 0x000013d8, 160);
 
 // 0x05001478 - 0x050014F8
 const Gfx clam_shell_seg5_dl_05001478[] = {

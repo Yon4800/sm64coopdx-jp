@@ -16,10 +16,10 @@ static const Lights1 hmc_seg7_lights_070241D0 = {
 
 // Appears to lock 4 of the sides when shimmering and in use. Unused.
 // 0x070241E8 - 0x07024228
-ROM_ASSET_LOAD_VTX(hmc_seg7_vertex_070241E8, 0x00396340, 232834, 0x00022558, 64);
+ROM_ASSET_LOAD_VTX(hmc_seg7_vertex_070241E8, 0x003948d0, 231536, 0x00022558, 64);
 
 // 0x07024228 - 0x07024268
-ROM_ASSET_LOAD_VTX(hmc_seg7_vertex_07024228, 0x00396340, 232834, 0x00022598, 64);
+ROM_ASSET_LOAD_VTX(hmc_seg7_vertex_07024228, 0x003948d0, 231536, 0x00022598, 64);
 
 // Unused
 // 0x07024268 - 0x070242A0
@@ -492,7 +492,7 @@ UNUSED static const u64 hmc_unused_0 = 0;
 
 
 // 0x07024CE0 - 0x070254E0
-ROM_ASSET_LOAD_TEXTURE(hmc_seg7_texture_07024CE0, "levels/hmc/7.rgba16.inc.c", 0x00396340, 232834, 0x00016800, 2048);
+ROM_ASSET_LOAD_TEXTURE(hmc_seg7_texture_07024CE0, "levels/hmc/7.rgba16.inc.c", 0x003948d0, 231536, 0x00016800, 2048);
 
 // 0x070254E0 - 0x07025518
 static const Gfx hmc_seg7_painting_dl_070254E0[] = {

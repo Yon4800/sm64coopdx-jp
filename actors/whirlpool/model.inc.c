@@ -2,19 +2,19 @@
 // Whirlpool
 
 // 0x05012848
-ROM_ASSET_LOAD_TEXTURE(whirlpool_seg5_texture_05012848, "actors/whirlpool/whirlpool.ia16.inc.c", 0x0013b910, 41727, 0x00012848, 4096);
+ROM_ASSET_LOAD_TEXTURE(whirlpool_seg5_texture_05012848, "actors/whirlpool/whirlpool.ia16.inc.c", 0x00139d10, 41728, 0x00012848, 4096);
 
 // 0x05013848
-ROM_ASSET_LOAD_VTX(whirlpool_seg5_vertex_05013848, 0x0013b910, 41727, 0x00013848, 224);
+ROM_ASSET_LOAD_VTX(whirlpool_seg5_vertex_05013848, 0x00139d10, 41728, 0x00013848, 224);
 
 // 0x05013928
-ROM_ASSET_LOAD_VTX(whirlpool_seg5_vertex_05013928, 0x0013b910, 41727, 0x00013928, 256);
+ROM_ASSET_LOAD_VTX(whirlpool_seg5_vertex_05013928, 0x00139d10, 41728, 0x00013928, 256);
 
 // 0x05013A28
-ROM_ASSET_LOAD_VTX(whirlpool_seg5_vertex_05013A28, 0x0013b910, 41727, 0x00013a28, 224);
+ROM_ASSET_LOAD_VTX(whirlpool_seg5_vertex_05013A28, 0x00139d10, 41728, 0x00013a28, 224);
 
 // 0x05013B08
-ROM_ASSET_LOAD_VTX(whirlpool_seg5_vertex_05013B08, 0x0013b910, 41727, 0x00013b08, 80);
+ROM_ASSET_LOAD_VTX(whirlpool_seg5_vertex_05013B08, 0x00139d10, 41728, 0x00013b08, 80);
 
 // 0x05013B58 - 0x05013CB8
 const Gfx whirlpool_seg5_dl_05013B58[] = {

@@ -6,7 +6,7 @@ static const Lights1 ccm_seg7_lights_0700FB78 = gdSPDefLights1(
 );
 
 // 0x0700FB90 - 0x0700FC90
-ROM_ASSET_LOAD_VTX(ccm_seg7_vertex_0700FB90, 0x00383950, 74560, 0x0000fb90, 256);
+ROM_ASSET_LOAD_VTX(ccm_seg7_vertex_0700FB90, 0x00381ef0, 74560, 0x0000fb90, 256);
 
 // 0x0700FC90 - 0x0700FD08
 static const Gfx ccm_seg7_dl_0700FC90[] = {

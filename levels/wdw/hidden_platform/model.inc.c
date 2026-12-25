@@ -6,10 +6,10 @@ static const Lights1 wdw_seg7_lights_07013238 = gdSPDefLights1(
 );
 
 // 0x07013250 - 0x07013340
-ROM_ASSET_LOAD_VTX(wdw_seg7_vertex_07013250, 0x0040ed70, 45590, 0x00013250, 240);
+ROM_ASSET_LOAD_VTX(wdw_seg7_vertex_07013250, 0x0040cdd0, 45600, 0x00013250, 240);
 
 // 0x07013340 - 0x070133F0
-ROM_ASSET_LOAD_VTX(wdw_seg7_vertex_07013340, 0x0040ed70, 45590, 0x00013340, 176);
+ROM_ASSET_LOAD_VTX(wdw_seg7_vertex_07013340, 0x0040cdd0, 45600, 0x00013340, 176);
 
 // 0x070133F0 - 0x07013490
 static const Gfx wdw_seg7_dl_070133F0[] = {

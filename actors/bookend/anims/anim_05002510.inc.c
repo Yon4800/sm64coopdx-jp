@@ -1,9 +1,9 @@
 #include "pc/rom_assets.h"
 // 0x0500240C
-ROM_ASSET_LOAD_ANIM(bookend_seg5_animvalue_0500240C, 0x00166c60, 26968, 0x0000240c, 128);
+ROM_ASSET_LOAD_ANIM(bookend_seg5_animvalue_0500240C, 0x00165060, 26976, 0x0000240c, 128);
 
 // 0x0500248C
-ROM_ASSET_LOAD_ANIM(bookend_seg5_animindex_0500248C, 0x00166c60, 26968, 0x0000248c, 132);
+ROM_ASSET_LOAD_ANIM(bookend_seg5_animindex_0500248C, 0x00165060, 26976, 0x0000248c, 132);
 
 // 0x05002510
 static const struct Animation bookend_seg5_anim_05002510 = {

@@ -1,9 +1,9 @@
 #include "pc/rom_assets.h"
 // 0x06012000
-ROM_ASSET_LOAD_ANIM(bub_seg6_animvalue_06012000, 0x001b9cc0, 41188, 0x00012000, 732);
+ROM_ASSET_LOAD_ANIM(bub_seg6_animvalue_06012000, 0x001b8010, 41200, 0x00012000, 732);
 
 // 0x060122DC
-ROM_ASSET_LOAD_ANIM(bub_seg6_animindex_060122DC, 0x001b9cc0, 41188, 0x000122dc, 96);
+ROM_ASSET_LOAD_ANIM(bub_seg6_animindex_060122DC, 0x001b8010, 41200, 0x000122dc, 96);
 
 // 0x0601233C
 static const struct Animation bub_seg6_anim_0601233C = {

@@ -6,7 +6,7 @@ static const Lights1 hmc_seg7_lights_07023C70 = gdSPDefLights1(
 );
 
 // 0x07023C88 - 0x07023D48
-ROM_ASSET_LOAD_VTX(hmc_seg7_vertex_07023C88, 0x003d0dc0, 89137, 0x00023c88, 192);
+ROM_ASSET_LOAD_VTX(hmc_seg7_vertex_07023C88, 0x003cee30, 89136, 0x00023c88, 192);
 
 // 0x07023D48 - 0x07023E10
 static const Gfx hmc_seg7_dl_07023D48[] = {

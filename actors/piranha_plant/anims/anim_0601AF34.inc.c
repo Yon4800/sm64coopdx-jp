@@ -1,9 +1,9 @@
 #include "pc/rom_assets.h"
 // 0x0601AAFC
-ROM_ASSET_LOAD_ANIM(piranha_plant_seg6_animvalue_0601AAFC, 0x001c4230, 80474, 0x0001aafc, 912);
+ROM_ASSET_LOAD_ANIM(piranha_plant_seg6_animvalue_0601AAFC, 0x001c2580, 80480, 0x0001aafc, 912);
 
 // 0x0601AE8C
-ROM_ASSET_LOAD_ANIM(piranha_plant_seg6_animindex_0601AE8C, 0x001c4230, 80474, 0x0001ae8c, 168);
+ROM_ASSET_LOAD_ANIM(piranha_plant_seg6_animindex_0601AE8C, 0x001c2580, 80480, 0x0001ae8c, 168);
 
 // 0x0601AF34
 static const struct Animation piranha_plant_seg6_anim_0601AF34 = {

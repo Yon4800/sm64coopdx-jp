@@ -20,7 +20,7 @@ static const Lights1 koopa_flag_seg6_lights_06000030 = gdSPDefLights1(
 );
 
 // 0x06000048
-ROM_ASSET_LOAD_TEXTURE(koopa_flag_seg6_texture_06000048, "actors/koopa_flag/koopa_flag_banner.rgba16.inc.c", 0x001c4230, 80474, 0x00000048, 2048);
+ROM_ASSET_LOAD_TEXTURE(koopa_flag_seg6_texture_06000048, "actors/koopa_flag/koopa_flag_banner.rgba16.inc.c", 0x001c2580, 80480, 0x00000048, 2048);
 
 // 0x06000848
 static const Lights1 koopa_flag_seg6_lights_06000848 = gdSPDefLights1(
@@ -35,10 +35,10 @@ static const Lights1 koopa_flag_seg6_lights_06000860 = gdSPDefLights1(
 );
 
 // 0x06000878
-ROM_ASSET_LOAD_VTX(koopa_flag_seg6_vertex_06000878, 0x001c4230, 80474, 0x00000878, 80);
+ROM_ASSET_LOAD_VTX(koopa_flag_seg6_vertex_06000878, 0x001c2580, 80480, 0x00000878, 80);
 
 // 0x060008C8
-ROM_ASSET_LOAD_VTX(koopa_flag_seg6_vertex_060008C8, 0x001c4230, 80474, 0x000008c8, 160);
+ROM_ASSET_LOAD_VTX(koopa_flag_seg6_vertex_060008C8, 0x001c2580, 80480, 0x000008c8, 160);
 
 // 0x06000968 - 0x06000A08
 const Gfx koopa_flag_seg6_dl_06000968[] = {
@@ -69,10 +69,10 @@ const Gfx koopa_flag_seg6_dl_06000A08[] = {
 };
 
 // 0x06000A38
-ROM_ASSET_LOAD_VTX(koopa_flag_seg6_vertex_06000A38, 0x001c4230, 80474, 0x00000a38, 48);
+ROM_ASSET_LOAD_VTX(koopa_flag_seg6_vertex_06000A38, 0x001c2580, 80480, 0x00000a38, 48);
 
 // 0x06000A68
-ROM_ASSET_LOAD_VTX(koopa_flag_seg6_vertex_06000A68, 0x001c4230, 80474, 0x00000a68, 80);
+ROM_ASSET_LOAD_VTX(koopa_flag_seg6_vertex_06000A68, 0x001c2580, 80480, 0x00000a68, 80);
 
 // 0x06000AB8 - 0x06000AE8
 const Gfx koopa_flag_seg6_dl_06000AB8[] = {
@@ -111,7 +111,7 @@ const Gfx koopa_flag_seg6_dl_06000B08[] = {
 };
 
 // 0x06000B80
-ROM_ASSET_LOAD_VTX(koopa_flag_seg6_vertex_06000B80, 0x001c4230, 80474, 0x00000b80, 64);
+ROM_ASSET_LOAD_VTX(koopa_flag_seg6_vertex_06000B80, 0x001c2580, 80480, 0x00000b80, 64);
 
 // 0x06000BC0 - 0x06000BF8
 const Gfx koopa_flag_seg6_dl_06000BC0[] = {
@@ -142,7 +142,7 @@ const Gfx koopa_flag_seg6_dl_06000BF8[] = {
 };
 
 // 0x06000C68
-ROM_ASSET_LOAD_VTX(koopa_flag_seg6_vertex_06000C68, 0x001c4230, 80474, 0x00000c68, 64);
+ROM_ASSET_LOAD_VTX(koopa_flag_seg6_vertex_06000C68, 0x001c2580, 80480, 0x00000c68, 64);
 
 // 0x06000CA8 - 0x06000CE0
 const Gfx koopa_flag_seg6_dl_06000CA8[] = {
@@ -173,7 +173,7 @@ const Gfx koopa_flag_seg6_dl_06000CE0[] = {
 };
 
 // 0x06000D50
-ROM_ASSET_LOAD_VTX(koopa_flag_seg6_vertex_06000D50, 0x001c4230, 80474, 0x00000d50, 64);
+ROM_ASSET_LOAD_VTX(koopa_flag_seg6_vertex_06000D50, 0x001c2580, 80480, 0x00000d50, 64);
 
 // 0x06000D90 - 0x06000DB0
 const Gfx koopa_flag_seg6_dl_06000D90[] = {
@@ -195,7 +195,7 @@ const Gfx koopa_flag_seg6_dl_06000DB0[] = {
 };
 
 // 0x06000DF0
-ROM_ASSET_LOAD_VTX(koopa_flag_seg6_vertex_06000DF0, 0x001c4230, 80474, 0x00000df0, 48);
+ROM_ASSET_LOAD_VTX(koopa_flag_seg6_vertex_06000DF0, 0x001c2580, 80480, 0x00000df0, 48);
 
 // 0x06000E20 - 0x06000E38
 const Gfx koopa_flag_seg6_dl_06000E20[] = {

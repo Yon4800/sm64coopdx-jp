@@ -407,16 +407,16 @@ const Gfx luigi_left_forearm_shared_dl[] = {
 };
 
 // 0x0400D3E8
-ROM_ASSET_LOAD_VTX(luigi_left_hand_closed_shared_dl_vertex_group1, 0x00114750, 78432, 0x0000d3e8, 256);
+ROM_ASSET_LOAD_VTX(luigi_left_hand_closed_shared_dl_vertex_group1, 0x00112b50, 78432, 0x0000d3e8, 256);
 
 // 0x0400D4E8
-ROM_ASSET_LOAD_VTX(luigi_left_hand_closed_shared_dl_vertex_group2, 0x00114750, 78432, 0x0000d4e8, 224);
+ROM_ASSET_LOAD_VTX(luigi_left_hand_closed_shared_dl_vertex_group2, 0x00112b50, 78432, 0x0000d4e8, 224);
 
 // 0x0400D5C8
-ROM_ASSET_LOAD_VTX(luigi_left_hand_closed_shared_dl_vertex_group3, 0x00114750, 78432, 0x0000d5c8, 240);
+ROM_ASSET_LOAD_VTX(luigi_left_hand_closed_shared_dl_vertex_group3, 0x00112b50, 78432, 0x0000d5c8, 240);
 
 // 0x0400D6B8
-ROM_ASSET_LOAD_VTX(luigi_left_hand_closed_shared_dl_vertex_group4, 0x00114750, 78432, 0x0000d6b8, 160);
+ROM_ASSET_LOAD_VTX(luigi_left_hand_closed_shared_dl_vertex_group4, 0x00112b50, 78432, 0x0000d6b8, 160);
 
 // 0x0400D758 - 0x0400D8F0
 const Gfx luigi_left_hand_closed_shared_dl[] = {
@@ -595,13 +595,13 @@ const Gfx luigi_right_forearm_shared_dl[] = {
 };
 
 // 0x0400DFF8
-ROM_ASSET_LOAD_VTX(luigi_right_hand_closed_dl_vertex_group1, 0x00114750, 78432, 0x0000dff8, 256);
+ROM_ASSET_LOAD_VTX(luigi_right_hand_closed_dl_vertex_group1, 0x00112b50, 78432, 0x0000dff8, 256);
 
 // 0x0400E0F8
-ROM_ASSET_LOAD_VTX(luigi_right_hand_closed_dl_vertex_group2, 0x00114750, 78432, 0x0000e0f8, 224);
+ROM_ASSET_LOAD_VTX(luigi_right_hand_closed_dl_vertex_group2, 0x00112b50, 78432, 0x0000e0f8, 224);
 
 // 0x0400E1D8
-ROM_ASSET_LOAD_VTX(luigi_right_hand_closed_dl_vertex_group3, 0x00114750, 78432, 0x0000e1d8, 240);
+ROM_ASSET_LOAD_VTX(luigi_right_hand_closed_dl_vertex_group3, 0x00112b50, 78432, 0x0000e1d8, 240);
 
 // 0x0400E2C8 - 0x0400E458
 const Gfx luigi_right_hand_closed_dl[] = {
@@ -2856,22 +2856,22 @@ const Gfx luigi_metal_cap_off_shared_dl[] = {
 };
 
 // 0x04019538
-ROM_ASSET_LOAD_VTX(luigi_left_hand_open_shared_dl_vertex_group1, 0x00114750, 78432, 0x00019538, 224);
+ROM_ASSET_LOAD_VTX(luigi_left_hand_open_shared_dl_vertex_group1, 0x00112b50, 78432, 0x00019538, 224);
 
 // 0x04019618
-ROM_ASSET_LOAD_VTX(luigi_left_hand_open_shared_dl_vertex_group2, 0x00114750, 78432, 0x00019618, 256);
+ROM_ASSET_LOAD_VTX(luigi_left_hand_open_shared_dl_vertex_group2, 0x00112b50, 78432, 0x00019618, 256);
 
 // 0x04019718
-ROM_ASSET_LOAD_VTX(luigi_left_hand_open_shared_dl_vertex_group3, 0x00114750, 78432, 0x00019718, 256);
+ROM_ASSET_LOAD_VTX(luigi_left_hand_open_shared_dl_vertex_group3, 0x00112b50, 78432, 0x00019718, 256);
 
 // 0x04019818
-ROM_ASSET_LOAD_VTX(luigi_left_hand_open_shared_dl_vertex_group4, 0x00114750, 78432, 0x00019818, 256);
+ROM_ASSET_LOAD_VTX(luigi_left_hand_open_shared_dl_vertex_group4, 0x00112b50, 78432, 0x00019818, 256);
 
 // 0x04019918
-ROM_ASSET_LOAD_VTX(luigi_left_hand_open_shared_dl_vertex_group5, 0x00114750, 78432, 0x00019918, 256);
+ROM_ASSET_LOAD_VTX(luigi_left_hand_open_shared_dl_vertex_group5, 0x00112b50, 78432, 0x00019918, 256);
 
 // 0x04019A18
-ROM_ASSET_LOAD_VTX(luigi_left_hand_open_shared_dl_vertex_group6, 0x00114750, 78432, 0x00019a18, 80);
+ROM_ASSET_LOAD_VTX(luigi_left_hand_open_shared_dl_vertex_group6, 0x00112b50, 78432, 0x00019a18, 80);
 
 // 0x04019A68 - 0x04019CA0
 const Gfx luigi_left_hand_open_shared_dl[] = {
@@ -2926,22 +2926,22 @@ const Gfx luigi_left_hand_open[] = {
 };
 
 // 0x04019CC0
-ROM_ASSET_LOAD_VTX(luigi_right_hand_open_dl_vertex_group1, 0x00114750, 78432, 0x00019cc0, 224);
+ROM_ASSET_LOAD_VTX(luigi_right_hand_open_dl_vertex_group1, 0x00112b50, 78432, 0x00019cc0, 224);
 
 // 0x04019DA0
-ROM_ASSET_LOAD_VTX(luigi_right_hand_open_dl_vertex_group2, 0x00114750, 78432, 0x00019da0, 256);
+ROM_ASSET_LOAD_VTX(luigi_right_hand_open_dl_vertex_group2, 0x00112b50, 78432, 0x00019da0, 256);
 
 // 0x04019EA0
-ROM_ASSET_LOAD_VTX(luigi_right_hand_open_dl_vertex_group3, 0x00114750, 78432, 0x00019ea0, 256);
+ROM_ASSET_LOAD_VTX(luigi_right_hand_open_dl_vertex_group3, 0x00112b50, 78432, 0x00019ea0, 256);
 
 // 0x04019FA0
-ROM_ASSET_LOAD_VTX(luigi_right_hand_open_dl_vertex_group4, 0x00114750, 78432, 0x00019fa0, 256);
+ROM_ASSET_LOAD_VTX(luigi_right_hand_open_dl_vertex_group4, 0x00112b50, 78432, 0x00019fa0, 256);
 
 // 0x0401A0A0
-ROM_ASSET_LOAD_VTX(luigi_right_hand_open_dl_vertex_group5, 0x00114750, 78432, 0x0001a0a0, 256);
+ROM_ASSET_LOAD_VTX(luigi_right_hand_open_dl_vertex_group5, 0x00112b50, 78432, 0x0001a0a0, 256);
 
 // 0x0401A1A0
-ROM_ASSET_LOAD_VTX(luigi_right_hand_open_dl_vertex_group6, 0x00114750, 78432, 0x0001a1a0, 80);
+ROM_ASSET_LOAD_VTX(luigi_right_hand_open_dl_vertex_group6, 0x00112b50, 78432, 0x0001a1a0, 80);
 
 // 0x0401A1F0 - 0x0401A428
 const Gfx luigi_right_hand_open_dl[] = {
@@ -3005,31 +3005,31 @@ const Gfx luigi_metal_right_hand_open[] = {
 };
 
 // 0x0401A478
-ROM_ASSET_LOAD_VTX(luigi_right_hand_cap_l_logo_dl_vertex, 0x00114750, 78432, 0x0001a478, 80);
+ROM_ASSET_LOAD_VTX(luigi_right_hand_cap_l_logo_dl_vertex, 0x00112b50, 78432, 0x0001a478, 80);
 
 // 0x0401A4C8
-ROM_ASSET_LOAD_VTX(luigi_right_hand_cap_hand_position_dl_vertex_group1, 0x00114750, 78432, 0x0001a4c8, 240);
+ROM_ASSET_LOAD_VTX(luigi_right_hand_cap_hand_position_dl_vertex_group1, 0x00112b50, 78432, 0x0001a4c8, 240);
 
 // 0x0401A5B8
-ROM_ASSET_LOAD_VTX(luigi_right_hand_cap_hand_position_dl_vertex_group2, 0x00114750, 78432, 0x0001a5b8, 256);
+ROM_ASSET_LOAD_VTX(luigi_right_hand_cap_hand_position_dl_vertex_group2, 0x00112b50, 78432, 0x0001a5b8, 256);
 
 // 0x0401A6B8
-ROM_ASSET_LOAD_VTX(luigi_right_hand_cap_hand_position_dl_vertex_group3, 0x00114750, 78432, 0x0001a6b8, 224);
+ROM_ASSET_LOAD_VTX(luigi_right_hand_cap_hand_position_dl_vertex_group3, 0x00112b50, 78432, 0x0001a6b8, 224);
 
 // 0x0401A798
-ROM_ASSET_LOAD_VTX(luigi_right_hand_cap_top_dl_vertex_group1, 0x00114750, 78432, 0x0001a798, 240);
+ROM_ASSET_LOAD_VTX(luigi_right_hand_cap_top_dl_vertex_group1, 0x00112b50, 78432, 0x0001a798, 240);
 
 // 0x0401A888
-ROM_ASSET_LOAD_VTX(luigi_right_hand_cap_top_dl_vertex_group2, 0x00114750, 78432, 0x0001a888, 256);
+ROM_ASSET_LOAD_VTX(luigi_right_hand_cap_top_dl_vertex_group2, 0x00112b50, 78432, 0x0001a888, 256);
 
 // 0x0401A988
-ROM_ASSET_LOAD_VTX(luigi_right_hand_cap_top_dl_vertex_group3, 0x00114750, 78432, 0x0001a988, 256);
+ROM_ASSET_LOAD_VTX(luigi_right_hand_cap_top_dl_vertex_group3, 0x00112b50, 78432, 0x0001a988, 256);
 
 // 0x0401AA88
-ROM_ASSET_LOAD_VTX(luigi_right_hand_cap_top_dl_vertex_group4, 0x00114750, 78432, 0x0001aa88, 128);
+ROM_ASSET_LOAD_VTX(luigi_right_hand_cap_top_dl_vertex_group4, 0x00112b50, 78432, 0x0001aa88, 128);
 
 // 0x0401AB08
-ROM_ASSET_LOAD_VTX(luigi_right_hand_cap_bottom_dl_vertex, 0x00114750, 78432, 0x0001ab08, 160);
+ROM_ASSET_LOAD_VTX(luigi_right_hand_cap_bottom_dl_vertex, 0x00112b50, 78432, 0x0001ab08, 160);
 
 // 0x0401ABA8 - 0x0401ABD0
 const Gfx luigi_right_hand_cap_l_logo_dl[] = {
@@ -3360,37 +3360,37 @@ const Gfx luigi_metal_right_hand_cap_shared_dl_wings_transparent[] = {
 };
 
 // 0x0401B2D0
-ROM_ASSET_LOAD_VTX(luigi_right_hand_peace_shared_dl_vertex_group1, 0x00114750, 78432, 0x0001b2d0, 256);
+ROM_ASSET_LOAD_VTX(luigi_right_hand_peace_shared_dl_vertex_group1, 0x00112b50, 78432, 0x0001b2d0, 256);
 
 // 0x0401B3D0
-ROM_ASSET_LOAD_VTX(luigi_right_hand_peace_shared_dl_vertex_group2, 0x00114750, 78432, 0x0001b3d0, 224);
+ROM_ASSET_LOAD_VTX(luigi_right_hand_peace_shared_dl_vertex_group2, 0x00112b50, 78432, 0x0001b3d0, 224);
 
 // 0x0401B4B0
-ROM_ASSET_LOAD_VTX(luigi_right_hand_peace_shared_dl_vertex_group3, 0x00114750, 78432, 0x0001b4b0, 240);
+ROM_ASSET_LOAD_VTX(luigi_right_hand_peace_shared_dl_vertex_group3, 0x00112b50, 78432, 0x0001b4b0, 240);
 
 // 0x0401B5A0
-ROM_ASSET_LOAD_VTX(luigi_right_hand_peace_shared_dl_vertex_group4, 0x00114750, 78432, 0x0001b5a0, 256);
+ROM_ASSET_LOAD_VTX(luigi_right_hand_peace_shared_dl_vertex_group4, 0x00112b50, 78432, 0x0001b5a0, 256);
 
 // 0x0401B6A0
-ROM_ASSET_LOAD_VTX(luigi_right_hand_peace_shared_dl_vertex_group5, 0x00114750, 78432, 0x0001b6a0, 256);
+ROM_ASSET_LOAD_VTX(luigi_right_hand_peace_shared_dl_vertex_group5, 0x00112b50, 78432, 0x0001b6a0, 256);
 
 // 0x0401B7A0
-ROM_ASSET_LOAD_VTX(luigi_right_hand_peace_shared_dl_vertex_group6, 0x00114750, 78432, 0x0001b7a0, 240);
+ROM_ASSET_LOAD_VTX(luigi_right_hand_peace_shared_dl_vertex_group6, 0x00112b50, 78432, 0x0001b7a0, 240);
 
 // 0x0401B890
-ROM_ASSET_LOAD_VTX(luigi_right_hand_peace_shared_dl_vertex_group7, 0x00114750, 78432, 0x0001b890, 240);
+ROM_ASSET_LOAD_VTX(luigi_right_hand_peace_shared_dl_vertex_group7, 0x00112b50, 78432, 0x0001b890, 240);
 
 // 0x0401B980
-ROM_ASSET_LOAD_VTX(luigi_right_hand_peace_shared_dl_vertex_group8, 0x00114750, 78432, 0x0001b980, 240);
+ROM_ASSET_LOAD_VTX(luigi_right_hand_peace_shared_dl_vertex_group8, 0x00112b50, 78432, 0x0001b980, 240);
 
 // 0x0401BA70
-ROM_ASSET_LOAD_VTX(luigi_right_hand_peace_shared_dl_vertex_group9, 0x00114750, 78432, 0x0001ba70, 256);
+ROM_ASSET_LOAD_VTX(luigi_right_hand_peace_shared_dl_vertex_group9, 0x00112b50, 78432, 0x0001ba70, 256);
 
 // 0x0401BB70
-ROM_ASSET_LOAD_VTX(luigi_right_hand_peace_shared_dl_vertex_group10, 0x00114750, 78432, 0x0001bb70, 224);
+ROM_ASSET_LOAD_VTX(luigi_right_hand_peace_shared_dl_vertex_group10, 0x00112b50, 78432, 0x0001bb70, 224);
 
 // 0x0401BC50
-ROM_ASSET_LOAD_VTX(luigi_right_hand_peace_shared_dl_vertex_group11, 0x00114750, 78432, 0x0001bc50, 48);
+ROM_ASSET_LOAD_VTX(luigi_right_hand_peace_shared_dl_vertex_group11, 0x00112b50, 78432, 0x0001bc50, 48);
 
 // 0x0401BC80 - 0x0401BF30
 const Gfx luigi_right_hand_peace_shared_dl[] = {

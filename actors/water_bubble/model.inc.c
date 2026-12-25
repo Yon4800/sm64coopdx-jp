@@ -8,28 +8,28 @@ static const Lights1 water_bubble_seg5_lights_0500FE68 = gdSPDefLights1(
 );
 
 // 0x0500FE80
-ROM_ASSET_LOAD_TEXTURE(water_bubble_seg5_texture_0500FE80, "actors/water_bubble/water_bubble.rgba16.inc.c", 0x00134d20, 26785, 0x0000fe80, 2048);
+ROM_ASSET_LOAD_TEXTURE(water_bubble_seg5_texture_0500FE80, "actors/water_bubble/water_bubble.rgba16.inc.c", 0x00133120, 26800, 0x0000fe80, 2048);
 
 // 0x05010680
-ROM_ASSET_LOAD_VTX(water_bubble_seg5_vertex_05010680, 0x00134d20, 26785, 0x00010680, 256);
+ROM_ASSET_LOAD_VTX(water_bubble_seg5_vertex_05010680, 0x00133120, 26800, 0x00010680, 256);
 
 // 0x05010780
-ROM_ASSET_LOAD_VTX(water_bubble_seg5_vertex_05010780, 0x00134d20, 26785, 0x00010780, 240);
+ROM_ASSET_LOAD_VTX(water_bubble_seg5_vertex_05010780, 0x00133120, 26800, 0x00010780, 240);
 
 // 0x05010870
-ROM_ASSET_LOAD_VTX(water_bubble_seg5_vertex_05010870, 0x00134d20, 26785, 0x00010870, 224);
+ROM_ASSET_LOAD_VTX(water_bubble_seg5_vertex_05010870, 0x00133120, 26800, 0x00010870, 224);
 
 // 0x05010950
-ROM_ASSET_LOAD_VTX(water_bubble_seg5_vertex_05010950, 0x00134d20, 26785, 0x00010950, 256);
+ROM_ASSET_LOAD_VTX(water_bubble_seg5_vertex_05010950, 0x00133120, 26800, 0x00010950, 256);
 
 // 0x05010A50
-ROM_ASSET_LOAD_VTX(water_bubble_seg5_vertex_05010A50, 0x00134d20, 26785, 0x00010a50, 256);
+ROM_ASSET_LOAD_VTX(water_bubble_seg5_vertex_05010A50, 0x00133120, 26800, 0x00010a50, 256);
 
 // 0x05010B50
-ROM_ASSET_LOAD_VTX(water_bubble_seg5_vertex_05010B50, 0x00134d20, 26785, 0x00010b50, 256);
+ROM_ASSET_LOAD_VTX(water_bubble_seg5_vertex_05010B50, 0x00133120, 26800, 0x00010b50, 256);
 
 // 0x05010C50
-ROM_ASSET_LOAD_VTX(water_bubble_seg5_vertex_05010C50, 0x00134d20, 26785, 0x00010c50, 224);
+ROM_ASSET_LOAD_VTX(water_bubble_seg5_vertex_05010C50, 0x00133120, 26800, 0x00010c50, 224);
 
 // 0x05010D30 - 0x05011000
 const Gfx water_bubble_seg5_dl_05010D30[] = {

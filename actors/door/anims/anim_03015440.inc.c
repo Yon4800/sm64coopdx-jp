@@ -1,9 +1,9 @@
 #include "pc/rom_assets.h"
 // 0x03015220
-ROM_ASSET_LOAD_ANIM(door_seg3_animvalue_03015220, 0x00201410, 96653, 0x00015220, 484);
+ROM_ASSET_LOAD_ANIM(door_seg3_animvalue_03015220, 0x001ff740, 96656, 0x00015220, 484);
 
 // 0x03015404
-ROM_ASSET_LOAD_ANIM(door_seg3_animindex_03015404, 0x00201410, 96653, 0x00015404, 60);
+ROM_ASSET_LOAD_ANIM(door_seg3_animindex_03015404, 0x001ff740, 96656, 0x00015404, 60);
 
 // 0x03015440
 static const struct Animation door_seg3_anim_03015440 = {

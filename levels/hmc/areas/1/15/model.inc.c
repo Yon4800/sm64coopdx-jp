@@ -1,6 +1,6 @@
 #include "pc/rom_assets.h"
 // 0x07014B88 - 0x07014BC8
-ROM_ASSET_LOAD_VTX(hmc_seg7_vertex_07014B88, 0x003d0dc0, 89137, 0x00014b88, 64);
+ROM_ASSET_LOAD_VTX(hmc_seg7_vertex_07014B88, 0x003cee30, 89136, 0x00014b88, 64);
 
 // 0x07014BC8 - 0x07014C00
 static const Gfx hmc_seg7_dl_07014BC8[] = {

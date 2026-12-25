@@ -8,16 +8,16 @@ static const Lights1 blue_coin_switch_seg8_lights_08000000 = gdSPDefLights1(
 );
 
 // 0x08000018
-ROM_ASSET_LOAD_TEXTURE(blue_coin_switch_seg8_texture_08000018, "actors/blue_coin_switch/blue_coin_switch_side.rgba16.inc.c", 0x001f2200, 59076, 0x00000018, 1024);
+ROM_ASSET_LOAD_TEXTURE(blue_coin_switch_seg8_texture_08000018, "actors/blue_coin_switch/blue_coin_switch_side.rgba16.inc.c", 0x001f0530, 59088, 0x00000018, 1024);
 
 // 0x08000418
-ROM_ASSET_LOAD_TEXTURE(blue_coin_switch_seg8_texture_08000418, "actors/blue_coin_switch/blue_coin_switch_top.rgba16.inc.c", 0x001f2200, 59076, 0x00000418, 2048);
+ROM_ASSET_LOAD_TEXTURE(blue_coin_switch_seg8_texture_08000418, "actors/blue_coin_switch/blue_coin_switch_top.rgba16.inc.c", 0x001f0530, 59088, 0x00000418, 2048);
 
 // 0x08000C18
-ROM_ASSET_LOAD_VTX(blue_coin_switch_seg8_vertex_08000C18, 0x001f2200, 59076, 0x00000c18, 256);
+ROM_ASSET_LOAD_VTX(blue_coin_switch_seg8_vertex_08000C18, 0x001f0530, 59088, 0x00000c18, 256);
 
 // 0x08000D18
-ROM_ASSET_LOAD_VTX(blue_coin_switch_seg8_vertex_08000D18, 0x001f2200, 59076, 0x00000d18, 64);
+ROM_ASSET_LOAD_VTX(blue_coin_switch_seg8_vertex_08000D18, 0x001f0530, 59088, 0x00000d18, 64);
 
 // 0x08000D58 - 0x08000DD0
 const Gfx blue_coin_switch_seg8_dl_08000D58[] = {

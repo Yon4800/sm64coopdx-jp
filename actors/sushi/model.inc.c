@@ -7,19 +7,19 @@
 UNUSED static const u64 sushi_unused_1 = 1;
 
 // 0x05008ED0
-ROM_ASSET_LOAD_TEXTURE(sushi_seg5_texture_05008ED0, "actors/sushi/sushi_snout.rgba16.inc.c", 0x0013b910, 41727, 0x00008ed0, 2048);
+ROM_ASSET_LOAD_TEXTURE(sushi_seg5_texture_05008ED0, "actors/sushi/sushi_snout.rgba16.inc.c", 0x00139d10, 41728, 0x00008ed0, 2048);
 
 // 0x050096D0
-ROM_ASSET_LOAD_TEXTURE(sushi_seg5_texture_050096D0, "actors/sushi/sushi_eye.rgba16.inc.c", 0x0013b910, 41727, 0x000096d0, 1024);
+ROM_ASSET_LOAD_TEXTURE(sushi_seg5_texture_050096D0, "actors/sushi/sushi_eye.rgba16.inc.c", 0x00139d10, 41728, 0x000096d0, 1024);
 
 // 0x05009AD0
-ROM_ASSET_LOAD_TEXTURE(sushi_seg5_texture_05009AD0, "actors/sushi/sushi_tooth.rgba16.inc.c", 0x0013b910, 41727, 0x00009ad0, 128);
+ROM_ASSET_LOAD_TEXTURE(sushi_seg5_texture_05009AD0, "actors/sushi/sushi_tooth.rgba16.inc.c", 0x00139d10, 41728, 0x00009ad0, 128);
 
 // 0x05009B50
-ROM_ASSET_LOAD_VTX(sushi_seg5_vertex_05009B50, 0x0013b910, 41727, 0x00009b50, 240);
+ROM_ASSET_LOAD_VTX(sushi_seg5_vertex_05009B50, 0x00139d10, 41728, 0x00009b50, 240);
 
 // 0x05009C40
-ROM_ASSET_LOAD_VTX(sushi_seg5_vertex_05009C40, 0x0013b910, 41727, 0x00009c40, 128);
+ROM_ASSET_LOAD_VTX(sushi_seg5_vertex_05009C40, 0x00139d10, 41728, 0x00009c40, 128);
 
 // 0x05009CC0 - 0x05009DD0
 const Gfx sushi_seg5_dl_05009CC0[] = {
@@ -64,7 +64,7 @@ const Gfx sushi_seg5_dl_05009DD0[] = {
 };
 
 // 0x05009E40
-ROM_ASSET_LOAD_VTX(sushi_seg5_vertex_05009E40, 0x0013b910, 41727, 0x00009e40, 240);
+ROM_ASSET_LOAD_VTX(sushi_seg5_vertex_05009E40, 0x00139d10, 41728, 0x00009e40, 240);
 
 // 0x05009F30 - 0x0500A008
 const Gfx sushi_seg5_dl_05009F30[] = {
@@ -105,7 +105,7 @@ const Gfx sushi_seg5_dl_0500A008[] = {
 };
 
 // 0x0500A078
-ROM_ASSET_LOAD_VTX(sushi_seg5_vertex_0500A078, 0x0013b910, 41727, 0x0000a078, 112);
+ROM_ASSET_LOAD_VTX(sushi_seg5_vertex_0500A078, 0x00139d10, 41728, 0x0000a078, 112);
 
 // 0x0500A0E8 - 0x0500A160
 const Gfx sushi_seg5_dl_0500A0E8[] = {
@@ -140,19 +140,19 @@ const Gfx sushi_seg5_dl_0500A160[] = {
 };
 
 // 0x0500A1D0
-ROM_ASSET_LOAD_VTX(sushi_seg5_vertex_0500A1D0, 0x0013b910, 41727, 0x0000a1d0, 240);
+ROM_ASSET_LOAD_VTX(sushi_seg5_vertex_0500A1D0, 0x00139d10, 41728, 0x0000a1d0, 240);
 
 // 0x0500A2C0
-ROM_ASSET_LOAD_VTX(sushi_seg5_vertex_0500A2C0, 0x0013b910, 41727, 0x0000a2c0, 256);
+ROM_ASSET_LOAD_VTX(sushi_seg5_vertex_0500A2C0, 0x00139d10, 41728, 0x0000a2c0, 256);
 
 // 0x0500A3C0
-ROM_ASSET_LOAD_VTX(sushi_seg5_vertex_0500A3C0, 0x0013b910, 41727, 0x0000a3c0, 224);
+ROM_ASSET_LOAD_VTX(sushi_seg5_vertex_0500A3C0, 0x00139d10, 41728, 0x0000a3c0, 224);
 
 // 0x0500A4A0
-ROM_ASSET_LOAD_VTX(sushi_seg5_vertex_0500A4A0, 0x0013b910, 41727, 0x0000a4a0, 160);
+ROM_ASSET_LOAD_VTX(sushi_seg5_vertex_0500A4A0, 0x00139d10, 41728, 0x0000a4a0, 160);
 
 // 0x0500A540
-ROM_ASSET_LOAD_VTX(sushi_seg5_vertex_0500A540, 0x0013b910, 41727, 0x0000a540, 64);
+ROM_ASSET_LOAD_VTX(sushi_seg5_vertex_0500A540, 0x00139d10, 41728, 0x0000a540, 64);
 
 // 0x0500A580 - 0x0500A748
 const Gfx sushi_seg5_dl_0500A580[] = {
@@ -218,7 +218,7 @@ const Gfx sushi_seg5_dl_0500A768[] = {
 };
 
 // 0x0500A7E0
-ROM_ASSET_LOAD_VTX(sushi_seg5_vertex_0500A7E0, 0x0013b910, 41727, 0x0000a7e0, 128);
+ROM_ASSET_LOAD_VTX(sushi_seg5_vertex_0500A7E0, 0x00139d10, 41728, 0x0000a7e0, 128);
 
 // 0x0500A860 - 0x0500A8A8
 const Gfx sushi_seg5_dl_0500A860[] = {
@@ -250,7 +250,7 @@ const Gfx sushi_seg5_dl_0500A8A8[] = {
 };
 
 // 0x0500A918
-ROM_ASSET_LOAD_VTX(sushi_seg5_vertex_0500A918, 0x0013b910, 41727, 0x0000a918, 64);
+ROM_ASSET_LOAD_VTX(sushi_seg5_vertex_0500A918, 0x00139d10, 41728, 0x0000a918, 64);
 
 // 0x0500A958 - 0x0500A990
 const Gfx sushi_seg5_dl_0500A958[] = {

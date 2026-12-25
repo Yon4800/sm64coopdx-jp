@@ -15,22 +15,22 @@ static const Lights1 lights_menu_save_button = gdSPDefLights1(
 );
 
 // 0x07000018 - 0x07000818
-ROM_ASSET_LOAD_TEXTURE(texture_menu_stone, "levels/menu/main_menu_seg7.00018.rgba16.inc.c", 0x002a65b0, 22255, 0x00000018, 2048);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_stone, "levels/menu/main_menu_seg7.00018.rgba16.inc.c", 0x002a4730, 23312, 0x00000018, 2048);
 
 // 0x07000818 - 0x07001018
-ROM_ASSET_LOAD_TEXTURE(texture_menu_dark_stone, "levels/menu/main_menu_seg7.00818.rgba16.inc.c", 0x002a65b0, 22255, 0x00000818, 2048);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_dark_stone, "levels/menu/main_menu_seg7.00818.rgba16.inc.c", 0x002a4730, 23312, 0x00000818, 2048);
 
 // 0x07001018 - 0x07002018
-ROM_ASSET_LOAD_TEXTURE(texture_menu_mario_save, "levels/menu/main_menu_seg7.01018.rgba16.inc.c", 0x002a65b0, 22255, 0x00001018, 4096);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_mario_save, "levels/menu/main_menu_seg7.01018.rgba16.inc.c", 0x002a4730, 23312, 0x00001018, 4096);
 
 // 0x07002018 - 0x07003018
-ROM_ASSET_LOAD_TEXTURE(texture_menu_mario_new, "levels/menu/main_menu_seg7.02018.rgba16.inc.c", 0x002a65b0, 22255, 0x00002018, 4096);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_mario_new, "levels/menu/main_menu_seg7.02018.rgba16.inc.c", 0x002a4730, 23312, 0x00002018, 4096);
 
 // 0x07003018 - 0x07003118
-ROM_ASSET_LOAD_VTX(vertex_menu_save_button_borders, 0x002a65b0, 22255, 0x00003018, 256);
+ROM_ASSET_LOAD_VTX(vertex_menu_save_button_borders, 0x002a4730, 23312, 0x00003018, 256);
 
 // 0x07003118 - 0x07003158
-ROM_ASSET_LOAD_VTX(vertex_menu_save_button_front, 0x002a65b0, 22255, 0x00003118, 64);
+ROM_ASSET_LOAD_VTX(vertex_menu_save_button_front, 0x002a4730, 23312, 0x00003118, 64);
 
 // 0x07003158 - 0x070031A0
 static const Gfx dl_tex_block_menu_save_button_base[] = {
@@ -72,7 +72,7 @@ static const Gfx dl_vertex_menu_save_button_front[] = {
 };
 
 // 0x07003258 - 0x07003298
-ROM_ASSET_LOAD_VTX(vertex_menu_save_button_back, 0x002a65b0, 22255, 0x00003258, 64);
+ROM_ASSET_LOAD_VTX(vertex_menu_save_button_back, 0x002a4730, 23312, 0x00003258, 64);
 
 // 0x07003298 - 0x070032E0
 static const Gfx dl_tex_block_menu_save_button_back[] = {
@@ -158,31 +158,31 @@ static const Lights1 lights_menu_main_button = gdSPDefLights1(
 );
 
 // 0x07003468 - 0x07003468
-ROM_ASSET_LOAD_TEXTURE(texture_menu_erase, "levels/menu/main_menu_seg7.03468.rgba16.inc.c", 0x002a65b0, 22255, 0x00003468, 2048);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_erase, "levels/menu/main_menu_seg7.03468.rgba16.inc.c", 0x002a4730, 23312, 0x00003468, 2048);
 
 // 0x07003C68 - 0x07003C68
-ROM_ASSET_LOAD_TEXTURE(texture_menu_copy, "levels/menu/main_menu_seg7.03C68.rgba16.inc.c", 0x002a65b0, 22255, 0x00003c68, 2048);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_copy, "levels/menu/main_menu_seg7.03C68.rgba16.inc.c", 0x002a4730, 23312, 0x00003c68, 2048);
 
 // 0x07004468 - 0x07004468
-ROM_ASSET_LOAD_TEXTURE(texture_menu_file, "levels/menu/main_menu_seg7.04468.rgba16.inc.c", 0x002a65b0, 22255, 0x00004468, 2048);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_file, "levels/menu/main_menu_seg7.04468.rgba16.inc.c", 0x002a4730, 23312, 0x00004468, 2048);
 
 // 0x07004C68 - 0x07004C68
-ROM_ASSET_LOAD_TEXTURE(texture_menu_score, "levels/menu/main_menu_seg7.04C68.rgba16.inc.c", 0x002a65b0, 22255, 0x00004c68, 2048);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_score, "levels/menu/main_menu_seg7.04C68.rgba16.inc.c", 0x002a4730, 23312, 0x00004c68, 2048);
 
 // 0x07005468 - 0x07005468
-ROM_ASSET_LOAD_TEXTURE(texture_menu_sound, "levels/menu/main_menu_seg7.05468.rgba16.inc.c", 0x002a65b0, 22255, 0x00005468, 2048);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_sound, "levels/menu/main_menu_seg7.05468.rgba16.inc.c", 0x002a4730, 23312, 0x00005468, 2048);
 
 // 0x07005C68 - 0x07005D68
-ROM_ASSET_LOAD_VTX(vertex_menu_main_button_group1, 0x002a65b0, 22255, 0x00005c68, 256);
+ROM_ASSET_LOAD_VTX(vertex_menu_main_button_group1, 0x002a4730, 23312, 0x00005c68, 256);
 
 // 0x07005D68 - 0x07005E68
-ROM_ASSET_LOAD_VTX(vertex_menu_main_button_group2, 0x002a65b0, 22255, 0x00005d68, 256);
+ROM_ASSET_LOAD_VTX(vertex_menu_main_button_group2, 0x002a4730, 23312, 0x00005d68, 256);
 
 // 0x07005E68 - 0x07005F48
-ROM_ASSET_LOAD_VTX(vertex_menu_main_button_group3, 0x002a65b0, 22255, 0x00005e68, 224);
+ROM_ASSET_LOAD_VTX(vertex_menu_main_button_group3, 0x002a4730, 23312, 0x00005e68, 224);
 
 // 0x07005F48 - 0x07006038
-ROM_ASSET_LOAD_VTX(vertex_menu_main_button_group4, 0x002a65b0, 22255, 0x00005f48, 240);
+ROM_ASSET_LOAD_VTX(vertex_menu_main_button_group4, 0x002a4730, 23312, 0x00005f48, 240);
 
 // 0x07006038 - 0x07006150
 static const Gfx dl_vertex_menu_main_button[] = {
@@ -294,13 +294,13 @@ const Gfx dl_menu_generic_button[] = {
 };
 
 // 0x070062E8 - 0x07006328
-ROM_ASSET_LOAD_VTX(vertex_menu_hand, 0x002a65b0, 22255, 0x000062e8, 64);
+ROM_ASSET_LOAD_VTX(vertex_menu_hand, 0x002a4730, 23312, 0x000062e8, 64);
 
 // 0x07006328 - 0x07006B28
-ROM_ASSET_LOAD_TEXTURE(texture_menu_idle_hand, "levels/menu/main_menu_seg7.06328.rgba16.inc.c", 0x002a65b0, 22255, 0x00006328, 2048);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_idle_hand, "levels/menu/main_menu_seg7.06328.rgba16.inc.c", 0x002a4730, 23312, 0x00006328, 2048);
 
 // 0x07006B28 - 0x07007328
-ROM_ASSET_LOAD_TEXTURE(texture_menu_grabbing_hand, "levels/menu/main_menu_seg7.06B28.rgba16.inc.c", 0x002a65b0, 22255, 0x00006b28, 2048);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_grabbing_hand, "levels/menu/main_menu_seg7.06B28.rgba16.inc.c", 0x002a4730, 23312, 0x00006b28, 2048);
 
 // 0x07007328 - 0x070073A0
 static const Gfx dl_menu_hand[] = {
@@ -335,88 +335,88 @@ const Gfx dl_menu_grabbing_hand[] = {
 };
 
 // 0x070073D0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_katakana_hu, "levels/menu/main_menu_seg7.073D0.rgba16.inc.c", 0x002a65b0, 22255, 0x000073d0, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_katakana_hu, "levels/menu/main_menu_seg7.073D0.rgba16.inc.c", 0x002a4730, 23312, 0x000073d0, 512);
 
 // 0x070075D0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_katakana_small_a, "levels/menu/main_menu_seg7.075D0.rgba16.inc.c", 0x002a65b0, 22255, 0x000075d0, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_katakana_small_a, "levels/menu/main_menu_seg7.075D0.rgba16.inc.c", 0x002a4730, 23312, 0x000075d0, 512);
 
 // 0x070077D0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_katakana_i, "levels/menu/main_menu_seg7.077D0.rgba16.inc.c", 0x002a65b0, 22255, 0x000077d0, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_katakana_i, "levels/menu/main_menu_seg7.077D0.rgba16.inc.c", 0x002a4730, 23312, 0x000077d0, 512);
 
 // 0x070079D0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_katakana_ru, "levels/menu/main_menu_seg7.079D0.rgba16.inc.c", 0x002a65b0, 22255, 0x000079d0, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_katakana_ru, "levels/menu/main_menu_seg7.079D0.rgba16.inc.c", 0x002a4730, 23312, 0x000079d0, 512);
 
 // 0x07007BD0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_katakana_se, "levels/menu/main_menu_seg7.07BD0.rgba16.inc.c", 0x002a65b0, 22255, 0x00007bd0, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_katakana_se, "levels/menu/main_menu_seg7.07BD0.rgba16.inc.c", 0x002a4730, 23312, 0x00007bd0, 512);
 
 // 0x07007DD0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_katakana_re, "levels/menu/main_menu_seg7.07DD0.rgba16.inc.c", 0x002a65b0, 22255, 0x00007dd0, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_katakana_re, "levels/menu/main_menu_seg7.07DD0.rgba16.inc.c", 0x002a4730, 23312, 0x00007dd0, 512);
 
 // 0x07007FD0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_katakana_ku, "levels/menu/main_menu_seg7.07FD0.rgba16.inc.c", 0x002a65b0, 22255, 0x00007fd0, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_katakana_ku, "levels/menu/main_menu_seg7.07FD0.rgba16.inc.c", 0x002a4730, 23312, 0x00007fd0, 512);
 
 // 0x070081D0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_katakana_to, "levels/menu/main_menu_seg7.081D0.rgba16.inc.c", 0x002a65b0, 22255, 0x000081d0, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_katakana_to, "levels/menu/main_menu_seg7.081D0.rgba16.inc.c", 0x002a4730, 23312, 0x000081d0, 512);
 
 // 0x070083D0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_hiragana_wo, "levels/menu/main_menu_seg7.083D0.rgba16.inc.c", 0x002a65b0, 22255, 0x000083d0, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_hiragana_wo, "levels/menu/main_menu_seg7.083D0.rgba16.inc.c", 0x002a4730, 23312, 0x000083d0, 512);
 
 // 0x070085D0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_katakana_ko, "levels/menu/main_menu_seg7.085D0.rgba16.inc.c", 0x002a65b0, 22255, 0x000085d0, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_katakana_ko, "levels/menu/main_menu_seg7.085D0.rgba16.inc.c", 0x002a4730, 23312, 0x000085d0, 512);
 
 // 0x070087D0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_kana_handakuten_pi, "levels/menu/main_menu_seg7.087D0.rgba16.inc.c", 0x002a65b0, 22255, 0x000087d0, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_kana_handakuten_pi, "levels/menu/main_menu_seg7.087D0.rgba16.inc.c", 0x002a4730, 23312, 0x000087d0, 512);
 
 // 0x070089D0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_choonpu, "levels/menu/main_menu_seg7.089D0.rgba16.inc.c", 0x002a65b0, 22255, 0x000089d0, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_choonpu, "levels/menu/main_menu_seg7.089D0.rgba16.inc.c", 0x002a4730, 23312, 0x000089d0, 512);
 
 // 0x07008BD0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_hiragana_su, "levels/menu/main_menu_seg7.08BD0.rgba16.inc.c", 0x002a65b0, 22255, 0x00008bd0, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_hiragana_su, "levels/menu/main_menu_seg7.08BD0.rgba16.inc.c", 0x002a4730, 23312, 0x00008bd0, 512);
 
 // 0x07008DD0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_hiragana_ru, "levels/menu/main_menu_seg7.08DD0.rgba16.inc.c", 0x002a65b0, 22255, 0x00008dd0, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_hiragana_ru, "levels/menu/main_menu_seg7.08DD0.rgba16.inc.c", 0x002a4730, 23312, 0x00008dd0, 512);
 
 // 0x07008FD0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_hiragana_ke, "levels/menu/main_menu_seg7.08FD0.rgba16.inc.c", 0x002a65b0, 22255, 0x00008fd0, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_hiragana_ke, "levels/menu/main_menu_seg7.08FD0.rgba16.inc.c", 0x002a4730, 23312, 0x00008fd0, 512);
 
 // 0x070091D0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_katakana_ma, "levels/menu/main_menu_seg7.091D0.rgba16.inc.c", 0x002a65b0, 22255, 0x000091d0, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_katakana_ma, "levels/menu/main_menu_seg7.091D0.rgba16.inc.c", 0x002a4730, 23312, 0x000091d0, 512);
 
 // 0x070093D0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_katakana_ri, "levels/menu/main_menu_seg7.093D0.rgba16.inc.c", 0x002a65b0, 22255, 0x000093d0, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_katakana_ri, "levels/menu/main_menu_seg7.093D0.rgba16.inc.c", 0x002a4730, 23312, 0x000093d0, 512);
 
 // 0x070095D0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_katakana_o, "levels/menu/main_menu_seg7.095D0.rgba16.inc.c", 0x002a65b0, 22255, 0x000095d0, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_katakana_o, "levels/menu/main_menu_seg7.095D0.rgba16.inc.c", 0x002a4730, 23312, 0x000095d0, 512);
 
 // 0x070097D0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_katakana_su, "levels/menu/main_menu_seg7.097D0.rgba16.inc.c", 0x002a65b0, 22255, 0x000097d0, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_katakana_su, "levels/menu/main_menu_seg7.097D0.rgba16.inc.c", 0x002a4730, 23312, 0x000097d0, 512);
 
 // 0x070099D0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_katakana_a, "levels/menu/main_menu_seg7.099D0.rgba16.inc.c", 0x002a65b0, 22255, 0x000099d0, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_katakana_a, "levels/menu/main_menu_seg7.099D0.rgba16.inc.c", 0x002a4730, 23312, 0x000099d0, 512);
 
 // 0x07009BD0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_hiragana_mi, "levels/menu/main_menu_seg7.09BD0.rgba16.inc.c", 0x002a65b0, 22255, 0x00009bd0, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_hiragana_mi, "levels/menu/main_menu_seg7.09BD0.rgba16.inc.c", 0x002a4730, 23312, 0x00009bd0, 512);
 
 // 0x07009DD0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_hira_dakuten_do, "levels/menu/main_menu_seg7.09DD0.rgba16.inc.c", 0x002a65b0, 22255, 0x00009dd0, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_hira_dakuten_do, "levels/menu/main_menu_seg7.09DD0.rgba16.inc.c", 0x002a4730, 23312, 0x00009dd0, 512);
 
 // 0x07009FD0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_hiragana_no, "levels/menu/main_menu_seg7.09FD0.rgba16.inc.c", 0x002a65b0, 22255, 0x00009fd0, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_hiragana_no, "levels/menu/main_menu_seg7.09FD0.rgba16.inc.c", 0x002a4730, 23312, 0x00009fd0, 512);
 
 // 0x0700A1D0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_question, "levels/menu/main_menu_seg7.0A1D0.rgba16.inc.c", 0x002a65b0, 22255, 0x0000a1d0, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_question, "levels/menu/main_menu_seg7.0A1D0.rgba16.inc.c", 0x001076d0, 46208, 0x00005000, 512);
 
 // 0x0700A3D0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_katakana_sa, "levels/menu/main_menu_seg7.0A3D0.rgba16.inc.c", 0x002a65b0, 22255, 0x0000a3d0, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_katakana_sa, "levels/menu/main_menu_seg7.0A3D0.rgba16.inc.c", 0x002a4730, 23312, 0x0000a3d0, 512);
 
 // 0x0700A5D0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_katakana_u, "levels/menu/main_menu_seg7.0A5D0.rgba16.inc.c", 0x002a65b0, 22255, 0x0000a5d0, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_katakana_u, "levels/menu/main_menu_seg7.0A5D0.rgba16.inc.c", 0x002a4730, 23312, 0x0000a5d0, 512);
 
 // 0x0700A7D0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_katakana_n, "levels/menu/main_menu_seg7.0A7D0.rgba16.inc.c", 0x002a65b0, 22255, 0x0000a7d0, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_katakana_n, "levels/menu/main_menu_seg7.0A7D0.rgba16.inc.c", 0x002a4730, 23312, 0x0000a7d0, 512);
 
 // 0x0700A9D0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_kana_dakuten_do, "levels/menu/main_menu_seg7.0A9D0.rgba16.inc.c", 0x002a65b0, 22255, 0x0000a9d0, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_hud_char_kana_dakuten_do, "levels/menu/main_menu_seg7.0A9D0.rgba16.inc.c", 0x002a4730, 23312, 0x0000a9d0, 512);
 
 // Menu HUD print table, only used in JP
 // 0x0700ABD0
@@ -434,438 +434,438 @@ const Texture *const menu_hud_lut[] = {
 UNUSED static const u64 menu_unused_0 = 0;
 
 // 0x0700AC48
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_0, "levels/menu/main_menu_seg7.0AC48.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_0, "levels/menu/main_menu_seg7.0AC48.ia8.inc.c", 0x002a4730, 23312, 0x0000ac48, 64);
 
 // 0x0700AC88
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_1, "levels/menu/main_menu_seg7.0AC88.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_1, "levels/menu/main_menu_seg7.0AC88.ia8.inc.c", 0x002a4730, 23312, 0x0000ac88, 64);
 
 // 0x0700ACC8
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_2, "levels/menu/main_menu_seg7.0ACC8.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_2, "levels/menu/main_menu_seg7.0ACC8.ia8.inc.c", 0x002a4730, 23312, 0x0000acc8, 64);
 
 // 0x0700AD08
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_3, "levels/menu/main_menu_seg7.0AD08.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_3, "levels/menu/main_menu_seg7.0AD08.ia8.inc.c", 0x002a4730, 23312, 0x0000ad08, 64);
 
 // 0x0700AD48
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_4, "levels/menu/main_menu_seg7.0AD48.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_4, "levels/menu/main_menu_seg7.0AD48.ia8.inc.c", 0x002a4730, 23312, 0x0000ad48, 64);
 
 // 0x0700AD88
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_5, "levels/menu/main_menu_seg7.0AD88.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_5, "levels/menu/main_menu_seg7.0AD88.ia8.inc.c", 0x002a4730, 23312, 0x0000ad88, 64);
 
 // 0x0700ADC8
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_6, "levels/menu/main_menu_seg7.0ADC8.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_6, "levels/menu/main_menu_seg7.0ADC8.ia8.inc.c", 0x002a4730, 23312, 0x0000adc8, 64);
 
 // 0x0700AE08
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_7, "levels/menu/main_menu_seg7.0AE08.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_7, "levels/menu/main_menu_seg7.0AE08.ia8.inc.c", 0x002a4730, 23312, 0x0000ae08, 64);
 
 // 0x0700AE48
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_8, "levels/menu/main_menu_seg7.0AE48.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_8, "levels/menu/main_menu_seg7.0AE48.ia8.inc.c", 0x002a4730, 23312, 0x0000ae48, 64);
 
 // 0x0700AE88
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_9, "levels/menu/main_menu_seg7.0AE88.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_9, "levels/menu/main_menu_seg7.0AE88.ia8.inc.c", 0x002a4730, 23312, 0x0000ae88, 64);
 
 // 0x0700AEC8
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_a, "levels/menu/main_menu_seg7.0AEC8.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_a, "levels/menu/main_menu_seg7.0AEC8.ia8.inc.c", 0x002a4730, 23312, 0x0000aec8, 64);
 
 // 0x0700AF08
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_i, "levels/menu/main_menu_seg7.0AF08.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_i, "levels/menu/main_menu_seg7.0AF08.ia8.inc.c", 0x002a4730, 23312, 0x0000af08, 64);
 
 // 0x0700AF48
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_u, "levels/menu/main_menu_seg7.0AF48.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_u, "levels/menu/main_menu_seg7.0AF48.ia8.inc.c", 0x002a4730, 23312, 0x0000af48, 64);
 
 // 0x0700AF88
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_c, "levels/menu/main_menu_seg7.0AF88.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_c, "levels/menu/main_menu_seg7.0AF88.ia8.inc.c", 0x002a4730, 23312, 0x0000af88, 64);
 
 // 0x0700AFC8
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_o, "levels/menu/main_menu_seg7.0AFC8.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_o, "levels/menu/main_menu_seg7.0AFC8.ia8.inc.c", 0x002a4730, 23312, 0x0000afc8, 64);
 
 // 0x0700B008
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_ka, "levels/menu/main_menu_seg7.0B008.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_ka, "levels/menu/main_menu_seg7.0B008.ia8.inc.c", 0x002a4730, 23312, 0x0000b008, 64);
 
 // 0x0700B048
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_ki, "levels/menu/main_menu_seg7.0B048.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_ki, "levels/menu/main_menu_seg7.0B048.ia8.inc.c", 0x002a4730, 23312, 0x0000b048, 64);
 
 // 0x0700B088
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_ku, "levels/menu/main_menu_seg7.0B088.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_ku, "levels/menu/main_menu_seg7.0B088.ia8.inc.c", 0x002a4730, 23312, 0x0000b088, 64);
 
 // 0x0700B0C8
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_ke, "levels/menu/main_menu_seg7.0B0C8.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_ke, "levels/menu/main_menu_seg7.0B0C8.ia8.inc.c", 0x002a4730, 23312, 0x0000b0c8, 64);
 
 // 0x0700B108
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_ko, "levels/menu/main_menu_seg7.0B108.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_ko, "levels/menu/main_menu_seg7.0B108.ia8.inc.c", 0x002a4730, 23312, 0x0000b108, 64);
 
 // 0x0700B148
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_sa, "levels/menu/main_menu_seg7.0B148.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_sa, "levels/menu/main_menu_seg7.0B148.ia8.inc.c", 0x002a4730, 23312, 0x0000b148, 64);
 
 // 0x0700B188
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_shi, "levels/menu/main_menu_seg7.0B188.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_shi, "levels/menu/main_menu_seg7.0B188.ia8.inc.c", 0x002a4730, 23312, 0x0000b188, 64);
 
 // 0x0700B1C8
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_su, "levels/menu/main_menu_seg7.0B1C8.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_su, "levels/menu/main_menu_seg7.0B1C8.ia8.inc.c", 0x002a4730, 23312, 0x0000b1c8, 64);
 
 // 0x0700B208
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_se, "levels/menu/main_menu_seg7.0B208.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_se, "levels/menu/main_menu_seg7.0B208.ia8.inc.c", 0x002a4730, 23312, 0x0000b208, 64);
 
 // 0x0700B248
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_so, "levels/menu/main_menu_seg7.0B248.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_so, "levels/menu/main_menu_seg7.0B248.ia8.inc.c", 0x002a4730, 23312, 0x0000b248, 64);
 
 // 0x0700B288
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_ta, "levels/menu/main_menu_seg7.0B288.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_ta, "levels/menu/main_menu_seg7.0B288.ia8.inc.c", 0x002a4730, 23312, 0x0000b288, 64);
 
 // 0x0700B2C8
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_chi, "levels/menu/main_menu_seg7.0B2C8.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_chi, "levels/menu/main_menu_seg7.0B2C8.ia8.inc.c", 0x002a4730, 23312, 0x0000b2c8, 64);
 
 // 0x0700B308
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_tsu, "levels/menu/main_menu_seg7.0B308.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_tsu, "levels/menu/main_menu_seg7.0B308.ia8.inc.c", 0x002a4730, 23312, 0x0000b308, 64);
 
 // 0x0700B348
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_te, "levels/menu/main_menu_seg7.0B348.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_te, "levels/menu/main_menu_seg7.0B348.ia8.inc.c", 0x002a4730, 23312, 0x0000b348, 64);
 
 // 0x0700B388
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_to, "levels/menu/main_menu_seg7.0B388.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_to, "levels/menu/main_menu_seg7.0B388.ia8.inc.c", 0x002a4730, 23312, 0x0000b388, 64);
 
 // 0x0700B3C8
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_na, "levels/menu/main_menu_seg7.0B3C8.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_na, "levels/menu/main_menu_seg7.0B3C8.ia8.inc.c", 0x002a4730, 23312, 0x0000b3c8, 64);
 
 // 0x0700B408
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_ni, "levels/menu/main_menu_seg7.0B408.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_ni, "levels/menu/main_menu_seg7.0B408.ia8.inc.c", 0x002a4730, 23312, 0x0000b408, 64);
 
 // 0x0700B448
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_nu, "levels/menu/main_menu_seg7.0B448.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_nu, "levels/menu/main_menu_seg7.0B448.ia8.inc.c", 0x002a4730, 23312, 0x0000b448, 64);
 
 // 0x0700B488
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_ne, "levels/menu/main_menu_seg7.0B488.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_ne, "levels/menu/main_menu_seg7.0B488.ia8.inc.c", 0x002a4730, 23312, 0x0000b488, 64);
 
 // 0x0700B4C8
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_no, "levels/menu/main_menu_seg7.0B4C8.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_no, "levels/menu/main_menu_seg7.0B4C8.ia8.inc.c", 0x002a4730, 23312, 0x0000b4c8, 64);
 
 // 0x0700B508
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_ha, "levels/menu/main_menu_seg7.0B508.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_ha, "levels/menu/main_menu_seg7.0B508.ia8.inc.c", 0x002a4730, 23312, 0x0000b508, 64);
 
 // 0x0700B548
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_hi, "levels/menu/main_menu_seg7.0B548.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_hi, "levels/menu/main_menu_seg7.0B548.ia8.inc.c", 0x002a4730, 23312, 0x0000b548, 64);
 
 // 0x0700B588
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_hu, "levels/menu/main_menu_seg7.0B588.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_hu, "levels/menu/main_menu_seg7.0B588.ia8.inc.c", 0x002a4730, 23312, 0x0000b588, 64);
 
 // 0x0700B5C8
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_he, "levels/menu/main_menu_seg7.0B5C8.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_he, "levels/menu/main_menu_seg7.0B5C8.ia8.inc.c", 0x002a4730, 23312, 0x0000b5c8, 64);
 
 // 0x0700B608
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_ho, "levels/menu/main_menu_seg7.0B608.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_ho, "levels/menu/main_menu_seg7.0B608.ia8.inc.c", 0x002a4730, 23312, 0x0000b608, 64);
 
 // 0x0700B648
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_ma, "levels/menu/main_menu_seg7.0B648.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_ma, "levels/menu/main_menu_seg7.0B648.ia8.inc.c", 0x002a4730, 23312, 0x0000b648, 64);
 
 // 0x0700B688
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_mi, "levels/menu/main_menu_seg7.0B688.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_mi, "levels/menu/main_menu_seg7.0B688.ia8.inc.c", 0x002a4730, 23312, 0x0000b688, 64);
 
 // 0x0700B6C8
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_mu, "levels/menu/main_menu_seg7.0B6C8.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_mu, "levels/menu/main_menu_seg7.0B6C8.ia8.inc.c", 0x002a4730, 23312, 0x0000b6c8, 64);
 
 // 0x0700B708
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_me, "levels/menu/main_menu_seg7.0B708.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_me, "levels/menu/main_menu_seg7.0B708.ia8.inc.c", 0x002a4730, 23312, 0x0000b708, 64);
 
 // 0x0700B748
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_mo, "levels/menu/main_menu_seg7.0B748.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_mo, "levels/menu/main_menu_seg7.0B748.ia8.inc.c", 0x002a4730, 23312, 0x0000b748, 64);
 
 // 0x0700B788
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_ya, "levels/menu/main_menu_seg7.0B788.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_ya, "levels/menu/main_menu_seg7.0B788.ia8.inc.c", 0x002a4730, 23312, 0x0000b788, 64);
 
 // 0x0700B7C8
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_yu, "levels/menu/main_menu_seg7.0B7C8.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_yu, "levels/menu/main_menu_seg7.0B7C8.ia8.inc.c", 0x002a4730, 23312, 0x0000b7c8, 64);
 
 // 0x0700B808
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_yo, "levels/menu/main_menu_seg7.0B808.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_yo, "levels/menu/main_menu_seg7.0B808.ia8.inc.c", 0x002a4730, 23312, 0x0000b808, 64);
 
 // 0x0700B848
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_ra, "levels/menu/main_menu_seg7.0B848.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_ra, "levels/menu/main_menu_seg7.0B848.ia8.inc.c", 0x002a4730, 23312, 0x0000b848, 64);
 
 // 0x0700B888
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_ri, "levels/menu/main_menu_seg7.0B888.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_ri, "levels/menu/main_menu_seg7.0B888.ia8.inc.c", 0x002a4730, 23312, 0x0000b888, 64);
 
 // 0x0700B8C8
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_ru, "levels/menu/main_menu_seg7.0B8C8.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_ru, "levels/menu/main_menu_seg7.0B8C8.ia8.inc.c", 0x002a4730, 23312, 0x0000b8c8, 64);
 
 // 0x0700B908
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_re, "levels/menu/main_menu_seg7.0B908.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_re, "levels/menu/main_menu_seg7.0B908.ia8.inc.c", 0x002a4730, 23312, 0x0000b908, 64);
 
 // 0x0700B948
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_ro, "levels/menu/main_menu_seg7.0B948.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_ro, "levels/menu/main_menu_seg7.0B948.ia8.inc.c", 0x002a4730, 23312, 0x0000b948, 64);
 
 // 0x0700B988
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_wa, "levels/menu/main_menu_seg7.0B988.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_wa, "levels/menu/main_menu_seg7.0B988.ia8.inc.c", 0x002a4730, 23312, 0x0000b988, 64);
 
 // 0x0700B9C8
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_wo, "levels/menu/main_menu_seg7.0B9C8.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_wo, "levels/menu/main_menu_seg7.0B9C8.ia8.inc.c", 0x002a4730, 23312, 0x0000b9c8, 64);
 
 // 0x0700BA08
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_n, "levels/menu/main_menu_seg7.0BA08.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_n, "levels/menu/main_menu_seg7.0BA08.ia8.inc.c", 0x002a4730, 23312, 0x0000ba08, 64);
 
 // 0x0700BA48
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_small_a, "levels/menu/main_menu_seg7.0BA48.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_small_a, "levels/menu/main_menu_seg7.0BA48.ia8.inc.c", 0x002a4730, 23312, 0x0000ba48, 64);
 
 // 0x0700BA88
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_small_i, "levels/menu/main_menu_seg7.0BA88.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_small_i, "levels/menu/main_menu_seg7.0BA88.ia8.inc.c", 0x002a4730, 23312, 0x0000ba88, 64);
 
 // 0x0700BAC8
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_small_u, "levels/menu/main_menu_seg7.0BAC8.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_small_u, "levels/menu/main_menu_seg7.0BAC8.ia8.inc.c", 0x002a4730, 23312, 0x0000bac8, 64);
 
 // 0x0700BB08
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_small_e, "levels/menu/main_menu_seg7.0BB08.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_small_e, "levels/menu/main_menu_seg7.0BB08.ia8.inc.c", 0x002a4730, 23312, 0x0000bb08, 64);
 
 // 0x0700BB48
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_small_o, "levels/menu/main_menu_seg7.0BB48.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_small_o, "levels/menu/main_menu_seg7.0BB48.ia8.inc.c", 0x002a4730, 23312, 0x0000bb48, 64);
 
 // 0x0700BB88
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_small_ka, "levels/menu/main_menu_seg7.0BB88.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_small_ka, "levels/menu/main_menu_seg7.0BB88.ia8.inc.c", 0x002a4730, 23312, 0x0000bb88, 64);
 
 // 0x0700BBC8
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_small_yu, "levels/menu/main_menu_seg7.0BBC8.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_small_yu, "levels/menu/main_menu_seg7.0BBC8.ia8.inc.c", 0x002a4730, 23312, 0x0000bbc8, 64);
 
 // 0x0700BC08
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_small_yo, "levels/menu/main_menu_seg7.0BC08.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_small_yo, "levels/menu/main_menu_seg7.0BC08.ia8.inc.c", 0x002a4730, 23312, 0x0000bc08, 64);
 
 // 0x0700BC48
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_small_tsu, "levels/menu/main_menu_seg7.0BC48.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_hiragana_small_tsu, "levels/menu/main_menu_seg7.0BC48.ia8.inc.c", 0x002a4730, 23312, 0x0000bc48, 64);
 
 // 0x0700BC88
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_handakuten, "levels/menu/main_menu_seg7.0BC88.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_handakuten, "levels/menu/main_menu_seg7.0BC88.ia8.inc.c", 0x002a4730, 23312, 0x0000bc88, 64);
 
 // 0x0700BCC8
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_dakuten, "levels/menu/main_menu_seg7.0BCC8.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_dakuten, "levels/menu/main_menu_seg7.0BCC8.ia8.inc.c", 0x002a4730, 23312, 0x0000bcc8, 64);
 
 // 0x0700BD08
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_long_vowel, "levels/menu/main_menu_seg7.0BD08.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_long_vowel, "levels/menu/main_menu_seg7.0BD08.ia8.inc.c", 0x002a4730, 23312, 0x0000bd08, 64);
 
 // 0x0700BD48
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_a, "levels/menu/main_menu_seg7.0BD48.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_a, "levels/menu/main_menu_seg7.0BD48.ia8.inc.c", 0x002a4730, 23312, 0x0000bd48, 64);
 
 // 0x0700BD88
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_i, "levels/menu/main_menu_seg7.0BD88.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_i, "levels/menu/main_menu_seg7.0BD88.ia8.inc.c", 0x002a4730, 23312, 0x0000bd88, 64);
 
 // 0x0700BDC8
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_u, "levels/menu/main_menu_seg7.0BDC8.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_u, "levels/menu/main_menu_seg7.0BDC8.ia8.inc.c", 0x002a4730, 23312, 0x0000bdc8, 64);
 
 // 0x0700BE08
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_e, "levels/menu/main_menu_seg7.0BE08.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_e, "levels/menu/main_menu_seg7.0BE08.ia8.inc.c", 0x002a4730, 23312, 0x0000be08, 64);
 
 // 0x0700BE48
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_o, "levels/menu/main_menu_seg7.0BE48.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_o, "levels/menu/main_menu_seg7.0BE48.ia8.inc.c", 0x002a4730, 23312, 0x0000be48, 64);
 
 // 0x0700BE88
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_ka, "levels/menu/main_menu_seg7.0BE88.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_ka, "levels/menu/main_menu_seg7.0BE88.ia8.inc.c", 0x002a4730, 23312, 0x0000be88, 64);
 
 // 0x0700BEC8
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_ki, "levels/menu/main_menu_seg7.0BEC8.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_ki, "levels/menu/main_menu_seg7.0BEC8.ia8.inc.c", 0x002a4730, 23312, 0x0000bec8, 64);
 
 // 0x0700BF08
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_ku, "levels/menu/main_menu_seg7.0BF08.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_ku, "levels/menu/main_menu_seg7.0BF08.ia8.inc.c", 0x002a4730, 23312, 0x0000bf08, 64);
 
 // 0x0700BF48
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_ke, "levels/menu/main_menu_seg7.0BF48.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_ke, "levels/menu/main_menu_seg7.0BF48.ia8.inc.c", 0x002a4730, 23312, 0x0000bf48, 64);
 
 // 0x0700BF88
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_ko, "levels/menu/main_menu_seg7.0BF88.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_ko, "levels/menu/main_menu_seg7.0BF88.ia8.inc.c", 0x002a4730, 23312, 0x0000bf88, 64);
 
 // 0x0700BFC8
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_sa, "levels/menu/main_menu_seg7.0BFC8.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_sa, "levels/menu/main_menu_seg7.0BFC8.ia8.inc.c", 0x002a4730, 23312, 0x0000bfc8, 64);
 
 // 0x0700C008
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_shi, "levels/menu/main_menu_seg7.0C008.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_shi, "levels/menu/main_menu_seg7.0C008.ia8.inc.c", 0x002a4730, 23312, 0x0000c008, 64);
 
 // 0x0700C048
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_su, "levels/menu/main_menu_seg7.0C048.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_su, "levels/menu/main_menu_seg7.0C048.ia8.inc.c", 0x002a4730, 23312, 0x0000c048, 64);
 
 // 0x0700C088
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_se, "levels/menu/main_menu_seg7.0C088.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_se, "levels/menu/main_menu_seg7.0C088.ia8.inc.c", 0x002a4730, 23312, 0x0000c088, 64);
 
 // 0x0700C0C8
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_so, "levels/menu/main_menu_seg7.0C0C8.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_so, "levels/menu/main_menu_seg7.0C0C8.ia8.inc.c", 0x002a4730, 23312, 0x0000c0c8, 64);
 
 // 0x0700C108
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_ta, "levels/menu/main_menu_seg7.0C108.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_ta, "levels/menu/main_menu_seg7.0C108.ia8.inc.c", 0x002a4730, 23312, 0x0000c108, 64);
 
 // 0x0700C148
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_chi, "levels/menu/main_menu_seg7.0C148.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_chi, "levels/menu/main_menu_seg7.0C148.ia8.inc.c", 0x002a4730, 23312, 0x0000c148, 64);
 
 // 0x0700C188
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_tsu, "levels/menu/main_menu_seg7.0C188.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_tsu, "levels/menu/main_menu_seg7.0C188.ia8.inc.c", 0x002a4730, 23312, 0x0000c188, 64);
 
 // 0x0700C1C8
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_te, "levels/menu/main_menu_seg7.0C1C8.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_te, "levels/menu/main_menu_seg7.0C1C8.ia8.inc.c", 0x002a4730, 23312, 0x0000c1c8, 64);
 
 // 0x0700C208
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_to, "levels/menu/main_menu_seg7.0C208.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_to, "levels/menu/main_menu_seg7.0C208.ia8.inc.c", 0x002a4730, 23312, 0x0000c208, 64);
 
 // 0x0700C248
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_na, "levels/menu/main_menu_seg7.0C248.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_na, "levels/menu/main_menu_seg7.0C248.ia8.inc.c", 0x002a4730, 23312, 0x0000c248, 64);
 
 // 0x0700C288
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_ni, "levels/menu/main_menu_seg7.0C288.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_ni, "levels/menu/main_menu_seg7.0C288.ia8.inc.c", 0x002a4730, 23312, 0x0000c288, 64);
 
 // 0x0700C2C8
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_nu, "levels/menu/main_menu_seg7.0C2C8.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_nu, "levels/menu/main_menu_seg7.0C2C8.ia8.inc.c", 0x002a4730, 23312, 0x0000c2c8, 64);
 
 // 0x0700C308
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_ne, "levels/menu/main_menu_seg7.0C308.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_ne, "levels/menu/main_menu_seg7.0C308.ia8.inc.c", 0x002a4730, 23312, 0x0000c308, 64);
 
 // 0x0700C348
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_no, "levels/menu/main_menu_seg7.0C348.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_no, "levels/menu/main_menu_seg7.0C348.ia8.inc.c", 0x002a4730, 23312, 0x0000c348, 64);
 
 // 0x0700C388
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_ha, "levels/menu/main_menu_seg7.0C388.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_ha, "levels/menu/main_menu_seg7.0C388.ia8.inc.c", 0x002a4730, 23312, 0x0000c388, 64);
 
 // 0x0700C3C8
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_hi, "levels/menu/main_menu_seg7.0C3C8.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_hi, "levels/menu/main_menu_seg7.0C3C8.ia8.inc.c", 0x002a4730, 23312, 0x0000c3c8, 64);
 
 // 0x0700C408
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_hu, "levels/menu/main_menu_seg7.0C408.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_hu, "levels/menu/main_menu_seg7.0C408.ia8.inc.c", 0x002a4730, 23312, 0x0000c408, 64);
 
 // 0x0700C448
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_he, "levels/menu/main_menu_seg7.0C448.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_he, "levels/menu/main_menu_seg7.0C448.ia8.inc.c", 0x002a4730, 23312, 0x0000b5c8, 64);
 
 // 0x0700C488
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_ho, "levels/menu/main_menu_seg7.0C488.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_ho, "levels/menu/main_menu_seg7.0C488.ia8.inc.c", 0x002a4730, 23312, 0x0000c488, 64);
 
 // 0x0700C4C8
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_ma, "levels/menu/main_menu_seg7.0C4C8.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_ma, "levels/menu/main_menu_seg7.0C4C8.ia8.inc.c", 0x002a4730, 23312, 0x0000c4c8, 64);
 
 // 0x0700C508
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_mi, "levels/menu/main_menu_seg7.0C508.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_mi, "levels/menu/main_menu_seg7.0C508.ia8.inc.c", 0x002a4730, 23312, 0x0000c508, 64);
 
 // 0x0700C548
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_mu, "levels/menu/main_menu_seg7.0C548.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_mu, "levels/menu/main_menu_seg7.0C548.ia8.inc.c", 0x002a4730, 23312, 0x0000c548, 64);
 
 // 0x0700C588
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_me, "levels/menu/main_menu_seg7.0C588.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_me, "levels/menu/main_menu_seg7.0C588.ia8.inc.c", 0x002a4730, 23312, 0x0000c588, 64);
 
 // 0x0700C5C8
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_mo, "levels/menu/main_menu_seg7.0C5C8.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_mo, "levels/menu/main_menu_seg7.0C5C8.ia8.inc.c", 0x002a4730, 23312, 0x0000c5c8, 64);
 
 // 0x0700C608
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_ya, "levels/menu/main_menu_seg7.0C608.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_ya, "levels/menu/main_menu_seg7.0C608.ia8.inc.c", 0x002a4730, 23312, 0x0000c608, 64);
 
 // 0x0700C648
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_yu, "levels/menu/main_menu_seg7.0C648.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_yu, "levels/menu/main_menu_seg7.0C648.ia8.inc.c", 0x002a4730, 23312, 0x0000c648, 64);
 
 // 0x0700C688
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_yo, "levels/menu/main_menu_seg7.0C688.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_yo, "levels/menu/main_menu_seg7.0C688.ia8.inc.c", 0x002a4730, 23312, 0x0000c688, 64);
 
 // 0x0700C6C8
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_ra, "levels/menu/main_menu_seg7.0C6C8.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_ra, "levels/menu/main_menu_seg7.0C6C8.ia8.inc.c", 0x002a4730, 23312, 0x0000c6c8, 64);
 
 // 0x0700C708
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_ri, "levels/menu/main_menu_seg7.0C708.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_ri, "levels/menu/main_menu_seg7.0C708.ia8.inc.c", 0x002a4730, 23312, 0x0000c708, 64);
 
 // 0x0700C748
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_ru, "levels/menu/main_menu_seg7.0C748.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_ru, "levels/menu/main_menu_seg7.0C748.ia8.inc.c", 0x002a4730, 23312, 0x0000c748, 64);
 
 // 0x0700C788
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_re, "levels/menu/main_menu_seg7.0C788.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_re, "levels/menu/main_menu_seg7.0C788.ia8.inc.c", 0x002a4730, 23312, 0x0000c788, 64);
 
 // 0x0700C7C8
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_ro, "levels/menu/main_menu_seg7.0C7C8.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_ro, "levels/menu/main_menu_seg7.0C7C8.ia8.inc.c", 0x002a4730, 23312, 0x0000c7c8, 64);
 
 // 0x0700C808
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_wa, "levels/menu/main_menu_seg7.0C808.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_wa, "levels/menu/main_menu_seg7.0C808.ia8.inc.c", 0x002a4730, 23312, 0x0000c808, 64);
 
 // 0x0700C848
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_wo, "levels/menu/main_menu_seg7.0C848.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_wo, "levels/menu/main_menu_seg7.0C848.ia8.inc.c", 0x002a4730, 23312, 0x0000c848, 64);
 
 // 0x0700C888
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_n, "levels/menu/main_menu_seg7.0C888.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_n, "levels/menu/main_menu_seg7.0C888.ia8.inc.c", 0x002a4730, 23312, 0x0000c888, 64);
 
 // 0x0700C8C8
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_small_a, "levels/menu/main_menu_seg7.0C8C8.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_small_a, "levels/menu/main_menu_seg7.0C8C8.ia8.inc.c", 0x002a4730, 23312, 0x0000c8c8, 64);
 
 // 0x0700C908
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_small_i, "levels/menu/main_menu_seg7.0C908.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_small_i, "levels/menu/main_menu_seg7.0C908.ia8.inc.c", 0x002a4730, 23312, 0x0000c908, 64);
 
 // 0x0700C948
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_small_u, "levels/menu/main_menu_seg7.0C948.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_small_u, "levels/menu/main_menu_seg7.0C948.ia8.inc.c", 0x002a4730, 23312, 0x0000c948, 64);
 
 // 0x0700C988
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_small_e, "levels/menu/main_menu_seg7.0C988.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_small_e, "levels/menu/main_menu_seg7.0C988.ia8.inc.c", 0x002a4730, 23312, 0x0000c988, 64);
 
 // 0x0700C9C8
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_small_o, "levels/menu/main_menu_seg7.0C9C8.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_small_o, "levels/menu/main_menu_seg7.0C9C8.ia8.inc.c", 0x002a4730, 23312, 0x0000c9c8, 64);
 
 // 0x0700CA08
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_small_ka, "levels/menu/main_menu_seg7.0CA08.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_small_ka, "levels/menu/main_menu_seg7.0CA08.ia8.inc.c", 0x002a4730, 23312, 0x0000ca08, 64);
 
 // 0x0700CA48
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_small_yu, "levels/menu/main_menu_seg7.0CA48.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_small_yu, "levels/menu/main_menu_seg7.0CA48.ia8.inc.c", 0x002a4730, 23312, 0x0000ca48, 64);
 
 // 0x0700CA88
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_small_yo, "levels/menu/main_menu_seg7.0CA88.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_small_yo, "levels/menu/main_menu_seg7.0CA88.ia8.inc.c", 0x002a4730, 23312, 0x0000ca88, 64);
 
 // 0x0700CAC8
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_small_tsu, "levels/menu/main_menu_seg7.0CAC8.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_katakana_small_tsu, "levels/menu/main_menu_seg7.0CAC8.ia8.inc.c", 0x002a4730, 23312, 0x0000cac8, 64);
 
 // 0x0700CB08
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_A, "levels/menu/main_menu_seg7.0CB08.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_A, "levels/menu/main_menu_seg7.0CB08.ia8.inc.c", 0x002a4730, 23312, 0x0000cb08, 64);
 
 // 0x0700CB48
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_B, "levels/menu/main_menu_seg7.0CB48.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_B, "levels/menu/main_menu_seg7.0CB48.ia8.inc.c", 0x002a4730, 23312, 0x0000cb48, 64);
 
 // 0x0700CB88
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_C, "levels/menu/main_menu_seg7.0CB88.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_C, "levels/menu/main_menu_seg7.0CB88.ia8.inc.c", 0x002a4730, 23312, 0x0000cb88, 64);
 
 // 0x0700CBC8
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_D, "levels/menu/main_menu_seg7.0CBC8.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_D, "levels/menu/main_menu_seg7.0CBC8.ia8.inc.c", 0x002a4730, 23312, 0x0000cbc8, 64);
 
 // 0x0700CC08
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_coin, "levels/menu/main_menu_seg7.0CC08.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_coin, "levels/menu/main_menu_seg7.0CC08.ia8.inc.c", 0x002a4730, 23312, 0x0000cc08, 64);
 
 // 0x0700CC48
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_star_filled, "levels/menu/main_menu_seg7.0CC48.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_star_filled, "levels/menu/main_menu_seg7.0CC48.ia8.inc.c", 0x002a4730, 23312, 0x0000cc48, 64);
 
 // 0x0700CC88
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_multiply, "levels/menu/main_menu_seg7.0CC88.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_multiply, "levels/menu/main_menu_seg7.0CC88.ia8.inc.c", 0x002a4730, 23312, 0x0000cc88, 64);
 
 // 0x0700CCC8
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_exclamation, "levels/menu/main_menu_seg7.0CCC8.ia8.inc.c", 0x0, 0, 0x0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_jp_exclamation, "levels/menu/main_menu_seg7.0CCC8.ia8.inc.c", 0x002a4730, 23312, 0x0000ccc8, 64);
 
 #else
 
 // 0x0700AC40
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_0, "levels/menu/main_menu_seg7_us.0AC40.ia8.inc.c", 0x002a65b0, 22255, 0x0000ac40, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_0, "levels/menu/main_menu_seg7_us.0AC40.ia8.inc.c", 0x002a4730, 23312, 0x0000ac40, 64);
 
 // 0x0700AC80
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_1, "levels/menu/main_menu_seg7_us.0AC80.ia8.inc.c", 0x002a65b0, 22255, 0x0000ac80, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_1, "levels/menu/main_menu_seg7_us.0AC80.ia8.inc.c", 0x002a4730, 23312, 0x0000ac80, 64);
 
 // 0x0700ACC0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_2, "levels/menu/main_menu_seg7_us.0ACC0.ia8.inc.c", 0x002a65b0, 22255, 0x0000acc0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_2, "levels/menu/main_menu_seg7_us.0ACC0.ia8.inc.c", 0x002a4730, 23312, 0x0000acc0, 64);
 
 // 0x0700AD00
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_3, "levels/menu/main_menu_seg7_us.0AD00.ia8.inc.c", 0x002a65b0, 22255, 0x0000ad00, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_3, "levels/menu/main_menu_seg7_us.0AD00.ia8.inc.c", 0x002a4730, 23312, 0x0000ad00, 64);
 
 // 0x0700AD40
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_4, "levels/menu/main_menu_seg7_us.0AD40.ia8.inc.c", 0x002a65b0, 22255, 0x0000ad40, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_4, "levels/menu/main_menu_seg7_us.0AD40.ia8.inc.c", 0x002a4730, 23312, 0x0000ad40, 64);
 
 // 0x0700AD80
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_5, "levels/menu/main_menu_seg7_us.0AD80.ia8.inc.c", 0x002a65b0, 22255, 0x0000ad80, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_5, "levels/menu/main_menu_seg7_us.0AD80.ia8.inc.c", 0x002a4730, 23312, 0x0000ad80, 64);
 
 // 0x0700ADC0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_6, "levels/menu/main_menu_seg7_us.0ADC0.ia8.inc.c", 0x002a65b0, 22255, 0x0000adc0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_6, "levels/menu/main_menu_seg7_us.0ADC0.ia8.inc.c", 0x002a4730, 23312, 0x0000adc0, 64);
 
 // 0x0700AE00
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_7, "levels/menu/main_menu_seg7_us.0AE00.ia8.inc.c", 0x002a65b0, 22255, 0x0000ae00, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_7, "levels/menu/main_menu_seg7_us.0AE00.ia8.inc.c", 0x002a4730, 23312, 0x0000ae00, 64);
 
 // 0x0700AE40
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_8, "levels/menu/main_menu_seg7_us.0AE40.ia8.inc.c", 0x002a65b0, 22255, 0x0000ae40, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_8, "levels/menu/main_menu_seg7_us.0AE40.ia8.inc.c", 0x002a4730, 23312, 0x0000ae40, 64);
 
 // 0x0700AE80
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_9, "levels/menu/main_menu_seg7_us.0AE80.ia8.inc.c", 0x002a65b0, 22255, 0x0000ae80, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_9, "levels/menu/main_menu_seg7_us.0AE80.ia8.inc.c", 0x002a4730, 23312, 0x0000ae80, 64);
 
 // 0x0700AEC0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_A, "levels/menu/main_menu_seg7_us.0AEC0.ia8.inc.c", 0x002a65b0, 22255, 0x0000aec0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_A, "levels/menu/main_menu_seg7_us.0AEC0.ia8.inc.c", 0x002a4730, 23312, 0x0000aec0, 64);
 
 // 0x0700AF00
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_B, "levels/menu/main_menu_seg7_us.0AF00.ia8.inc.c", 0x002a65b0, 22255, 0x0000af00, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_B, "levels/menu/main_menu_seg7_us.0AF00.ia8.inc.c", 0x002a4730, 23312, 0x0000af00, 64);
 
 // 0x0700AF40
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_C, "levels/menu/main_menu_seg7_us.0AF40.ia8.inc.c", 0x002a65b0, 22255, 0x0000af40, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_C, "levels/menu/main_menu_seg7_us.0AF40.ia8.inc.c", 0x002a4730, 23312, 0x0000af40, 64);
 
 #ifdef VERSION_EU
 // 0x0700AF80
@@ -874,86 +874,86 @@ ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_D, "levels/menu/main_menu_seg7_eu.
 #else
 
 // 0x0700AF80
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_D, "levels/menu/main_menu_seg7_us.0AF80.ia8.inc.c", 0x002a65b0, 22255, 0x0000af80, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_D, "levels/menu/main_menu_seg7_us.0AF80.ia8.inc.c", 0x002a4730, 23312, 0x0000af80, 64);
 #endif
 
 // 0x0700AFC0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_E, "levels/menu/main_menu_seg7_us.0AFC0.ia8.inc.c", 0x002a65b0, 22255, 0x0000afc0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_E, "levels/menu/main_menu_seg7_us.0AFC0.ia8.inc.c", 0x002a4730, 23312, 0x0000afc0, 64);
 
 // 0x0700B000
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_F, "levels/menu/main_menu_seg7_us.0B000.ia8.inc.c", 0x002a65b0, 22255, 0x0000b000, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_F, "levels/menu/main_menu_seg7_us.0B000.ia8.inc.c", 0x002a4730, 23312, 0x0000b000, 64);
 
 // 0x0700B040
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_G, "levels/menu/main_menu_seg7_us.0B040.ia8.inc.c", 0x002a65b0, 22255, 0x0000b040, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_G, "levels/menu/main_menu_seg7_us.0B040.ia8.inc.c", 0x002a4730, 23312, 0x0000b040, 64);
 
 // 0x0700B080
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_H, "levels/menu/main_menu_seg7_us.0B080.ia8.inc.c", 0x002a65b0, 22255, 0x0000b080, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_H, "levels/menu/main_menu_seg7_us.0B080.ia8.inc.c", 0x002a4730, 23312, 0x0000b080, 64);
 
 // 0x0700B0C0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_I, "levels/menu/main_menu_seg7_us.0B0C0.ia8.inc.c", 0x002a65b0, 22255, 0x0000b0c0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_I, "levels/menu/main_menu_seg7_us.0B0C0.ia8.inc.c", 0x002a4730, 23312, 0x0000b0c0, 64);
 
 // 0x0700B100
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_J, "levels/menu/main_menu_seg7_us.0B100.ia8.inc.c", 0x002a65b0, 22255, 0x0000b100, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_J, "levels/menu/main_menu_seg7_us.0B100.ia8.inc.c", 0x002a4730, 23312, 0x0000b100, 64);
 
 // 0x0700B140
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_K, "levels/menu/main_menu_seg7_us.0B140.ia8.inc.c", 0x002a65b0, 22255, 0x0000b140, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_K, "levels/menu/main_menu_seg7_us.0B140.ia8.inc.c", 0x002a4730, 23312, 0x0000b140, 64);
 
 // 0x0700B180
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_L, "levels/menu/main_menu_seg7_us.0B180.ia8.inc.c", 0x002a65b0, 22255, 0x0000b180, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_L, "levels/menu/main_menu_seg7_us.0B180.ia8.inc.c", 0x002a4730, 23312, 0x0000b180, 64);
 
 // 0x0700B1C0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_M, "levels/menu/main_menu_seg7_us.0B1C0.ia8.inc.c", 0x002a65b0, 22255, 0x0000b1c0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_M, "levels/menu/main_menu_seg7_us.0B1C0.ia8.inc.c", 0x002a4730, 23312, 0x0000b1c0, 64);
 
 // 0x0700B200
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_N, "levels/menu/main_menu_seg7_us.0B200.ia8.inc.c", 0x002a65b0, 22255, 0x0000b200, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_N, "levels/menu/main_menu_seg7_us.0B200.ia8.inc.c", 0x002a4730, 23312, 0x0000b200, 64);
 
 // 0x0700B240
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_O, "levels/menu/main_menu_seg7_us.0B240.ia8.inc.c", 0x002a65b0, 22255, 0x0000b240, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_O, "levels/menu/main_menu_seg7_us.0B240.ia8.inc.c", 0x002a4730, 23312, 0x0000b240, 64);
 
 // 0x0700B280
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_P, "levels/menu/main_menu_seg7_us.0B280.ia8.inc.c", 0x002a65b0, 22255, 0x0000b280, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_P, "levels/menu/main_menu_seg7_us.0B280.ia8.inc.c", 0x002a4730, 23312, 0x0000b280, 64);
 
 // 0x0700B2C0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_Q, "levels/menu/main_menu_seg7_us.0B2C0.ia8.inc.c", 0x002a65b0, 22255, 0x0000b2c0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_Q, "levels/menu/main_menu_seg7_us.0B2C0.ia8.inc.c", 0x002a4730, 23312, 0x0000b2c0, 64);
 
 // 0x0700B300
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_R, "levels/menu/main_menu_seg7_us.0B300.ia8.inc.c", 0x002a65b0, 22255, 0x0000b300, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_R, "levels/menu/main_menu_seg7_us.0B300.ia8.inc.c", 0x002a4730, 23312, 0x0000b300, 64);
 
 // 0x0700B340
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_S, "levels/menu/main_menu_seg7_us.0B340.ia8.inc.c", 0x002a65b0, 22255, 0x0000b340, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_S, "levels/menu/main_menu_seg7_us.0B340.ia8.inc.c", 0x002a4730, 23312, 0x0000b340, 64);
 
 // 0x0700B380
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_T, "levels/menu/main_menu_seg7_us.0B380.ia8.inc.c", 0x002a65b0, 22255, 0x0000b380, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_T, "levels/menu/main_menu_seg7_us.0B380.ia8.inc.c", 0x002a4730, 23312, 0x0000b380, 64);
 
 // 0x0700B3C0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_U, "levels/menu/main_menu_seg7_us.0B3C0.ia8.inc.c", 0x002a65b0, 22255, 0x0000b3c0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_U, "levels/menu/main_menu_seg7_us.0B3C0.ia8.inc.c", 0x002a4730, 23312, 0x0000b3c0, 64);
 
 // 0x0700B400
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_V, "levels/menu/main_menu_seg7_us.0B400.ia8.inc.c", 0x002a65b0, 22255, 0x0000b400, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_V, "levels/menu/main_menu_seg7_us.0B400.ia8.inc.c", 0x002a4730, 23312, 0x0000b400, 64);
 
 // 0x0700B440
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_W, "levels/menu/main_menu_seg7_us.0B440.ia8.inc.c", 0x002a65b0, 22255, 0x0000b440, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_W, "levels/menu/main_menu_seg7_us.0B440.ia8.inc.c", 0x002a4730, 23312, 0x0000b440, 64);
 
 // 0x0700B480
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_X, "levels/menu/main_menu_seg7_us.0B480.ia8.inc.c", 0x002a65b0, 22255, 0x0000b480, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_X, "levels/menu/main_menu_seg7_us.0B480.ia8.inc.c", 0x002a4730, 23312, 0x0000b480, 64);
 
 // 0x0700B4C0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_Y, "levels/menu/main_menu_seg7_us.0B4C0.ia8.inc.c", 0x002a65b0, 22255, 0x0000b4c0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_Y, "levels/menu/main_menu_seg7_us.0B4C0.ia8.inc.c", 0x002a4730, 23312, 0x0000b4c0, 64);
 
 // 0x0700B500
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_Z, "levels/menu/main_menu_seg7_us.0B500.ia8.inc.c", 0x002a65b0, 22255, 0x0000b500, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_Z, "levels/menu/main_menu_seg7_us.0B500.ia8.inc.c", 0x002a4730, 23312, 0x0000b500, 64);
 
 // 0x0700B540
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_coin, "levels/menu/main_menu_seg7_us.0B540.ia8.inc.c", 0x002a65b0, 22255, 0x0000b540, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_coin, "levels/menu/main_menu_seg7_us.0B540.ia8.inc.c", 0x002a4730, 23312, 0x0000b540, 64);
 
 // 0x0700B580
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_multiply, "levels/menu/main_menu_seg7_us.0B580.ia8.inc.c", 0x002a65b0, 22255, 0x0000b580, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_multiply, "levels/menu/main_menu_seg7_us.0B580.ia8.inc.c", 0x002a4730, 23312, 0x0000b580, 64);
 
 // 0x0700B5C0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_star_filled, "levels/menu/main_menu_seg7_us.0B5C0.ia8.inc.c", 0x002a65b0, 22255, 0x0000b5c0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_star_filled, "levels/menu/main_menu_seg7_us.0B5C0.ia8.inc.c", 0x002a4730, 23312, 0x0000b5c0, 64);
 
 // 0x0700B600
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_dash, "levels/menu/main_menu_seg7_us.0B600.ia8.inc.c", 0x002a65b0, 22255, 0x0000b600, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_dash, "levels/menu/main_menu_seg7_us.0B600.ia8.inc.c", 0x002a4730, 23312, 0x0000b600, 64);
 
 #ifdef VERSION_EU
 // 0x0700B640
@@ -965,29 +965,29 @@ ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_apostrophe, "levels/menu/main_menu
 #else
 
 // 0x0700B640
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_comma, "levels/menu/main_menu_seg7_us.0B640.ia8.inc.c", 0x002a65b0, 22255, 0x0000b640, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_comma, "levels/menu/main_menu_seg7_us.0B640.ia8.inc.c", 0x002a4730, 23312, 0x0000b640, 64);
 
 // 0x0700B680
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_apostrophe, "levels/menu/main_menu_seg7_us.0B680.ia8.inc.c", 0x002a65b0, 22255, 0x0000b680, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_apostrophe, "levels/menu/main_menu_seg7_us.0B680.ia8.inc.c", 0x002a4730, 23312, 0x0000b680, 64);
 #endif
 
 // 0x0700B6C0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_exclamation, "levels/menu/main_menu_seg7_us.0B6C0.ia8.inc.c", 0x002a65b0, 22255, 0x0000b6c0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_exclamation, "levels/menu/main_menu_seg7_us.0B6C0.ia8.inc.c", 0x002a4730, 23312, 0x0000b6c0, 64);
 
 // 0x0700B700
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_question, "levels/menu/main_menu_seg7_us.0B700.ia8.inc.c", 0x002a65b0, 22255, 0x0000b700, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_question, "levels/menu/main_menu_seg7_us.0B700.ia8.inc.c", 0x002a4730, 23312, 0x0000b700, 64);
 
 // 0x0700B740
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_mface1, "levels/menu/main_menu_seg7_us.0B740.ia8.inc.c", 0x002a65b0, 22255, 0x0000b740, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_mface1, "levels/menu/main_menu_seg7_us.0B740.ia8.inc.c", 0x002a4730, 23312, 0x0000b740, 64);
 
 // 0x0700B780
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_mface2, "levels/menu/main_menu_seg7_us.0B780.ia8.inc.c", 0x002a65b0, 22255, 0x0000b780, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_mface2, "levels/menu/main_menu_seg7_us.0B780.ia8.inc.c", 0x002a4730, 23312, 0x0000b780, 64);
 
 // 0x0700B7C0
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_period, "levels/menu/main_menu_seg7_us.0B7C0.ia8.inc.c", 0x002a65b0, 22255, 0x0000b638, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_period, "levels/menu/main_menu_seg7_us.0B7C0.ia8.inc.c", 0x002a4730, 23312, 0x0000b638, 64);
 
 // 0x0700B800
-ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_ampersand, "levels/menu/main_menu_seg7_us.0B800.ia8.inc.c", 0x002a65b0, 22255, 0x0000b800, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_font_char_ampersand, "levels/menu/main_menu_seg7_us.0B800.ia8.inc.c", 0x002a4730, 23312, 0x0000b800, 64);
 #endif
 
 #ifdef VERSION_EU
@@ -1189,17 +1189,17 @@ ROM_ASSET_LOAD_TEXTURE(texture_menu_course_lower, "levels/menu/main_menu_seg7_eu
 #else
 
 // 0x0700D1A8 - 0x0700E1A8
-ROM_ASSET_LOAD_TEXTURE(texture_menu_course_upper, "levels/menu/main_menu_seg7.0D1A8.rgba16.inc.c", 0x002a65b0, 22255, 0x0000bce0, 4096);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_course_upper, "levels/menu/main_menu_seg7.0D1A8.rgba16.inc.c", 0x002a4730, 23312, 0x0000d1a8, 4096);
 
 // 0x0700E1A8 - 0x0700F1A8
-ROM_ASSET_LOAD_TEXTURE(texture_menu_course_lower, "levels/menu/main_menu_seg7.0E1A8.rgba16.inc.c", 0x002a65b0, 22255, 0x0000cce0, 4096);
+ROM_ASSET_LOAD_TEXTURE(texture_menu_course_lower, "levels/menu/main_menu_seg7.0E1A8.rgba16.inc.c", 0x002a4730, 23312, 0x0000e1a8, 4096);
 #endif
 
 // 0x0700F1A8 - 0x0700F1E8
-ROM_ASSET_LOAD_VTX(vertex_menu_course_upper, 0x002a65b0, 22255, 0x0000dce0, 64);
+ROM_ASSET_LOAD_VTX(vertex_menu_course_upper, 0x002a4730, 23312, 0x0000f1a8, 64);
 
 // 0x0700F1E8 - 0x0700F228
-ROM_ASSET_LOAD_VTX(vertex_menu_course_lower, 0x002a65b0, 22255, 0x0000dd20, 64);
+ROM_ASSET_LOAD_VTX(vertex_menu_course_lower, 0x002a4730, 23312, 0x0000f1e8, 64);
 
 // 0x0700F228 - 0x0700F2F8
 const Gfx dl_menu_rgba16_wood_course[] = {
@@ -1256,7 +1256,7 @@ const Gfx dl_menu_texture_kurs_upper[] = {
 #endif
 
 // 0x0700F2F8 - 0x0700F328
-ROM_ASSET_LOAD_COLLISION(main_menu_seg7_collision, 0x002a65b0, 22255, 0x0000de30, 48);
+ROM_ASSET_LOAD_COLLISION(main_menu_seg7_collision, 0x002a4730, 23312, 0x0000f2f8, 40);
 
 #ifdef VERSION_EU
 

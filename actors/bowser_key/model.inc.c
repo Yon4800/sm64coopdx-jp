@@ -16,40 +16,40 @@ ALIGNED8 const Texture bowser_key_right_texture[] = {
 };
 
 // 0x030156F8
-ROM_ASSET_LOAD_VTX(bowser_key_dl_vertex_group1, 0x00201410, 96653, 0x000156f8, 256);
+ROM_ASSET_LOAD_VTX(bowser_key_dl_vertex_group1, 0x001ff740, 96656, 0x000156f8, 256);
 
 // 0x030157F8
-ROM_ASSET_LOAD_VTX(bowser_key_dl_vertex_group2, 0x00201410, 96653, 0x000157f8, 256);
+ROM_ASSET_LOAD_VTX(bowser_key_dl_vertex_group2, 0x001ff740, 96656, 0x000157f8, 256);
 
 // 0x030158F8
-ROM_ASSET_LOAD_VTX(bowser_key_dl_vertex_group3, 0x00201410, 96653, 0x000158f8, 256);
+ROM_ASSET_LOAD_VTX(bowser_key_dl_vertex_group3, 0x001ff740, 96656, 0x000158f8, 256);
 
 // 0x030159F8
-ROM_ASSET_LOAD_VTX(bowser_key_dl_vertex_group4, 0x00201410, 96653, 0x000159f8, 256);
+ROM_ASSET_LOAD_VTX(bowser_key_dl_vertex_group4, 0x001ff740, 96656, 0x000159f8, 256);
 
 // 0x03015AF8
-ROM_ASSET_LOAD_VTX(bowser_key_dl_vertex_group5, 0x00201410, 96653, 0x00015af8, 256);
+ROM_ASSET_LOAD_VTX(bowser_key_dl_vertex_group5, 0x001ff740, 96656, 0x00015af8, 256);
 
 // 0x03015BF8
-ROM_ASSET_LOAD_VTX(bowser_key_dl_vertex_group6, 0x00201410, 96653, 0x00015bf8, 256);
+ROM_ASSET_LOAD_VTX(bowser_key_dl_vertex_group6, 0x001ff740, 96656, 0x00015bf8, 256);
 
 // 0x03015CF8
-ROM_ASSET_LOAD_VTX(bowser_key_dl_vertex_group7, 0x00201410, 96653, 0x00015cf8, 224);
+ROM_ASSET_LOAD_VTX(bowser_key_dl_vertex_group7, 0x001ff740, 96656, 0x00015cf8, 224);
 
 // 0x03015DD8
-ROM_ASSET_LOAD_VTX(bowser_key_dl_vertex_group8, 0x00201410, 96653, 0x00015dd8, 256);
+ROM_ASSET_LOAD_VTX(bowser_key_dl_vertex_group8, 0x001ff740, 96656, 0x00015dd8, 256);
 
 // 0x03015ED8
-ROM_ASSET_LOAD_VTX(bowser_key_dl_vertex_group9, 0x00201410, 96653, 0x00015ed8, 256);
+ROM_ASSET_LOAD_VTX(bowser_key_dl_vertex_group9, 0x001ff740, 96656, 0x00015ed8, 256);
 
 // 0x03015FD8
-ROM_ASSET_LOAD_VTX(bowser_key_dl_vertex_group10, 0x00201410, 96653, 0x00015fd8, 224);
+ROM_ASSET_LOAD_VTX(bowser_key_dl_vertex_group10, 0x001ff740, 96656, 0x00015fd8, 224);
 
 // 0x030160B8
-ROM_ASSET_LOAD_VTX(bowser_key_dl_vertex_group11, 0x00201410, 96653, 0x000160b8, 256);
+ROM_ASSET_LOAD_VTX(bowser_key_dl_vertex_group11, 0x001ff740, 96656, 0x000160b8, 256);
 
 // 0x030161B8
-ROM_ASSET_LOAD_VTX(bowser_key_dl_vertex_group12, 0x00201410, 96653, 0x000161b8, 64);
+ROM_ASSET_LOAD_VTX(bowser_key_dl_vertex_group12, 0x001ff740, 96656, 0x000161b8, 64);
 
 // 0x030161F8 - 0x03016530
 const Gfx bowser_key_dl[] = {

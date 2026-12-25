@@ -26,19 +26,19 @@ UNUSED static const Lights1 bookend_lights_unused4 = gdSPDefLights1(
 );
 
 // 0x05000060
-ROM_ASSET_LOAD_TEXTURE(bookend_seg5_texture_05000060, "actors/bookend/bookend_spine.rgba16.inc.c", 0x00166c60, 26968, 0x00000060, 1024);
+ROM_ASSET_LOAD_TEXTURE(bookend_seg5_texture_05000060, "actors/bookend/bookend_spine.rgba16.inc.c", 0x00165060, 26976, 0x00000060, 1024);
 
 // 0x05000460
-ROM_ASSET_LOAD_TEXTURE(bookend_seg5_texture_05000460, "actors/bookend/bookend_tooth.rgba16.inc.c", 0x00166c60, 26968, 0x00000460, 1024);
+ROM_ASSET_LOAD_TEXTURE(bookend_seg5_texture_05000460, "actors/bookend/bookend_tooth.rgba16.inc.c", 0x00165060, 26976, 0x00000460, 1024);
 
 // 0x05000860
-ROM_ASSET_LOAD_TEXTURE(bookend_seg5_texture_05000860, "actors/bookend/bookend_mouth.rgba16.inc.c", 0x00166c60, 26968, 0x00000860, 1024);
+ROM_ASSET_LOAD_TEXTURE(bookend_seg5_texture_05000860, "actors/bookend/bookend_mouth.rgba16.inc.c", 0x00165060, 26976, 0x00000860, 1024);
 
 // 0x05000C60
-ROM_ASSET_LOAD_TEXTURE(bookend_seg5_texture_05000C60, "actors/bookend/bookend_pages.rgba16.inc.c", 0x00166c60, 26968, 0x00000c60, 1024);
+ROM_ASSET_LOAD_TEXTURE(bookend_seg5_texture_05000C60, "actors/bookend/bookend_pages.rgba16.inc.c", 0x00165060, 26976, 0x00000c60, 1024);
 
 // 0x05001060
-ROM_ASSET_LOAD_TEXTURE(bookend_seg5_texture_05001060, "actors/bookend/bookend_cover.rgba16.inc.c", 0x00166c60, 26968, 0x00001060, 2048);
+ROM_ASSET_LOAD_TEXTURE(bookend_seg5_texture_05001060, "actors/bookend/bookend_cover.rgba16.inc.c", 0x00165060, 26976, 0x00001060, 2048);
 
 // 0x05001860
 static const Lights1 bookend_seg5_lights_05001860 = gdSPDefLights1(
@@ -47,10 +47,10 @@ static const Lights1 bookend_seg5_lights_05001860 = gdSPDefLights1(
 );
 
 // 0x05001878
-ROM_ASSET_LOAD_VTX(bookend_seg5_vertex_05001878, 0x00166c60, 26968, 0x00001878, 64);
+ROM_ASSET_LOAD_VTX(bookend_seg5_vertex_05001878, 0x00165060, 26976, 0x00001878, 64);
 
 // 0x050018B8
-ROM_ASSET_LOAD_VTX(bookend_seg5_vertex_050018B8, 0x00166c60, 26968, 0x000018b8, 64);
+ROM_ASSET_LOAD_VTX(bookend_seg5_vertex_050018B8, 0x00165060, 26976, 0x000018b8, 64);
 
 // 0x050018F8 - 0x05001940
 const Gfx bookend_seg5_dl_050018F8[] = {
@@ -103,10 +103,10 @@ static const Lights1 bookend_seg5_lights_05001A08 = gdSPDefLights1(
 );
 
 // 0x05001A20
-ROM_ASSET_LOAD_VTX(bookend_seg5_vertex_05001A20, 0x00166c60, 26968, 0x00001a20, 64);
+ROM_ASSET_LOAD_VTX(bookend_seg5_vertex_05001A20, 0x00165060, 26976, 0x00001a20, 64);
 
 // 0x05001A60
-ROM_ASSET_LOAD_VTX(bookend_seg5_vertex_05001A60, 0x00166c60, 26968, 0x00001a60, 64);
+ROM_ASSET_LOAD_VTX(bookend_seg5_vertex_05001A60, 0x00165060, 26976, 0x00001a60, 64);
 
 // 0x05001AA0 - 0x05001AE8
 const Gfx bookend_seg5_dl_05001AA0[] = {
@@ -159,10 +159,10 @@ static const Lights1 bookend_seg5_lights_05001BB0 = gdSPDefLights1(
 );
 
 // 0x05001BC8
-ROM_ASSET_LOAD_VTX(bookend_seg5_vertex_05001BC8, 0x00166c60, 26968, 0x00001bc8, 64);
+ROM_ASSET_LOAD_VTX(bookend_seg5_vertex_05001BC8, 0x00165060, 26976, 0x00001bc8, 64);
 
 // 0x05001C08
-ROM_ASSET_LOAD_VTX(bookend_seg5_vertex_05001C08, 0x00166c60, 26968, 0x00001c08, 192);
+ROM_ASSET_LOAD_VTX(bookend_seg5_vertex_05001C08, 0x00165060, 26976, 0x00001c08, 192);
 
 // 0x05001CC8 - 0x05001D10
 const Gfx bookend_seg5_dl_05001CC8[] = {
@@ -214,10 +214,10 @@ static const Lights1 bookend_seg5_lights_05001DE0 = gdSPDefLights1(
 );
 
 // 0x05001DF8
-ROM_ASSET_LOAD_VTX(bookend_seg5_vertex_05001DF8, 0x00166c60, 26968, 0x00001df8, 64);
+ROM_ASSET_LOAD_VTX(bookend_seg5_vertex_05001DF8, 0x00165060, 26976, 0x00001df8, 64);
 
 // 0x05001E38
-ROM_ASSET_LOAD_VTX(bookend_seg5_vertex_05001E38, 0x00166c60, 26968, 0x00001e38, 192);
+ROM_ASSET_LOAD_VTX(bookend_seg5_vertex_05001E38, 0x00165060, 26976, 0x00001e38, 192);
 
 // 0x05001EF8 - 0x05001F40
 const Gfx bookend_seg5_dl_05001EF8[] = {
@@ -269,7 +269,7 @@ static const Lights1 bookend_seg5_lights_05002010 = gdSPDefLights1(
 );
 
 // 0x05002028
-ROM_ASSET_LOAD_VTX(bookend_seg5_vertex_05002028, 0x00166c60, 26968, 0x00002028, 192);
+ROM_ASSET_LOAD_VTX(bookend_seg5_vertex_05002028, 0x00165060, 26976, 0x00002028, 192);
 
 // 0x050020E8 - 0x05002140
 const Gfx bookend_seg5_dl_050020E8[] = {
@@ -309,7 +309,7 @@ static const Lights1 bookend_seg5_lights_050021B0 = gdSPDefLights1(
 );
 
 // 0x050021C8
-ROM_ASSET_LOAD_VTX(bookend_seg5_vertex_050021C8, 0x00166c60, 26968, 0x000021c8, 192);
+ROM_ASSET_LOAD_VTX(bookend_seg5_vertex_050021C8, 0x00165060, 26976, 0x000021c8, 192);
 
 // 0x05002288 - 0x050022E0
 const Gfx bookend_seg5_dl_05002288[] = {

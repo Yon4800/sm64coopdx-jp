@@ -1,6 +1,6 @@
 #include "pc/rom_assets.h"
 // 0x07002E80 - 0x07002F80
-ROM_ASSET_LOAD_VTX(sa_vertex_07002E80, 0x0046b090, 4364, 0x00002e80, 256);
+ROM_ASSET_LOAD_VTX(sa_vertex_07002E80, 0x00468fd0, 4368, 0x00002e80, 256);
 
 // 0x07002F80 - 0x07002FD0
 static const Gfx sa_dl_07002F80[] = {

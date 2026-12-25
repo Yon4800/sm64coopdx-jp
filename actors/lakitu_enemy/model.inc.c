@@ -21,19 +21,19 @@ UNUSED static const Lights1 lakitu_enemy_lights_unused2 = gdSPDefLights1(
 
 // Unreferenced texture
 // 0x0500ECE0
-ROM_ASSET_LOAD_TEXTURE(lakitu_enemy_seg5_texture_0500ECE0, "actors/lakitu_enemy/lakitu_enemy_cloud_face_unused.rgba16.inc.c", 0x00180bb0, 29674, 0x0000ece0, 2048);
+ROM_ASSET_LOAD_TEXTURE(lakitu_enemy_seg5_texture_0500ECE0, "actors/lakitu_enemy/lakitu_enemy_cloud_face_unused.rgba16.inc.c", 0x0017ef80, 29680, 0x0000ece0, 2048);
 
 // 0x0500F4E0
-ROM_ASSET_LOAD_TEXTURE(lakitu_enemy_seg5_texture_0500F4E0, "actors/lakitu_enemy/lakitu_enemy_eyes_open.rgba16.inc.c", 0x00180bb0, 29674, 0x0000f4e0, 4096);
+ROM_ASSET_LOAD_TEXTURE(lakitu_enemy_seg5_texture_0500F4E0, "actors/lakitu_enemy/lakitu_enemy_eyes_open.rgba16.inc.c", 0x0017ef80, 29680, 0x0000f4e0, 4096);
 
 // 0x050104E0
-ROM_ASSET_LOAD_TEXTURE(lakitu_enemy_seg5_texture_050104E0, "actors/lakitu_enemy/lakitu_enemy_eyes_closed.rgba16.inc.c", 0x00180bb0, 29674, 0x000104e0, 4096);
+ROM_ASSET_LOAD_TEXTURE(lakitu_enemy_seg5_texture_050104E0, "actors/lakitu_enemy/lakitu_enemy_eyes_closed.rgba16.inc.c", 0x0017ef80, 29680, 0x000104e0, 4096);
 
 // 0x050114E0
-ROM_ASSET_LOAD_TEXTURE(lakitu_enemy_seg5_texture_050114E0, "actors/lakitu_enemy/lakitu_enemy_shell.rgba16.inc.c", 0x00180bb0, 29674, 0x000114e0, 2048);
+ROM_ASSET_LOAD_TEXTURE(lakitu_enemy_seg5_texture_050114E0, "actors/lakitu_enemy/lakitu_enemy_shell.rgba16.inc.c", 0x0017ef80, 29680, 0x000114e0, 2048);
 
 // 0x05011CE0
-ROM_ASSET_LOAD_TEXTURE(lakitu_enemy_seg5_texture_05011CE0, "actors/lakitu_enemy/lakitu_enemy_frown.rgba16.inc.c", 0x00180bb0, 29674, 0x00011ce0, 2048);
+ROM_ASSET_LOAD_TEXTURE(lakitu_enemy_seg5_texture_05011CE0, "actors/lakitu_enemy/lakitu_enemy_frown.rgba16.inc.c", 0x0017ef80, 29680, 0x00011ce0, 2048);
 
 // 0x050124E0
 static const Lights1 lakitu_enemy_seg5_lights_050124E0 = gdSPDefLights1(
@@ -48,13 +48,13 @@ static const Lights1 lakitu_enemy_seg5_lights_050124F8 = gdSPDefLights1(
 );
 
 // 0x05012510
-ROM_ASSET_LOAD_VTX(lakitu_enemy_seg5_vertex_05012510, 0x00180bb0, 29674, 0x00012510, 256);
+ROM_ASSET_LOAD_VTX(lakitu_enemy_seg5_vertex_05012510, 0x0017ef80, 29680, 0x00012510, 256);
 
 // 0x05012610
-ROM_ASSET_LOAD_VTX(lakitu_enemy_seg5_vertex_05012610, 0x00180bb0, 29674, 0x00012610, 160);
+ROM_ASSET_LOAD_VTX(lakitu_enemy_seg5_vertex_05012610, 0x0017ef80, 29680, 0x00012610, 160);
 
 // 0x050126B0
-ROM_ASSET_LOAD_VTX(lakitu_enemy_seg5_vertex_050126B0, 0x00180bb0, 29674, 0x000126b0, 176);
+ROM_ASSET_LOAD_VTX(lakitu_enemy_seg5_vertex_050126B0, 0x0017ef80, 29680, 0x000126b0, 176);
 
 // 0x05012760 - 0x05012890
 const Gfx lakitu_enemy_seg5_dl_05012760[] = {
@@ -121,22 +121,22 @@ static const Lights1 lakitu_enemy_seg5_lights_05012978 = gdSPDefLights1(
 );
 
 // 0x05012990
-ROM_ASSET_LOAD_VTX(lakitu_enemy_seg5_vertex_05012990, 0x00180bb0, 29674, 0x00012990, 256);
+ROM_ASSET_LOAD_VTX(lakitu_enemy_seg5_vertex_05012990, 0x0017ef80, 29680, 0x00012990, 256);
 
 // 0x05012A90
-ROM_ASSET_LOAD_VTX(lakitu_enemy_seg5_vertex_05012A90, 0x00180bb0, 29674, 0x00012a90, 240);
+ROM_ASSET_LOAD_VTX(lakitu_enemy_seg5_vertex_05012A90, 0x0017ef80, 29680, 0x00012a90, 240);
 
 // 0x05012B80
-ROM_ASSET_LOAD_VTX(lakitu_enemy_seg5_vertex_05012B80, 0x00180bb0, 29674, 0x00012b80, 256);
+ROM_ASSET_LOAD_VTX(lakitu_enemy_seg5_vertex_05012B80, 0x0017ef80, 29680, 0x00012b80, 256);
 
 // 0x05012C80
-ROM_ASSET_LOAD_VTX(lakitu_enemy_seg5_vertex_05012C80, 0x00180bb0, 29674, 0x00012c80, 240);
+ROM_ASSET_LOAD_VTX(lakitu_enemy_seg5_vertex_05012C80, 0x0017ef80, 29680, 0x00012c80, 240);
 
 // 0x05012D70
-ROM_ASSET_LOAD_VTX(lakitu_enemy_seg5_vertex_05012D70, 0x00180bb0, 29674, 0x00012d70, 256);
+ROM_ASSET_LOAD_VTX(lakitu_enemy_seg5_vertex_05012D70, 0x0017ef80, 29680, 0x00012d70, 256);
 
 // 0x05012E70
-ROM_ASSET_LOAD_VTX(lakitu_enemy_seg5_vertex_05012E70, 0x00180bb0, 29674, 0x00012e70, 128);
+ROM_ASSET_LOAD_VTX(lakitu_enemy_seg5_vertex_05012E70, 0x0017ef80, 29680, 0x00012e70, 128);
 
 // 0x05012EF0 - 0x05013160
 const Gfx lakitu_enemy_seg5_dl_05012EF0[] = {
@@ -212,7 +212,7 @@ static const Lights1 lakitu_enemy_seg5_lights_050131C0 = gdSPDefLights1(
 );
 
 // 0x050131D8
-ROM_ASSET_LOAD_VTX(lakitu_enemy_seg5_vertex_050131D8, 0x00180bb0, 29674, 0x000131d8, 192);
+ROM_ASSET_LOAD_VTX(lakitu_enemy_seg5_vertex_050131D8, 0x0017ef80, 29680, 0x000131d8, 192);
 
 // 0x05013298 - 0x050132D8
 const Gfx lakitu_enemy_seg5_dl_05013298[] = {
@@ -272,7 +272,7 @@ static const Lights1 lakitu_enemy_seg5_lights_050133A0 = gdSPDefLights1(
 );
 
 // 0x050133B8
-ROM_ASSET_LOAD_VTX(lakitu_enemy_seg5_vertex_050133B8, 0x00180bb0, 29674, 0x000133b8, 240);
+ROM_ASSET_LOAD_VTX(lakitu_enemy_seg5_vertex_050133B8, 0x0017ef80, 29680, 0x000133b8, 240);
 
 // 0x050134A8 - 0x05013598
 const Gfx lakitu_enemy_seg5_dl_050134A8[] = {
@@ -302,7 +302,7 @@ static const Lights1 lakitu_enemy_seg5_lights_05013598 = gdSPDefLights1(
 );
 
 // 0x050135B0
-ROM_ASSET_LOAD_VTX(lakitu_enemy_seg5_vertex_050135B0, 0x00180bb0, 29674, 0x000135b0, 240);
+ROM_ASSET_LOAD_VTX(lakitu_enemy_seg5_vertex_050135B0, 0x0017ef80, 29680, 0x000135b0, 240);
 
 // 0x050136A0 - 0x05013790
 const Gfx lakitu_enemy_seg5_dl_050136A0[] = {
@@ -326,7 +326,7 @@ const Gfx lakitu_enemy_seg5_dl_050136A0[] = {
 };
 
 // 0x05013790
-ROM_ASSET_LOAD_VTX(lakitu_enemy_seg5_vertex_05013790, 0x00180bb0, 29674, 0x00013790, 208);
+ROM_ASSET_LOAD_VTX(lakitu_enemy_seg5_vertex_05013790, 0x0017ef80, 29680, 0x00013790, 208);
 
 // 0x05013860 - 0x050138B0
 const Gfx lakitu_enemy_seg5_dl_05013860[] = {

@@ -8,17 +8,17 @@ UNUSED static const Lights1 chair_lights_unused = gdSPDefLights1(
 );
 
 // 0x05003060
-ROM_ASSET_LOAD_TEXTURE(chair_seg5_texture_05003060, "actors/chair/chair_front.rgba16.inc.c", 0x00166c60, 26968, 0x00003060, 2048);
+ROM_ASSET_LOAD_TEXTURE(chair_seg5_texture_05003060, "actors/chair/chair_front.rgba16.inc.c", 0x00165060, 26976, 0x00003060, 2048);
 
 // 0x05003860
-ROM_ASSET_LOAD_TEXTURE(chair_seg5_texture_05003860, "actors/chair/chair_leg.rgba16.inc.c", 0x00166c60, 26968, 0x00003860, 2048);
+ROM_ASSET_LOAD_TEXTURE(chair_seg5_texture_05003860, "actors/chair/chair_leg.rgba16.inc.c", 0x00165060, 26976, 0x00003860, 2048);
 
 // 0x05004060
-ROM_ASSET_LOAD_TEXTURE(chair_seg5_texture_05004060, "actors/chair/chair_bottom.rgba16.inc.c", 0x00166c60, 26968, 0x00004060, 1024);
+ROM_ASSET_LOAD_TEXTURE(chair_seg5_texture_05004060, "actors/chair/chair_bottom.rgba16.inc.c", 0x00165060, 26976, 0x00004060, 1024);
 
 // unreferenced
 // 0x05004460
-ROM_ASSET_LOAD_TEXTURE(chair_seg5_texture_05004460, "actors/chair/chair_surface_unused.rgba16.inc.c", 0x00166c60, 26968, 0x00004460, 2048);
+ROM_ASSET_LOAD_TEXTURE(chair_seg5_texture_05004460, "actors/chair/chair_surface_unused.rgba16.inc.c", 0x00165060, 26976, 0x00004460, 2048);
 
 // 0x05004C60
 static const Lights1 chair_seg5_lights_05004C60 = gdSPDefLights1(
@@ -27,10 +27,10 @@ static const Lights1 chair_seg5_lights_05004C60 = gdSPDefLights1(
 );
 
 // 0x05004C78
-ROM_ASSET_LOAD_VTX(chair_seg5_vertex_05004C78, 0x00166c60, 26968, 0x00004c78, 256);
+ROM_ASSET_LOAD_VTX(chair_seg5_vertex_05004C78, 0x00165060, 26976, 0x00004c78, 256);
 
 // 0x05004D78
-ROM_ASSET_LOAD_VTX(chair_seg5_vertex_05004D78, 0x00166c60, 26968, 0x00004d78, 192);
+ROM_ASSET_LOAD_VTX(chair_seg5_vertex_05004D78, 0x00165060, 26976, 0x00004d78, 192);
 
 // 0x05004E38 - 0x05004EE8
 const Gfx chair_seg5_dl_05004E38[] = {
@@ -76,10 +76,10 @@ static const Lights1 chair_seg5_lights_05004F58 = gdSPDefLights1(
 );
 
 // 0x05004F70
-ROM_ASSET_LOAD_VTX(chair_seg5_vertex_05004F70, 0x00166c60, 26968, 0x00004f70, 256);
+ROM_ASSET_LOAD_VTX(chair_seg5_vertex_05004F70, 0x00165060, 26976, 0x00004f70, 256);
 
 // 0x05005070
-ROM_ASSET_LOAD_VTX(chair_seg5_vertex_05005070, 0x00166c60, 26968, 0x00005070, 128);
+ROM_ASSET_LOAD_VTX(chair_seg5_vertex_05005070, 0x00165060, 26976, 0x00005070, 128);
 
 // 0x050050F0 - 0x05005190
 const Gfx chair_seg5_dl_050050F0[] = {
@@ -124,10 +124,10 @@ static const Lights1 chair_seg5_lights_05005200 = gdSPDefLights1(
 );
 
 // 0x05005218
-ROM_ASSET_LOAD_VTX(chair_seg5_vertex_05005218, 0x00166c60, 26968, 0x00005218, 240);
+ROM_ASSET_LOAD_VTX(chair_seg5_vertex_05005218, 0x00165060, 26976, 0x00005218, 240);
 
 // 0x05005308
-ROM_ASSET_LOAD_VTX(chair_seg5_vertex_05005308, 0x00166c60, 26968, 0x00005308, 112);
+ROM_ASSET_LOAD_VTX(chair_seg5_vertex_05005308, 0x00165060, 26976, 0x00005308, 112);
 
 // 0x05005378 - 0x05005408
 const Gfx chair_seg5_dl_05005378[] = {
@@ -172,10 +172,10 @@ static const Lights1 chair_seg5_lights_05005478 = gdSPDefLights1(
 );
 
 // 0x05005490
-ROM_ASSET_LOAD_VTX(chair_seg5_vertex_05005490, 0x00166c60, 26968, 0x00005490, 240);
+ROM_ASSET_LOAD_VTX(chair_seg5_vertex_05005490, 0x00165060, 26976, 0x00005490, 240);
 
 // 0x05005580
-ROM_ASSET_LOAD_VTX(chair_seg5_vertex_05005580, 0x00166c60, 26968, 0x00005580, 112);
+ROM_ASSET_LOAD_VTX(chair_seg5_vertex_05005580, 0x00165060, 26976, 0x00005580, 112);
 
 // 0x050055F0 - 0x05005680
 const Gfx chair_seg5_dl_050055F0[] = {

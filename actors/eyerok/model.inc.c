@@ -8,19 +8,19 @@ UNUSED static const Lights1 eyerok_lights_unused = gdSPDefLights1(
 );
 
 // 0x05008D40
-ROM_ASSET_LOAD_TEXTURE(eyerok_seg5_texture_05008D40, "actors/eyerok/eyerok_bricks.rgba16.inc.c", 0x00145e90, 48337, 0x00008d40, 2048);
+ROM_ASSET_LOAD_TEXTURE(eyerok_seg5_texture_05008D40, "actors/eyerok/eyerok_bricks.rgba16.inc.c", 0x00144290, 48352, 0x00008d40, 2048);
 
 // 0x05009540
-ROM_ASSET_LOAD_TEXTURE(eyerok_seg5_texture_05009540, "actors/eyerok/eyerok_eye_open.rgba16.inc.c", 0x00145e90, 48337, 0x00009540, 2048);
+ROM_ASSET_LOAD_TEXTURE(eyerok_seg5_texture_05009540, "actors/eyerok/eyerok_eye_open.rgba16.inc.c", 0x00144290, 48352, 0x00009540, 2048);
 
 // 0x05009D40
-ROM_ASSET_LOAD_TEXTURE(eyerok_seg5_texture_05009D40, "actors/eyerok/eyerok_eye_mostly_open.rgba16.inc.c", 0x00145e90, 48337, 0x00009d40, 2048);
+ROM_ASSET_LOAD_TEXTURE(eyerok_seg5_texture_05009D40, "actors/eyerok/eyerok_eye_mostly_open.rgba16.inc.c", 0x00144290, 48352, 0x00009d40, 2048);
 
 // 0x0500A540
-ROM_ASSET_LOAD_TEXTURE(eyerok_seg5_texture_0500A540, "actors/eyerok/eyerok_eye_mostly_closed.rgba16.inc.c", 0x00145e90, 48337, 0x0000a540, 2048);
+ROM_ASSET_LOAD_TEXTURE(eyerok_seg5_texture_0500A540, "actors/eyerok/eyerok_eye_mostly_closed.rgba16.inc.c", 0x00144290, 48352, 0x0000a540, 2048);
 
 // 0x0500AD40
-ROM_ASSET_LOAD_TEXTURE(eyerok_seg5_texture_0500AD40, "actors/eyerok/eyerok_eye_closed.rgba16.inc.c", 0x00145e90, 48337, 0x0000ad40, 2048);
+ROM_ASSET_LOAD_TEXTURE(eyerok_seg5_texture_0500AD40, "actors/eyerok/eyerok_eye_closed.rgba16.inc.c", 0x00144290, 48352, 0x0000ad40, 2048);
 
 // 0x0500B540
 static const Lights1 eyerok_seg5_lights_0500B540 = gdSPDefLights1(
@@ -29,10 +29,10 @@ static const Lights1 eyerok_seg5_lights_0500B540 = gdSPDefLights1(
 );
 
 // 0x0500B558
-ROM_ASSET_LOAD_VTX(eyerok_seg5_vertex_0500B558, 0x00145e90, 48337, 0x0000b558, 240);
+ROM_ASSET_LOAD_VTX(eyerok_seg5_vertex_0500B558, 0x00144290, 48352, 0x0000b558, 240);
 
 // 0x0500B648
-ROM_ASSET_LOAD_VTX(eyerok_seg5_vertex_0500B648, 0x00145e90, 48337, 0x0000b648, 112);
+ROM_ASSET_LOAD_VTX(eyerok_seg5_vertex_0500B648, 0x00144290, 48352, 0x0000b648, 112);
 
 // 0x0500B6B8 - 0x0500B748
 const Gfx eyerok_seg5_dl_0500B6B8[] = {
@@ -77,10 +77,10 @@ static const Lights1 eyerok_seg5_lights_0500B7B8 = gdSPDefLights1(
 );
 
 // 0x0500B7D0
-ROM_ASSET_LOAD_VTX(eyerok_seg5_vertex_0500B7D0, 0x00145e90, 48337, 0x0000b7d0, 240);
+ROM_ASSET_LOAD_VTX(eyerok_seg5_vertex_0500B7D0, 0x00144290, 48352, 0x0000b7d0, 240);
 
 // 0x0500B8C0
-ROM_ASSET_LOAD_VTX(eyerok_seg5_vertex_0500B8C0, 0x00145e90, 48337, 0x0000b8c0, 112);
+ROM_ASSET_LOAD_VTX(eyerok_seg5_vertex_0500B8C0, 0x00144290, 48352, 0x0000b8c0, 112);
 
 // 0x0500B930 - 0x0500B9C0
 const Gfx eyerok_seg5_dl_0500B930[] = {
@@ -125,10 +125,10 @@ static const Lights1 eyerok_seg5_lights_0500BA30 = gdSPDefLights1(
 );
 
 // 0x0500BA48
-ROM_ASSET_LOAD_VTX(eyerok_seg5_vertex_0500BA48, 0x00145e90, 48337, 0x0000ba48, 240);
+ROM_ASSET_LOAD_VTX(eyerok_seg5_vertex_0500BA48, 0x00144290, 48352, 0x0000ba48, 240);
 
 // 0x0500BB38
-ROM_ASSET_LOAD_VTX(eyerok_seg5_vertex_0500BB38, 0x00145e90, 48337, 0x0000bb38, 176);
+ROM_ASSET_LOAD_VTX(eyerok_seg5_vertex_0500BB38, 0x00144290, 48352, 0x0000bb38, 176);
 
 // 0x0500BBE8 - 0x0500BC88
 const Gfx eyerok_seg5_dl_0500BBE8[] = {
@@ -174,10 +174,10 @@ static const Lights1 eyerok_seg5_lights_0500BCF8 = gdSPDefLights1(
 );
 
 // 0x0500BD10
-ROM_ASSET_LOAD_VTX(eyerok_seg5_vertex_0500BD10, 0x00145e90, 48337, 0x0000bd10, 240);
+ROM_ASSET_LOAD_VTX(eyerok_seg5_vertex_0500BD10, 0x00144290, 48352, 0x0000bd10, 240);
 
 // 0x0500BE00
-ROM_ASSET_LOAD_VTX(eyerok_seg5_vertex_0500BE00, 0x00145e90, 48337, 0x0000be00, 112);
+ROM_ASSET_LOAD_VTX(eyerok_seg5_vertex_0500BE00, 0x00144290, 48352, 0x0000be00, 112);
 
 // 0x0500BE70 - 0x0500BF00
 const Gfx eyerok_seg5_dl_0500BE70[] = {
@@ -222,7 +222,7 @@ static const Lights1 eyerok_seg5_lights_0500BF70 = gdSPDefLights1(
 );
 
 // 0x0500BF88
-ROM_ASSET_LOAD_VTX(eyerok_seg5_vertex_0500BF88, 0x00145e90, 48337, 0x0000bf88, 256);
+ROM_ASSET_LOAD_VTX(eyerok_seg5_vertex_0500BF88, 0x00144290, 48352, 0x0000bf88, 256);
 
 // 0x0500C088 - 0x0500C100
 const Gfx eyerok_seg5_dl_0500C088[] = {
@@ -264,10 +264,10 @@ static const Lights1 eyerok_seg5_lights_0500C170 = gdSPDefLights1(
 );
 
 // 0x0500C188
-ROM_ASSET_LOAD_VTX(eyerok_seg5_vertex_0500C188, 0x00145e90, 48337, 0x0000c188, 240);
+ROM_ASSET_LOAD_VTX(eyerok_seg5_vertex_0500C188, 0x00144290, 48352, 0x0000c188, 240);
 
 // 0x0500C278
-ROM_ASSET_LOAD_VTX(eyerok_seg5_vertex_0500C278, 0x00145e90, 48337, 0x0000c278, 112);
+ROM_ASSET_LOAD_VTX(eyerok_seg5_vertex_0500C278, 0x00144290, 48352, 0x0000c278, 112);
 
 // 0x0500C2E8 - 0x0500C378
 const Gfx eyerok_seg5_dl_0500C2E8[] = {
@@ -312,10 +312,10 @@ static const Lights1 eyerok_seg5_lights_0500C3E8 = gdSPDefLights1(
 );
 
 // 0x0500C400
-ROM_ASSET_LOAD_VTX(eyerok_seg5_vertex_0500C400, 0x00145e90, 48337, 0x0000c400, 240);
+ROM_ASSET_LOAD_VTX(eyerok_seg5_vertex_0500C400, 0x00144290, 48352, 0x0000c400, 240);
 
 // 0x0500C4F0
-ROM_ASSET_LOAD_VTX(eyerok_seg5_vertex_0500C4F0, 0x00145e90, 48337, 0x0000c4f0, 176);
+ROM_ASSET_LOAD_VTX(eyerok_seg5_vertex_0500C4F0, 0x00144290, 48352, 0x0000c4f0, 176);
 
 // 0x0500C5A0 - 0x0500C640
 const Gfx eyerok_seg5_dl_0500C5A0[] = {
@@ -361,10 +361,10 @@ static const Lights1 eyerok_seg5_lights_0500C6B0 = gdSPDefLights1(
 );
 
 // 0x0500C6C8
-ROM_ASSET_LOAD_VTX(eyerok_seg5_vertex_0500C6C8, 0x00145e90, 48337, 0x0000c6c8, 240);
+ROM_ASSET_LOAD_VTX(eyerok_seg5_vertex_0500C6C8, 0x00144290, 48352, 0x0000c6c8, 240);
 
 // 0x0500C7B8
-ROM_ASSET_LOAD_VTX(eyerok_seg5_vertex_0500C7B8, 0x00145e90, 48337, 0x0000c7b8, 176);
+ROM_ASSET_LOAD_VTX(eyerok_seg5_vertex_0500C7B8, 0x00144290, 48352, 0x0000c7b8, 176);
 
 // 0x0500C868 - 0x0500C908
 const Gfx eyerok_seg5_dl_0500C868[] = {
@@ -404,7 +404,7 @@ const Gfx eyerok_seg5_dl_0500C908[] = {
 };
 
 // 0x0500C978
-ROM_ASSET_LOAD_VTX(eyerok_seg5_vertex_0500C978, 0x00145e90, 48337, 0x0000c978, 64);
+ROM_ASSET_LOAD_VTX(eyerok_seg5_vertex_0500C978, 0x00144290, 48352, 0x0000c978, 64);
 
 // 0x0500C9B8 - 0x0500CA50
 const Gfx eyerok_seg5_dl_0500C9B8[] = {

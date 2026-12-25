@@ -8,7 +8,7 @@ static const Lights1 ttm_seg7_lights_070122F0 = gdSPDefLights1(
 );
 
 // 0x07012308 - 0x07012388
-ROM_ASSET_LOAD_VTX(ttm_seg7_vertex_07012308, 0x00396340, 232834, 0x00021818, 128);
+ROM_ASSET_LOAD_VTX(ttm_seg7_vertex_07012308, 0x003948d0, 231536, 0x00021818, 128);
 
 // 0x07012388 - 0x070123A0
 const Gfx ttm_seg7_dl_07012388[] = {

@@ -2,25 +2,25 @@
 // Wiggler Body
 
 // 0x05005A30
-ROM_ASSET_LOAD_TEXTURE(wiggler_seg5_texture_05005A30, "actors/wiggler/wiggler_segment_left_side.rgba16.inc.c", 0x00180bb0, 29674, 0x00005a30, 4096);
+ROM_ASSET_LOAD_TEXTURE(wiggler_seg5_texture_05005A30, "actors/wiggler/wiggler_segment_left_side.rgba16.inc.c", 0x0017ef80, 29680, 0x00005a30, 4096);
 
 // 0x05006A30
-ROM_ASSET_LOAD_TEXTURE(wiggler_seg5_texture_05006A30, "actors/wiggler/wiggler_segment_right_side.rgba16.inc.c", 0x00180bb0, 29674, 0x00006a30, 4096);
+ROM_ASSET_LOAD_TEXTURE(wiggler_seg5_texture_05006A30, "actors/wiggler/wiggler_segment_right_side.rgba16.inc.c", 0x0017ef80, 29680, 0x00006a30, 4096);
 
 // 0x05007A30
-ROM_ASSET_LOAD_TEXTURE(wiggler_seg5_texture_05007A30, "actors/wiggler/wiggler_eye.rgba16.inc.c", 0x00180bb0, 29674, 0x00007a30, 2048);
+ROM_ASSET_LOAD_TEXTURE(wiggler_seg5_texture_05007A30, "actors/wiggler/wiggler_eye.rgba16.inc.c", 0x0017ef80, 29680, 0x00007a30, 2048);
 
 // 0x05008230
-ROM_ASSET_LOAD_TEXTURE(wiggler_seg5_texture_05008230, "actors/wiggler/wiggler_flower.rgba16.inc.c", 0x00180bb0, 29674, 0x00008230, 2048);
+ROM_ASSET_LOAD_TEXTURE(wiggler_seg5_texture_05008230, "actors/wiggler/wiggler_flower.rgba16.inc.c", 0x0017ef80, 29680, 0x00008230, 2048);
 
 // 0x05008A30
-ROM_ASSET_LOAD_TEXTURE(wiggler_seg5_texture_05008A30, "actors/wiggler/wiggler_frown.rgba16.inc.c", 0x00180bb0, 29674, 0x00008a30, 2048);
+ROM_ASSET_LOAD_TEXTURE(wiggler_seg5_texture_05008A30, "actors/wiggler/wiggler_frown.rgba16.inc.c", 0x0017ef80, 29680, 0x00008a30, 2048);
 
 // 0x05009230
-ROM_ASSET_LOAD_TEXTURE(wiggler_seg5_texture_05009230, "actors/wiggler/wiggler_nose_left_side.rgba16.inc.c", 0x00180bb0, 29674, 0x00009230, 4096);
+ROM_ASSET_LOAD_TEXTURE(wiggler_seg5_texture_05009230, "actors/wiggler/wiggler_nose_left_side.rgba16.inc.c", 0x0017ef80, 29680, 0x00009230, 4096);
 
 // 0x0500A230
-ROM_ASSET_LOAD_TEXTURE(wiggler_seg5_texture_0500A230, "actors/wiggler/wiggler_nose_right_side.rgba16.inc.c", 0x00180bb0, 29674, 0x0000a230, 4096);
+ROM_ASSET_LOAD_TEXTURE(wiggler_seg5_texture_0500A230, "actors/wiggler/wiggler_nose_right_side.rgba16.inc.c", 0x0017ef80, 29680, 0x0000a230, 4096);
 
 // 0x0500B230
 static const Lights1 wiggler_seg5_lights_0500B230 = gdSPDefLights1(
@@ -41,40 +41,40 @@ UNUSED static const Lights1 wiggler_body_lights_unused = gdSPDefLights1(
 );
 
 // 0x0500B278
-ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500B278, 0x00180bb0, 29674, 0x0000b278, 256);
+ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500B278, 0x0017ef80, 29680, 0x0000b278, 256);
 
 // 0x0500B378
-ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500B378, 0x00180bb0, 29674, 0x0000b378, 256);
+ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500B378, 0x0017ef80, 29680, 0x0000b378, 256);
 
 // 0x0500B478
-ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500B478, 0x00180bb0, 29674, 0x0000b478, 256);
+ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500B478, 0x0017ef80, 29680, 0x0000b478, 256);
 
 // 0x0500B578
-ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500B578, 0x00180bb0, 29674, 0x0000b578, 64);
+ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500B578, 0x0017ef80, 29680, 0x0000b578, 64);
 
 // 0x0500B5B8
-ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500B5B8, 0x00180bb0, 29674, 0x0000b5b8, 240);
+ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500B5B8, 0x0017ef80, 29680, 0x0000b5b8, 240);
 
 // 0x0500B6A8
-ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500B6A8, 0x00180bb0, 29674, 0x0000b6a8, 240);
+ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500B6A8, 0x0017ef80, 29680, 0x0000b6a8, 240);
 
 // 0x0500B798
-ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500B798, 0x00180bb0, 29674, 0x0000b798, 256);
+ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500B798, 0x0017ef80, 29680, 0x0000b798, 256);
 
 // 0x0500B898
-ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500B898, 0x00180bb0, 29674, 0x0000b898, 256);
+ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500B898, 0x0017ef80, 29680, 0x0000b898, 256);
 
 // 0x0500B998
-ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500B998, 0x00180bb0, 29674, 0x0000b998, 256);
+ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500B998, 0x0017ef80, 29680, 0x0000b998, 256);
 
 // 0x0500BA98
-ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500BA98, 0x00180bb0, 29674, 0x0000b578, 64);
+ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500BA98, 0x0017ef80, 29680, 0x0000b578, 64);
 
 // 0x0500BAD8
-ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500BAD8, 0x00180bb0, 29674, 0x0000bad8, 240);
+ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500BAD8, 0x0017ef80, 29680, 0x0000bad8, 240);
 
 // 0x0500BBC8
-ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500BBC8, 0x00180bb0, 29674, 0x0000bbc8, 240);
+ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500BBC8, 0x0017ef80, 29680, 0x0000bbc8, 240);
 
 // 0x0500BCB8 - 0x0500BE10
 const Gfx wiggler_seg5_dl_0500BCB8[] = {
@@ -195,10 +195,10 @@ const Gfx wiggler_seg5_dl_0500C100[] = {
 };
 
 // 0x0500C188
-ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500C188, 0x00180bb0, 29674, 0x0000c188, 64);
+ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500C188, 0x0017ef80, 29680, 0x0000c188, 64);
 
 // 0x0500C1C8
-ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500C1C8, 0x00180bb0, 29674, 0x0000c1c8, 64);
+ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500C1C8, 0x0017ef80, 29680, 0x0000c1c8, 64);
 
 // 0x0500C208 - 0x0500C240
 const Gfx wiggler_seg5_dl_0500C208[] = {

@@ -42,12 +42,14 @@ struct CourseActNames gReplacedCourseActNameTable[COURSE_END + 1] = { 0 };
 static bool sSmluaTextUtilsInited = false;
 
 #define smlua_text_utils_init_from_vanilla(obj, tableFunc, tableOrigFunc, tableOffset) { \
-    char buffer[50]; \
-    convert_string_sm64_to_ascii(buffer, tableOrigFunc()[tableOffset]); \
-    snprintf(obj.name.value, sizeof(obj.name.value), "%s", buffer); \
+    char *buffer = convert_string_sm64_to_ascii(NULL, tableOrigFunc()[tableOffset]); \
+    if (buffer) { \
+        snprintf(obj.name.value, sizeof(obj.name.value), "%s", buffer); \
+        snprintf(obj.orig.value, sizeof(obj.orig.value), "%s", buffer); \
+        free(buffer); \
+    } \
     obj.name.get_table = tableFunc; \
     obj.name.offset = tableOffset; \
-    snprintf(obj.orig.value, sizeof(obj.orig.value), "%s", buffer); \
     obj.orig.get_table = tableOrigFunc; \
     obj.orig.offset = tableOffset; \
     tableFunc()[tableOffset] = tableOrigFunc()[tableOffset]; \

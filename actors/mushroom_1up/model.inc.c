@@ -2,10 +2,10 @@
 // Mushroom 1-Up
 
 // 0x030295E8
-ROM_ASSET_LOAD_VTX(mushroom_1up_seg3_vertex_030295E8, 0x00201410, 96653, 0x000295e8, 64);
+ROM_ASSET_LOAD_VTX(mushroom_1up_seg3_vertex_030295E8, 0x001ff740, 96656, 0x000295e8, 64);
 
 // 0x03029628
-ROM_ASSET_LOAD_TEXTURE(mushroom_1up_seg3_texture_03029628, "actors/mushroom_1up/1-up_mushroom.rgba16.inc.c", 0x00201410, 96653, 0x00029628, 4096);
+ROM_ASSET_LOAD_TEXTURE(mushroom_1up_seg3_texture_03029628, "actors/mushroom_1up/1-up_mushroom.rgba16.inc.c", 0x001ff740, 96656, 0x00029628, 4096);
 
 // 0x0302A628 - 0x0302A660
 const Gfx mushroom_1up_seg3_dl_0302A628[] = {

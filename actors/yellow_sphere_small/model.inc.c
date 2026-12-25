@@ -2,10 +2,10 @@
 // Yellow Sphere (used in a lot of things)
 
 // 0x05000000
-ROM_ASSET_LOAD_VTX(yellow_sphere_seg5_vertex_05000000, 0x0012a7e0, 32879, 0x00000000, 64);
+ROM_ASSET_LOAD_VTX(yellow_sphere_seg5_vertex_05000000, 0x00128be0, 32880, 0x00000000, 64);
 
 // 0x05000040
-ROM_ASSET_LOAD_TEXTURE(yellow_sphere_seg5_texture_05000040, "actors/yellow_sphere_small/small_yellow_sphere.rgba16.inc.c", 0x0012a7e0, 32879, 0x00000040, 2048);
+ROM_ASSET_LOAD_TEXTURE(yellow_sphere_seg5_texture_05000040, "actors/yellow_sphere_small/small_yellow_sphere.rgba16.inc.c", 0x00128be0, 32880, 0x00000040, 2048);
 
 // 0x05000840 - 0x05000888
 const Gfx yellow_sphere_seg5_dl_05000840[] = {

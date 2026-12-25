@@ -6,10 +6,10 @@ static const Lights1 bob_seg7_lights_0700E510 = gdSPDefLights1(
 );
 
 // 0x0700E528 - 0x0700E628
-ROM_ASSET_LOAD_VTX(bob_seg7_vertex_0700E528, 0x003fc2b0, 38830, 0x0000e528, 256);
+ROM_ASSET_LOAD_VTX(bob_seg7_vertex_0700E528, 0x003fa310, 38832, 0x0000e528, 256);
 
 // 0x0700E628 - 0x0700E6C8
-ROM_ASSET_LOAD_VTX(bob_seg7_vertex_0700E628, 0x003fc2b0, 38830, 0x0000e628, 160);
+ROM_ASSET_LOAD_VTX(bob_seg7_vertex_0700E628, 0x003fa310, 38832, 0x0000e628, 160);
 
 // 0x0700E6C8 - 0x0700E768
 static const Gfx bob_seg7_dl_0700E6C8[] = {

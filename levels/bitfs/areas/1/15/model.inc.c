@@ -1,6 +1,6 @@
 #include "pc/rom_assets.h"
 // 0x0700AA78 - 0x0700AB38
-ROM_ASSET_LOAD_VTX(bitfs_seg7_vertex_0700AA78, 0x004614d0, 37742, 0x0000aa78, 192);
+ROM_ASSET_LOAD_VTX(bitfs_seg7_vertex_0700AA78, 0x0045f410, 37744, 0x0000aa78, 192);
 
 // 0x0700AB38 - 0x0700AB90
 static const Gfx bitfs_seg7_dl_0700AB38[] = {

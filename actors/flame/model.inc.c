@@ -2,31 +2,31 @@
 // Flame
 
 // 0x030172E0
-ROM_ASSET_LOAD_VTX(flame_seg3_vertex_030172E0, 0x00201410, 96653, 0x000172e0, 64);
+ROM_ASSET_LOAD_VTX(flame_seg3_vertex_030172E0, 0x001ff740, 96656, 0x000172e0, 64);
 
 // 0x03017320
-ROM_ASSET_LOAD_TEXTURE(flame_seg3_texture_03017320, "actors/flame/flame_0.ia16.inc.c", 0x00201410, 96653, 0x00017320, 2048);
+ROM_ASSET_LOAD_TEXTURE(flame_seg3_texture_03017320, "actors/flame/flame_0.ia16.inc.c", 0x001ff740, 96656, 0x00017320, 2048);
 
 // 0x03017B20
-ROM_ASSET_LOAD_TEXTURE(flame_seg3_texture_03017B20, "actors/flame/flame_1.ia16.inc.c", 0x00201410, 96653, 0x00017b20, 2048);
+ROM_ASSET_LOAD_TEXTURE(flame_seg3_texture_03017B20, "actors/flame/flame_1.ia16.inc.c", 0x001ff740, 96656, 0x00017b20, 2048);
 
 // 0x03018320
-ROM_ASSET_LOAD_TEXTURE(flame_seg3_texture_03018320, "actors/flame/flame_2.ia16.inc.c", 0x00201410, 96653, 0x00018320, 2048);
+ROM_ASSET_LOAD_TEXTURE(flame_seg3_texture_03018320, "actors/flame/flame_2.ia16.inc.c", 0x001ff740, 96656, 0x00018320, 2048);
 
 // 0x03018B20
-ROM_ASSET_LOAD_TEXTURE(flame_seg3_texture_03018B20, "actors/flame/flame_3.ia16.inc.c", 0x00201410, 96653, 0x00018b20, 2048);
+ROM_ASSET_LOAD_TEXTURE(flame_seg3_texture_03018B20, "actors/flame/flame_3.ia16.inc.c", 0x001ff740, 96656, 0x00018b20, 2048);
 
 // 0x03019320
-ROM_ASSET_LOAD_TEXTURE(flame_seg3_texture_03019320, "actors/flame/flame_4.ia16.inc.c", 0x00201410, 96653, 0x00019320, 2048);
+ROM_ASSET_LOAD_TEXTURE(flame_seg3_texture_03019320, "actors/flame/flame_4.ia16.inc.c", 0x001ff740, 96656, 0x00019320, 2048);
 
 // 0x03019B20
-ROM_ASSET_LOAD_TEXTURE(flame_seg3_texture_03019B20, "actors/flame/flame_5.ia16.inc.c", 0x00201410, 96653, 0x00019b20, 2048);
+ROM_ASSET_LOAD_TEXTURE(flame_seg3_texture_03019B20, "actors/flame/flame_5.ia16.inc.c", 0x001ff740, 96656, 0x00019b20, 2048);
 
 // 0x0301A320
-ROM_ASSET_LOAD_TEXTURE(flame_seg3_texture_0301A320, "actors/flame/flame_6.ia16.inc.c", 0x00201410, 96653, 0x0001a320, 2048);
+ROM_ASSET_LOAD_TEXTURE(flame_seg3_texture_0301A320, "actors/flame/flame_6.ia16.inc.c", 0x001ff740, 96656, 0x0001a320, 2048);
 
 // 0x0301AB20
-ROM_ASSET_LOAD_TEXTURE(flame_seg3_texture_0301AB20, "actors/flame/flame_7.ia16.inc.c", 0x00201410, 96653, 0x0001ab20, 2048);
+ROM_ASSET_LOAD_TEXTURE(flame_seg3_texture_0301AB20, "actors/flame/flame_7.ia16.inc.c", 0x001ff740, 96656, 0x0001ab20, 2048);
 
 // 0x0301B320 - 0x0301B3B0
 const Gfx flame_seg3_dl_0301B320[] = {

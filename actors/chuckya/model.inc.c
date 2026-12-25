@@ -44,22 +44,22 @@ UNUSED static const Lights1 chuckya_lights_unused7 = gdSPDefLights1(
 );
 
 // 0x08006778
-ROM_ASSET_LOAD_TEXTURE(chuckya_seg8_texture_08006778, "actors/chuckya/chuckya_eyes.rgba16.inc.c", 0x001f2200, 59076, 0x00006778, 4096);
+ROM_ASSET_LOAD_TEXTURE(chuckya_seg8_texture_08006778, "actors/chuckya/chuckya_eyes.rgba16.inc.c", 0x001f0530, 59088, 0x00006778, 4096);
 
 // 0x08007778
-ROM_ASSET_LOAD_TEXTURE(chuckya_seg8_texture_08007778, "actors/chuckya/chuckya_hand_antenna.rgba16.inc.c", 0x001f2200, 59076, 0x00007778, 2048);
+ROM_ASSET_LOAD_TEXTURE(chuckya_seg8_texture_08007778, "actors/chuckya/chuckya_hand_antenna.rgba16.inc.c", 0x001f0530, 59088, 0x00007778, 2048);
 
 // 0x08007F78
-ROM_ASSET_LOAD_TEXTURE(chuckya_seg8_texture_08007F78, "actors/chuckya/chuckya_body_arm_left_side.rgba16.inc.c", 0x001f2200, 59076, 0x00007f78, 4096);
+ROM_ASSET_LOAD_TEXTURE(chuckya_seg8_texture_08007F78, "actors/chuckya/chuckya_body_arm_left_side.rgba16.inc.c", 0x001f0530, 59088, 0x00007f78, 4096);
 
 // 0x08008F78
-ROM_ASSET_LOAD_TEXTURE(chuckya_seg8_texture_08008F78, "actors/chuckya/chuckya_body_arm_right_side.rgba16.inc.c", 0x001f2200, 59076, 0x00008f78, 4096);
+ROM_ASSET_LOAD_TEXTURE(chuckya_seg8_texture_08008F78, "actors/chuckya/chuckya_body_arm_right_side.rgba16.inc.c", 0x001f0530, 59088, 0x00008f78, 4096);
 
 // 0x08009F78
-ROM_ASSET_LOAD_VTX(chuckya_seg8_vertex_08009F78, 0x001f2200, 59076, 0x00009f78, 64);
+ROM_ASSET_LOAD_VTX(chuckya_seg8_vertex_08009F78, 0x001f0530, 59088, 0x00009f78, 64);
 
 // 0x08009FB8
-ROM_ASSET_LOAD_VTX(chuckya_seg8_vertex_08009FB8, 0x001f2200, 59076, 0x00009fb8, 64);
+ROM_ASSET_LOAD_VTX(chuckya_seg8_vertex_08009FB8, 0x001f0530, 59088, 0x00009fb8, 64);
 
 // 0x08009FF8 - 0x0800A030
 const Gfx chuckya_seg8_dl_08009FF8[] = {
@@ -101,10 +101,10 @@ const Gfx chuckya_seg8_dl_0800A068[] = {
 };
 
 // 0x0800A0E0
-ROM_ASSET_LOAD_VTX(chuckya_seg8_vertex_0800A0E0, 0x001f2200, 59076, 0x0000a0e0, 64);
+ROM_ASSET_LOAD_VTX(chuckya_seg8_vertex_0800A0E0, 0x001f0530, 59088, 0x0000a0e0, 64);
 
 // 0x0800A120
-ROM_ASSET_LOAD_VTX(chuckya_seg8_vertex_0800A120, 0x001f2200, 59076, 0x0000a120, 64);
+ROM_ASSET_LOAD_VTX(chuckya_seg8_vertex_0800A120, 0x001f0530, 59088, 0x0000a120, 64);
 
 // 0x0800A160 - 0x0800A198
 const Gfx chuckya_seg8_dl_0800A160[] = {
@@ -146,10 +146,10 @@ const Gfx chuckya_seg8_dl_0800A1D0[] = {
 };
 
 // 0x0800A248
-ROM_ASSET_LOAD_VTX(chuckya_seg8_vertex_0800A248, 0x001f2200, 59076, 0x0000a0e0, 64);
+ROM_ASSET_LOAD_VTX(chuckya_seg8_vertex_0800A248, 0x001f0530, 59088, 0x0000a0e0, 64);
 
 // 0x0800A288
-ROM_ASSET_LOAD_VTX(chuckya_seg8_vertex_0800A288, 0x001f2200, 59076, 0x0000a120, 64);
+ROM_ASSET_LOAD_VTX(chuckya_seg8_vertex_0800A288, 0x001f0530, 59088, 0x0000a120, 64);
 
 // 0x0800A2C8 - 0x0800A300
 const Gfx chuckya_seg8_dl_0800A2C8[] = {
@@ -191,7 +191,7 @@ const Gfx chuckya_seg8_dl_0800A338[] = {
 };
 
 // 0x0800A3B0
-ROM_ASSET_LOAD_VTX(chuckya_seg8_vertex_0800A3B0, 0x00134d20, 26785, 0x0000a478, 64);
+ROM_ASSET_LOAD_VTX(chuckya_seg8_vertex_0800A3B0, 0x00133120, 26800, 0x0000a478, 64);
 
 // 0x0800A3F0 - 0x0800A428
 const Gfx chuckya_seg8_dl_0800A3F0[] = {
@@ -222,7 +222,7 @@ const Gfx chuckya_seg8_dl_0800A428[] = {
 };
 
 // 0x0800A498
-ROM_ASSET_LOAD_VTX(chuckya_seg8_vertex_0800A498, 0x00134d20, 26785, 0x0000a478, 64);
+ROM_ASSET_LOAD_VTX(chuckya_seg8_vertex_0800A498, 0x00133120, 26800, 0x0000a478, 64);
 
 // 0x0800A4D8 - 0x0800A510
 const Gfx chuckya_seg8_dl_0800A4D8[] = {
@@ -253,7 +253,7 @@ const Gfx chuckya_seg8_dl_0800A510[] = {
 };
 
 // 0x0800A580
-ROM_ASSET_LOAD_VTX(chuckya_seg8_vertex_0800A580, 0x001f2200, 59076, 0x0000a580, 64);
+ROM_ASSET_LOAD_VTX(chuckya_seg8_vertex_0800A580, 0x001f0530, 59088, 0x0000a580, 64);
 
 // 0x0800A5C0 - 0x0800A5F8
 const Gfx chuckya_seg8_dl_0800A5C0[] = {
@@ -290,7 +290,7 @@ static const Lights1 chuckya_seg8_lights_0800A668 = gdSPDefLights1(
 );
 
 // 0x0800A680
-ROM_ASSET_LOAD_VTX(chuckya_seg8_vertex_0800A680, 0x001f2200, 59076, 0x0000a680, 128);
+ROM_ASSET_LOAD_VTX(chuckya_seg8_vertex_0800A680, 0x001f0530, 59088, 0x0000a680, 128);
 
 // 0x0800A700 - 0x0800A758
 const Gfx chuckya_seg8_dl_0800A700[] = {
@@ -330,7 +330,7 @@ static const Lights1 chuckya_seg8_lights_0800A7C8 = gdSPDefLights1(
 );
 
 // 0x0800A7E0
-ROM_ASSET_LOAD_VTX(chuckya_seg8_vertex_0800A7E0, 0x001f2200, 59076, 0x0000a7e0, 144);
+ROM_ASSET_LOAD_VTX(chuckya_seg8_vertex_0800A7E0, 0x001f0530, 59088, 0x0000a7e0, 144);
 
 // 0x0800A870 - 0x0800A8D0
 const Gfx chuckya_seg8_dl_0800A870[] = {
@@ -359,7 +359,7 @@ static const Lights1 chuckya_seg8_lights_0800A8F0 = gdSPDefLights1(
 );
 
 // 0x0800A908
-ROM_ASSET_LOAD_VTX(chuckya_seg8_vertex_0800A908, 0x001f2200, 59076, 0x0000a908, 80);
+ROM_ASSET_LOAD_VTX(chuckya_seg8_vertex_0800A908, 0x001f0530, 59088, 0x0000a908, 80);
 
 // 0x0800A958 - 0x0800A998
 const Gfx chuckya_seg8_dl_0800A958[] = {
@@ -386,10 +386,10 @@ static const Lights1 chuckya_seg8_lights_0800A9B8 = gdSPDefLights1(
 );
 
 // 0x0800A9D0
-ROM_ASSET_LOAD_VTX(chuckya_seg8_vertex_0800A9D0, 0x001f2200, 59076, 0x0000a9d0, 240);
+ROM_ASSET_LOAD_VTX(chuckya_seg8_vertex_0800A9D0, 0x001f0530, 59088, 0x0000a9d0, 240);
 
 // 0x0800AAC0
-ROM_ASSET_LOAD_VTX(chuckya_seg8_vertex_0800AAC0, 0x001f2200, 59076, 0x0000aac0, 176);
+ROM_ASSET_LOAD_VTX(chuckya_seg8_vertex_0800AAC0, 0x001f0530, 59088, 0x0000aac0, 176);
 
 // 0x0800AB70 - 0x0800ABE8
 const Gfx chuckya_seg8_dl_0800AB70[] = {

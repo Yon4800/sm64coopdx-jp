@@ -6,7 +6,7 @@ static const Lights1 inside_castle_seg7_lights_0702A8F0 = gdSPDefLights1(
 );
 
 // 0x0702A908 - 0x0702A998
-ROM_ASSET_LOAD_VTX(inside_castle_seg7_vertex_0702A908, 0x00396340, 232834, 0x0002a908, 144);
+ROM_ASSET_LOAD_VTX(inside_castle_seg7_vertex_0702A908, 0x003948d0, 231536, 0x0002a908, 144);
 
 // 0x0702A998 - 0x0702AA10
 static const Gfx inside_castle_seg7_dl_0702A998[] = {

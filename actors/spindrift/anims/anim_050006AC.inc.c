@@ -1,9 +1,9 @@
 #include "pc/rom_assets.h"
 // 0x050003D8
-ROM_ASSET_LOAD_ANIM(spindrift_seg5_animvalue_050003D8, 0x00160670, 20585, 0x000003d8, 544);
+ROM_ASSET_LOAD_ANIM(spindrift_seg5_animvalue_050003D8, 0x0015ea70, 20592, 0x000003d8, 544);
 
 // 0x050005F8
-ROM_ASSET_LOAD_ANIM(spindrift_seg5_animindex_050005F8, 0x00160670, 20585, 0x000005f8, 180);
+ROM_ASSET_LOAD_ANIM(spindrift_seg5_animindex_050005F8, 0x0015ea70, 20592, 0x000005f8, 180);
 
 // 0x050006AC
 static const struct Animation spindrift_seg5_anim_050006AC = {
@@ -25,19 +25,19 @@ static const struct Animation spindrift_seg5_anim_050006AC = {
 UNUSED static const u64 spindrift_unused_1 = 1;
 
 // 0x050006D0
-ROM_ASSET_LOAD_TEXTURE(spindrift_seg5_texture_050006D0, "actors/spindrift/spindrift_face.rgba16.inc.c", 0x00160670, 20585, 0x000006d0, 2048);
+ROM_ASSET_LOAD_TEXTURE(spindrift_seg5_texture_050006D0, "actors/spindrift/spindrift_face.rgba16.inc.c", 0x0015ea70, 20592, 0x000006d0, 2048);
 
 // 0x05000ED0
-ROM_ASSET_LOAD_TEXTURE(spindrift_seg5_texture_05000ED0, "actors/spindrift/spindrift_petal.rgba16.inc.c", 0x00160670, 20585, 0x00000ed0, 2048);
+ROM_ASSET_LOAD_TEXTURE(spindrift_seg5_texture_05000ED0, "actors/spindrift/spindrift_petal.rgba16.inc.c", 0x0015ea70, 20592, 0x00000ed0, 2048);
 
 // 0x050016D0
-ROM_ASSET_LOAD_TEXTURE(spindrift_seg5_texture_050016D0, "actors/spindrift/spindrift_leaf.rgba16.inc.c", 0x00160670, 20585, 0x000016d0, 2048);
+ROM_ASSET_LOAD_TEXTURE(spindrift_seg5_texture_050016D0, "actors/spindrift/spindrift_leaf.rgba16.inc.c", 0x0015ea70, 20592, 0x000016d0, 2048);
 
 // 0x05001ED0
-ROM_ASSET_LOAD_TEXTURE(spindrift_seg5_texture_05001ED0, "actors/spindrift/spindrift_head.rgba16.inc.c", 0x00160670, 20585, 0x00001ed0, 2048);
+ROM_ASSET_LOAD_TEXTURE(spindrift_seg5_texture_05001ED0, "actors/spindrift/spindrift_head.rgba16.inc.c", 0x0015ea70, 20592, 0x00001ed0, 2048);
 
 // 0x050026D0
-ROM_ASSET_LOAD_VTX(spindrift_seg5_vertex_050026D0, 0x00160670, 20585, 0x000026d0, 64);
+ROM_ASSET_LOAD_VTX(spindrift_seg5_vertex_050026D0, 0x0015ea70, 20592, 0x000026d0, 64);
 
 // 0x05002710 - 0x05002748
 const Gfx spindrift_seg5_dl_05002710[] = {
@@ -68,7 +68,7 @@ const Gfx spindrift_seg5_dl_05002748[] = {
 };
 
 // 0x050027B8
-ROM_ASSET_LOAD_VTX(spindrift_seg5_vertex_050027B8, 0x00160670, 20585, 0x000027b8, 64);
+ROM_ASSET_LOAD_VTX(spindrift_seg5_vertex_050027B8, 0x0015ea70, 20592, 0x000027b8, 64);
 
 // 0x050027F8 - 0x05002830
 const Gfx spindrift_seg5_dl_050027F8[] = {
@@ -99,7 +99,7 @@ const Gfx spindrift_seg5_dl_05002830[] = {
 };
 
 // 0x050028A0
-ROM_ASSET_LOAD_VTX(spindrift_seg5_vertex_050028A0, 0x00160670, 20585, 0x000028a0, 48);
+ROM_ASSET_LOAD_VTX(spindrift_seg5_vertex_050028A0, 0x0015ea70, 20592, 0x000028a0, 48);
 
 // 0x050028D0 - 0x05002900
 const Gfx spindrift_seg5_dl_050028D0[] = {
@@ -136,7 +136,7 @@ static const Lights1 spindrift_seg5_lights_05002970 = gdSPDefLights1(
 );
 
 // 0x05002988
-ROM_ASSET_LOAD_VTX(spindrift_seg5_vertex_05002988, 0x00160670, 20585, 0x00002988, 64);
+ROM_ASSET_LOAD_VTX(spindrift_seg5_vertex_05002988, 0x0015ea70, 20592, 0x00002988, 64);
 
 // 0x050029C8 - 0x05002A20
 const Gfx spindrift_seg5_dl_050029C8[] = {
@@ -175,7 +175,7 @@ static const Lights1 spindrift_seg5_lights_05002A80 = gdSPDefLights1(
 );
 
 // 0x05002A98
-ROM_ASSET_LOAD_VTX(spindrift_seg5_vertex_05002A98, 0x00160670, 20585, 0x00002a98, 64);
+ROM_ASSET_LOAD_VTX(spindrift_seg5_vertex_05002A98, 0x0015ea70, 20592, 0x00002a98, 64);
 
 // 0x05002AD8 - 0x05002B30
 const Gfx spindrift_seg5_dl_05002AD8[] = {
@@ -214,7 +214,7 @@ static const Lights1 spindrift_seg5_lights_05002B90 = gdSPDefLights1(
 );
 
 // 0x05002BA8
-ROM_ASSET_LOAD_VTX(spindrift_seg5_vertex_05002BA8, 0x00160670, 20585, 0x00002ba8, 240);
+ROM_ASSET_LOAD_VTX(spindrift_seg5_vertex_05002BA8, 0x0015ea70, 20592, 0x00002ba8, 240);
 
 // 0x05002C98 - 0x05002D08
 const Gfx spindrift_seg5_dl_05002C98[] = {

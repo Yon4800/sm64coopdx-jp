@@ -12,13 +12,13 @@ static const Lights1 bowser_3_seg7_lights_07002688 = gdSPDefLights1(
 );
 
 // 0x070026A0 - 0x07002700
-ROM_ASSET_LOAD_VTX(bowser_3_seg7_vertex_070026A0, 0x004cec00, 10476, 0x000026a0, 96);
+ROM_ASSET_LOAD_VTX(bowser_3_seg7_vertex_070026A0, 0x004ccba0, 10480, 0x000026a0, 96);
 
 // 0x07002700 - 0x07002740
-ROM_ASSET_LOAD_VTX(bowser_3_seg7_vertex_07002700, 0x004cec00, 10476, 0x00002700, 64);
+ROM_ASSET_LOAD_VTX(bowser_3_seg7_vertex_07002700, 0x004ccba0, 10480, 0x00002700, 64);
 
 // 0x07002740 - 0x07002840
-ROM_ASSET_LOAD_VTX(bowser_3_seg7_vertex_07002740, 0x004cec00, 10476, 0x00002740, 256);
+ROM_ASSET_LOAD_VTX(bowser_3_seg7_vertex_07002740, 0x004ccba0, 10480, 0x00002740, 256);
 
 // 0x07002840 - 0x070028B0
 static const Gfx bowser_3_seg7_dl_07002840[] = {

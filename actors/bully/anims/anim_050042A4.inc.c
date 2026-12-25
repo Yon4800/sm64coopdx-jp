@@ -1,9 +1,9 @@
 #include "pc/rom_assets.h"
 // 0x05004038
-ROM_ASSET_LOAD_ANIM(bully_seg5_animvalue_05004038, 0x00132c60, 7692, 0x00004038, 452);
+ROM_ASSET_LOAD_ANIM(bully_seg5_animvalue_05004038, 0x00131060, 7696, 0x00004038, 452);
 
 // 0x050041FC
-ROM_ASSET_LOAD_ANIM(bully_seg5_animindex_050041FC, 0x00132c60, 7692, 0x000041fc, 168);
+ROM_ASSET_LOAD_ANIM(bully_seg5_animindex_050041FC, 0x00131060, 7696, 0x000041fc, 168);
 
 // 0x050042A4
 static const struct Animation bully_seg5_anim_050042A4 = {

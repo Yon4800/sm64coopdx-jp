@@ -1,6 +1,6 @@
 #include "pc/rom_assets.h"
 // 0x07002800 - 0x070028C0
-ROM_ASSET_LOAD_VTX(bits_seg7_vertex_07002800, 0x0046c3a0, 47442, 0x00002800, 192);
+ROM_ASSET_LOAD_VTX(bits_seg7_vertex_07002800, 0x0046a2e0, 47424, 0x00002800, 192);
 
 // 0x070028C0 - 0x07002918
 static const Gfx bits_seg7_dl_070028C0[] = {

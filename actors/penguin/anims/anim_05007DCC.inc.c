@@ -1,9 +1,9 @@
 #include "pc/rom_assets.h"
 // 0x050079FC
-ROM_ASSET_LOAD_ANIM(penguin_seg5_animvalue_050079FC, 0x00160670, 20585, 0x000079fc, 832);
+ROM_ASSET_LOAD_ANIM(penguin_seg5_animvalue_050079FC, 0x0015ea70, 20592, 0x000079fc, 832);
 
 // 0x05007D3C
-ROM_ASSET_LOAD_ANIM(penguin_seg5_animindex_05007D3C, 0x00160670, 20585, 0x00007d3c, 144);
+ROM_ASSET_LOAD_ANIM(penguin_seg5_animindex_05007D3C, 0x0015ea70, 20592, 0x00007d3c, 144);
 
 // 0x05007DCC
 static const struct Animation penguin_seg5_anim_05007DCC = {

@@ -1,6 +1,6 @@
 #include "pc/rom_assets.h"
 // 0x0700BBF0 - 0x0700BC30
-ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_0700BBF0, 0x0044abc0, 39442, 0x0000bbf0, 64);
+ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_0700BBF0, 0x00448c80, 39072, 0x0000bbf0, 64);
 
 // 0x0700BC30 - 0x0700BC68
 static const Gfx castle_grounds_seg7_dl_0700BC30[] = {

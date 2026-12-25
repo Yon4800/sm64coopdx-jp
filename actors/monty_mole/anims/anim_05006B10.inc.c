@@ -1,9 +1,9 @@
 #include "pc/rom_assets.h"
 // 0x05006898
-ROM_ASSET_LOAD_ANIM(monty_mole_seg5_animvalue_05006898, 0x001521d0, 57608, 0x00006898, 452);
+ROM_ASSET_LOAD_ANIM(monty_mole_seg5_animvalue_05006898, 0x001505d0, 57616, 0x00006898, 452);
 
 // 0x05006A5C
-ROM_ASSET_LOAD_ANIM(monty_mole_seg5_animindex_05006A5C, 0x001521d0, 57608, 0x00006a5c, 180);
+ROM_ASSET_LOAD_ANIM(monty_mole_seg5_animindex_05006A5C, 0x001505d0, 57616, 0x00006a5c, 180);
 
 // 0x05006B10
 static const struct Animation monty_mole_seg5_anim_05006B10 = {

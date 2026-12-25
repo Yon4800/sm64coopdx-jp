@@ -2,28 +2,28 @@
 // Walk Smoke
 
 // 0x0401DE60
-ROM_ASSET_LOAD_VTX(smoke_seg4_vertex_0401DE60, 0x00114750, 78432, 0x0001de60, 64);
+ROM_ASSET_LOAD_VTX(smoke_seg4_vertex_0401DE60, 0x00112b50, 78432, 0x0001de60, 64);
 
 // 0x0401DEA0
-ROM_ASSET_LOAD_TEXTURE(smoke_seg4_texture_0401DEA0, "actors/walk_smoke/walk_smoke_0.ia16.inc.c", 0x00114750, 78432, 0x0001dea0, 2048);
+ROM_ASSET_LOAD_TEXTURE(smoke_seg4_texture_0401DEA0, "actors/walk_smoke/walk_smoke_0.ia16.inc.c", 0x00112b50, 78432, 0x0001dea0, 2048);
 
 // 0x0401E6A0
-ROM_ASSET_LOAD_TEXTURE(smoke_seg4_texture_0401E6A0, "actors/walk_smoke/walk_smoke_1.ia16.inc.c", 0x00114750, 78432, 0x0001e6a0, 2048);
+ROM_ASSET_LOAD_TEXTURE(smoke_seg4_texture_0401E6A0, "actors/walk_smoke/walk_smoke_1.ia16.inc.c", 0x00112b50, 78432, 0x0001e6a0, 2048);
 
 // 0x0401EEA0
-ROM_ASSET_LOAD_TEXTURE(smoke_seg4_texture_0401EEA0, "actors/walk_smoke/walk_smoke_2.ia16.inc.c", 0x00114750, 78432, 0x0001eea0, 2048);
+ROM_ASSET_LOAD_TEXTURE(smoke_seg4_texture_0401EEA0, "actors/walk_smoke/walk_smoke_2.ia16.inc.c", 0x00112b50, 78432, 0x0001eea0, 2048);
 
 // 0x0401F6A0
-ROM_ASSET_LOAD_TEXTURE(smoke_seg4_texture_0401F6A0, "actors/walk_smoke/walk_smoke_3.ia16.inc.c", 0x00114750, 78432, 0x0001f6a0, 2048);
+ROM_ASSET_LOAD_TEXTURE(smoke_seg4_texture_0401F6A0, "actors/walk_smoke/walk_smoke_3.ia16.inc.c", 0x00112b50, 78432, 0x0001f6a0, 2048);
 
 // 0x0401FEA0
-ROM_ASSET_LOAD_TEXTURE(smoke_seg4_texture_0401FEA0, "actors/walk_smoke/walk_smoke_4.ia16.inc.c", 0x00114750, 78432, 0x0001fea0, 2048);
+ROM_ASSET_LOAD_TEXTURE(smoke_seg4_texture_0401FEA0, "actors/walk_smoke/walk_smoke_4.ia16.inc.c", 0x00112b50, 78432, 0x0001fea0, 2048);
 
 // 0x040206A0
-ROM_ASSET_LOAD_TEXTURE(smoke_seg4_texture_040206A0, "actors/walk_smoke/walk_smoke_5.ia16.inc.c", 0x00114750, 78432, 0x000206a0, 2048);
+ROM_ASSET_LOAD_TEXTURE(smoke_seg4_texture_040206A0, "actors/walk_smoke/walk_smoke_5.ia16.inc.c", 0x00112b50, 78432, 0x000206a0, 2048);
 
 // 0x04020EA0
-ROM_ASSET_LOAD_TEXTURE(smoke_seg4_texture_04020EA0, "actors/walk_smoke/walk_smoke_6.ia16.inc.c", 0x00114750, 78432, 0x00020ea0, 2048);
+ROM_ASSET_LOAD_TEXTURE(smoke_seg4_texture_04020EA0, "actors/walk_smoke/walk_smoke_6.ia16.inc.c", 0x00112b50, 78432, 0x00020ea0, 2048);
 
 // 0x040216A0 - 0x04021718
 const Gfx smoke_seg4_dl_040216A0[] = {

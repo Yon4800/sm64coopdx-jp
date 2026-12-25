@@ -6,16 +6,16 @@ UNUSED static const u64 whomp_unused_1 = 2;
 
 
 // 0x0601C360
-ROM_ASSET_LOAD_TEXTURE(whomp_seg6_texture_0601C360, "actors/whomp/whomp_back.rgba16.inc.c", 0x001c4230, 80474, 0x0001c360, 4096);
+ROM_ASSET_LOAD_TEXTURE(whomp_seg6_texture_0601C360, "actors/whomp/whomp_back.rgba16.inc.c", 0x001c2580, 80480, 0x0001c360, 4096);
 
 // 0x0601D360
-ROM_ASSET_LOAD_TEXTURE(whomp_seg6_texture_0601D360, "actors/whomp/whomp_face.rgba16.inc.c", 0x001c4230, 80474, 0x0001d360, 4096);
+ROM_ASSET_LOAD_TEXTURE(whomp_seg6_texture_0601D360, "actors/whomp/whomp_face.rgba16.inc.c", 0x001c2580, 80480, 0x0001d360, 4096);
 
 // 0x0601D360
-ROM_ASSET_LOAD_TEXTURE(whomp_seg6_texture_0601E360, "actors/whomp/whomp_hand.rgba16.inc.c", 0x001c4230, 80474, 0x0001e360, 2048);
+ROM_ASSET_LOAD_TEXTURE(whomp_seg6_texture_0601E360, "actors/whomp/whomp_hand.rgba16.inc.c", 0x001c2580, 80480, 0x0001e360, 2048);
 
 // 0x0601EB60
-ROM_ASSET_LOAD_TEXTURE(whomp_seg6_texture_0601EB60, "actors/whomp/whomp_surface.rgba16.inc.c", 0x001c4230, 80474, 0x0001eb60, 2048);
+ROM_ASSET_LOAD_TEXTURE(whomp_seg6_texture_0601EB60, "actors/whomp/whomp_surface.rgba16.inc.c", 0x001c2580, 80480, 0x0001eb60, 2048);
 
 // 0x0601F360
 static const Lights1 whomp_seg6_lights_0601F360 = gdSPDefLights1(
@@ -24,13 +24,13 @@ static const Lights1 whomp_seg6_lights_0601F360 = gdSPDefLights1(
 );
 
 // 0x0601F378
-ROM_ASSET_LOAD_VTX(whomp_seg6_vertex_0601F378, 0x001c4230, 80474, 0x0001f378, 256);
+ROM_ASSET_LOAD_VTX(whomp_seg6_vertex_0601F378, 0x001c2580, 80480, 0x0001f378, 256);
 
 // 0x0601F478
-ROM_ASSET_LOAD_VTX(whomp_seg6_vertex_0601F478, 0x001c4230, 80474, 0x0001f478, 64);
+ROM_ASSET_LOAD_VTX(whomp_seg6_vertex_0601F478, 0x001c2580, 80480, 0x0001f478, 64);
 
 // 0x0601F4B8
-ROM_ASSET_LOAD_VTX(whomp_seg6_vertex_0601F4B8, 0x001c4230, 80474, 0x0001f4b8, 64);
+ROM_ASSET_LOAD_VTX(whomp_seg6_vertex_0601F4B8, 0x001c2580, 80480, 0x0001f4b8, 64);
 
 // 0x0601F4F8 - 0x0601F570
 const Gfx whomp_seg6_dl_0601F4F8[] = {
@@ -97,10 +97,10 @@ static const Lights1 whomp_seg6_lights_0601F678 = gdSPDefLights1(
 );
 
 // 0x0601F690
-ROM_ASSET_LOAD_VTX(whomp_seg6_vertex_0601F690, 0x001c4230, 80474, 0x0001f690, 240);
+ROM_ASSET_LOAD_VTX(whomp_seg6_vertex_0601F690, 0x001c2580, 80480, 0x0001f690, 240);
 
 // 0x0601F780
-ROM_ASSET_LOAD_VTX(whomp_seg6_vertex_0601F780, 0x001c4230, 80474, 0x0001f780, 112);
+ROM_ASSET_LOAD_VTX(whomp_seg6_vertex_0601F780, 0x001c2580, 80480, 0x0001f780, 112);
 
 // 0x0601F7F0 - 0x0601F880
 const Gfx whomp_seg6_dl_0601F7F0[] = {
@@ -143,10 +143,10 @@ static const Lights1 whomp_seg6_lights_0601F8E0 = gdSPDefLights1(
 );
 
 // 0x0601F8F8
-ROM_ASSET_LOAD_VTX(whomp_seg6_vertex_0601F8F8, 0x001c4230, 80474, 0x0001f8f8, 240);
+ROM_ASSET_LOAD_VTX(whomp_seg6_vertex_0601F8F8, 0x001c2580, 80480, 0x0001f8f8, 240);
 
 // 0x0601F9E8
-ROM_ASSET_LOAD_VTX(whomp_seg6_vertex_0601F9E8, 0x001c4230, 80474, 0x0001f9e8, 112);
+ROM_ASSET_LOAD_VTX(whomp_seg6_vertex_0601F9E8, 0x001c2580, 80480, 0x0001f9e8, 112);
 
 // 0x0601FA58 - 0x0601FAE8
 const Gfx whomp_seg6_dl_0601FA58[] = {
@@ -183,7 +183,7 @@ const Gfx whomp_seg6_dl_0601FAE8[] = {
 };
 
 // 0x0601FB48
-ROM_ASSET_LOAD_VTX(whomp_seg6_vertex_0601FB48, 0x001c4230, 80474, 0x0001fb48, 64);
+ROM_ASSET_LOAD_VTX(whomp_seg6_vertex_0601FB48, 0x001c2580, 80480, 0x0001fb48, 64);
 
 // 0x0601FB88 - 0x0601FBC0
 const Gfx whomp_seg6_dl_0601FB88[] = {
@@ -214,7 +214,7 @@ const Gfx whomp_seg6_dl_0601FBC0[] = {
 };
 
 // 0x0601FC30
-ROM_ASSET_LOAD_VTX(whomp_seg6_vertex_0601FC30, 0x001c4230, 80474, 0x0001fb48, 64);
+ROM_ASSET_LOAD_VTX(whomp_seg6_vertex_0601FC30, 0x001c2580, 80480, 0x0001fb48, 64);
 
 // 0x0601FC70 - 0x0601FCA8
 const Gfx whomp_seg6_dl_0601FC70[] = {
@@ -251,7 +251,7 @@ static const Lights1 whomp_seg6_lights_0601FD18 = gdSPDefLights1(
 );
 
 // 0x0601FD30
-ROM_ASSET_LOAD_VTX(whomp_seg6_vertex_0601FD30, 0x001c4230, 80474, 0x0001fd30, 224);
+ROM_ASSET_LOAD_VTX(whomp_seg6_vertex_0601FD30, 0x001c2580, 80480, 0x0001fd30, 224);
 
 // 0x0601FE10 - 0x0601FEA8
 const Gfx whomp_seg6_dl_0601FE10[] = {
@@ -293,7 +293,7 @@ static const Lights1 whomp_seg6_lights_0601FF08 = gdSPDefLights1(
 );
 
 // 0x0601FF20
-ROM_ASSET_LOAD_VTX(whomp_seg6_vertex_0601FF20, 0x001c4230, 80474, 0x0001ff20, 128);
+ROM_ASSET_LOAD_VTX(whomp_seg6_vertex_0601FF20, 0x001c2580, 80480, 0x0001ff20, 128);
 
 // 0x0601FFA0 - 0x06020038
 const Gfx whomp_seg6_dl_0601FFA0[] = {

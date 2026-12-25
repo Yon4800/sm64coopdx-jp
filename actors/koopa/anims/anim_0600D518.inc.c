@@ -1,9 +1,9 @@
 #include "pc/rom_assets.h"
 // 0x0600CFD0
-ROM_ASSET_LOAD_ANIM(koopa_seg6_animvalue_0600CFD0, 0x001c4230, 80474, 0x0000cfd0, 1160);
+ROM_ASSET_LOAD_ANIM(koopa_seg6_animvalue_0600CFD0, 0x001c2580, 80480, 0x0000cfd0, 1160);
 
 // 0x0600D458
-ROM_ASSET_LOAD_ANIM(koopa_seg6_animindex_0600D458, 0x001c4230, 80474, 0x0000d458, 192);
+ROM_ASSET_LOAD_ANIM(koopa_seg6_animindex_0600D458, 0x001c2580, 80480, 0x0000d458, 192);
 
 // 0x0600D518
 static const struct Animation koopa_seg6_anim_0600D518 = {

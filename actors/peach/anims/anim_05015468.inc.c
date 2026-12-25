@@ -1,9 +1,9 @@
 #include "pc/rom_assets.h"
 // 0x05012F58
-ROM_ASSET_LOAD_ANIM(peach_seg5_animvalue_05012F58, 0x0016d870, 76997, 0x00013040, 9224);
+ROM_ASSET_LOAD_ANIM(peach_seg5_animvalue_05012F58, 0x0016bc70, 76960, 0x00012f58, 9224);
 
 // 0x05015360
-ROM_ASSET_LOAD_ANIM(peach_seg5_animindex_5015360, 0x0016d870, 76997, 0x00015448, 264);
+ROM_ASSET_LOAD_ANIM(peach_seg5_animindex_5015360, 0x0016bc70, 76960, 0x00015360, 264);
 
 // 0x05015468
 static const struct Animation peach_seg5_anim_05015468 = {

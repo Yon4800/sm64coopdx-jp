@@ -26,10 +26,10 @@ static const Lights1 dirt_seg3_lights_0302BDB0 = gdSPDefLights1(
 );
 
 // 0x0302BDC8
-ROM_ASSET_LOAD_VTX(dirt_seg3_vertex_0302BDC8, 0x00201410, 96653, 0x0002bdc8, 48);
+ROM_ASSET_LOAD_VTX(dirt_seg3_vertex_0302BDC8, 0x001ff740, 96656, 0x0002bdc8, 48);
 
 // 0x0302BDF8
-ROM_ASSET_LOAD_TEXTURE(dirt_seg3_texture_0302BDF8, "actors/dirt/dirt_particle.rgba16.inc.c", 0x00201410, 96653, 0x0002bdf8, 512);
+ROM_ASSET_LOAD_TEXTURE(dirt_seg3_texture_0302BDF8, "actors/dirt/dirt_particle.rgba16.inc.c", 0x001ff740, 96656, 0x0002bdf8, 512);
 
 // 0x0302BFF8 - 0x0302C028
 const Gfx dirt_seg3_dl_0302BFF8[] = {
@@ -60,16 +60,16 @@ const Gfx dirt_seg3_dl_0302C028[] = {
 };
 
 // 0x0302C098
-ROM_ASSET_LOAD_VTX(dirt_seg3_vertex_0302C098, 0x00201410, 96653, 0x0002c098, 48);
+ROM_ASSET_LOAD_VTX(dirt_seg3_vertex_0302C098, 0x001ff740, 96656, 0x0002c098, 48);
 
 // 0x0302C0C8
-ROM_ASSET_LOAD_VTX(dirt_seg3_vertex_0302C0C8, 0x00201410, 96653, 0x0002c0c8, 48);
+ROM_ASSET_LOAD_VTX(dirt_seg3_vertex_0302C0C8, 0x001ff740, 96656, 0x0002c0c8, 48);
 
 // 0x0302C0F8
-ROM_ASSET_LOAD_VTX(dirt_seg3_vertex_0302C0F8, 0x00201410, 96653, 0x0002c0f8, 160);
+ROM_ASSET_LOAD_VTX(dirt_seg3_vertex_0302C0F8, 0x001ff740, 96656, 0x0002c0f8, 160);
 
 // 0x0302C198
-ROM_ASSET_LOAD_VTX(dirt_seg3_vertex_0302C198, 0x00201410, 96653, 0x0002c198, 160);
+ROM_ASSET_LOAD_VTX(dirt_seg3_vertex_0302C198, 0x001ff740, 96656, 0x0002c198, 160);
 
 // 0x0302C238 - 0x0302C298
 const Gfx dirt_seg3_dl_0302C238[] = {

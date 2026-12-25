@@ -1,9 +1,9 @@
 #include "pc/rom_assets.h"
 // 0x050142F8
-ROM_ASSET_LOAD_ANIM(lakitu_enemy_seg5_animvalue_050142F8, 0x00180bb0, 29674, 0x000142f8, 344);
+ROM_ASSET_LOAD_ANIM(lakitu_enemy_seg5_animvalue_050142F8, 0x0017ef80, 29680, 0x000142f8, 344);
 
 // 0x05014450
-ROM_ASSET_LOAD_ANIM(lakitu_enemy_seg5_animindex_05014450, 0x00180bb0, 29674, 0x00014450, 108);
+ROM_ASSET_LOAD_ANIM(lakitu_enemy_seg5_animindex_05014450, 0x0017ef80, 29680, 0x00014450, 108);
 
 // 0x050144BC
 static const struct Animation lakitu_enemy_seg5_anim_050144BC = {

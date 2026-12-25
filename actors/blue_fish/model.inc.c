@@ -8,10 +8,10 @@ static const Lights1 blue_fish_seg3_lights_0301B5C8 = gdSPDefLights1(
 );
 
 // 0x0301B5E0
-ROM_ASSET_LOAD_TEXTURE(blue_fish_seg3_texture_0301B5E0, "actors/blue_fish/blue_fish.rgba16.inc.c", 0x00201410, 96653, 0x0001b5e0, 2048);
+ROM_ASSET_LOAD_TEXTURE(blue_fish_seg3_texture_0301B5E0, "actors/blue_fish/blue_fish.rgba16.inc.c", 0x001ff740, 96656, 0x0001b5e0, 2048);
 
 // 0x0301BDE0
-ROM_ASSET_LOAD_VTX(blue_fish_seg3_vertex_0301BDE0, 0x00201410, 96653, 0x0001bde0, 224);
+ROM_ASSET_LOAD_VTX(blue_fish_seg3_vertex_0301BDE0, 0x001ff740, 96656, 0x0001bde0, 224);
 
 // 0x0301BEC0 - 0x0301BFB8
 const Gfx blue_fish_seg3_dl_0301BEC0[] = {
@@ -53,7 +53,7 @@ const Gfx blue_fish_seg3_dl_0301BFB8[] = {
 };
 
 // 0x0301C018
-ROM_ASSET_LOAD_VTX(blue_fish_seg3_vertex_0301C018, 0x00201410, 96653, 0x0001c018, 144);
+ROM_ASSET_LOAD_VTX(blue_fish_seg3_vertex_0301C018, 0x001ff740, 96656, 0x0001c018, 144);
 
 // 0x0301C0A8 - 0x0301C150
 const Gfx blue_fish_seg3_dl_0301C0A8[] = {

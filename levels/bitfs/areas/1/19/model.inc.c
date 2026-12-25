@@ -1,6 +1,6 @@
 #include "pc/rom_assets.h"
 // 0x0700ECF0 - 0x0700ED50
-ROM_ASSET_LOAD_VTX(bitfs_seg7_vertex_0700ECF0, 0x004614d0, 37742, 0x0000ecf0, 96);
+ROM_ASSET_LOAD_VTX(bitfs_seg7_vertex_0700ECF0, 0x0045f410, 37744, 0x0000ecf0, 96);
 
 // 0x0700ED50 - 0x0700ED90
 static const Gfx bitfs_seg7_dl_0700ED50[] = {

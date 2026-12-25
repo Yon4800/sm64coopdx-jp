@@ -2,13 +2,13 @@
 // Butterfly
 
 // 0x03004348
-ROM_ASSET_LOAD_VTX(butterfly_seg3_vertex_03004348, 0x00201410, 96653, 0x00004348, 96);
+ROM_ASSET_LOAD_VTX(butterfly_seg3_vertex_03004348, 0x001ff740, 96656, 0x00004348, 96);
 
 // 0x030043A8
-ROM_ASSET_LOAD_TEXTURE(butterfly_seg3_texture_030043A8, "actors/butterfly/butterfly_wing.rgba16.inc.c", 0x00201410, 96653, 0x000043a8, 4096);
+ROM_ASSET_LOAD_TEXTURE(butterfly_seg3_texture_030043A8, "actors/butterfly/butterfly_wing.rgba16.inc.c", 0x001ff740, 96656, 0x000043a8, 4096);
 
 // 0x030053A8
-ROM_ASSET_LOAD_VTX(butterfly_seg3_vertex_030053A8, 0x00201410, 96653, 0x000053a8, 96);
+ROM_ASSET_LOAD_VTX(butterfly_seg3_vertex_030053A8, 0x001ff740, 96656, 0x000053a8, 96);
 
 // 0x03005408 - 0x030054A0
 const Gfx butterfly_seg3_dl_03005408[] = {

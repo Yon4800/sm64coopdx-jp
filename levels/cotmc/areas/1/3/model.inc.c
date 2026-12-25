@@ -1,9 +1,9 @@
 #include "pc/rom_assets.h"
 // 0x0700A1E0 - 0x0700A2E0
-ROM_ASSET_LOAD_VTX(cotmc_seg7_vertex_0700A1E0, 0x004b80d0, 26886, 0x0000a1e0, 256);
+ROM_ASSET_LOAD_VTX(cotmc_seg7_vertex_0700A1E0, 0x004b6070, 26896, 0x0000a1e0, 256);
 
 // 0x0700A2E0 - 0x0700A3D0
-ROM_ASSET_LOAD_VTX(cotmc_seg7_vertex_0700A2E0, 0x004b80d0, 26886, 0x0000a2e0, 240);
+ROM_ASSET_LOAD_VTX(cotmc_seg7_vertex_0700A2E0, 0x004b6070, 26896, 0x0000a2e0, 240);
 
 // 0x0700A3D0 - 0x0700A4B8
 static const Gfx cotmc_seg7_dl_0700A3D0[] = {

@@ -6,10 +6,10 @@ static const Lights1 ssl_seg7_lights_0700BD70 = gdSPDefLights1(
 );
 
 // 0x0700BD88 - 0x0700BE48
-ROM_ASSET_LOAD_VTX(ssl_seg7_vertex_0700BD88, 0x003e76b0, 82641, 0x0000bd88, 192);
+ROM_ASSET_LOAD_VTX(ssl_seg7_vertex_0700BD88, 0x003e5710, 82656, 0x0000bd88, 192);
 
 // 0x0700BE48 - 0x0700BE88
-ROM_ASSET_LOAD_VTX(ssl_seg7_vertex_0700BE48, 0x003e76b0, 82641, 0x0000be48, 64);
+ROM_ASSET_LOAD_VTX(ssl_seg7_vertex_0700BE48, 0x003e5710, 82656, 0x0000be48, 64);
 
 // 0x0700BE88 - 0x0700BEE0
 static const Gfx ssl_seg7_dl_0700BE88[] = {

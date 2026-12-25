@@ -1,9 +1,9 @@
 #include "pc/rom_assets.h"
 // 0x06020098
-ROM_ASSET_LOAD_ANIM(whomp_seg6_animvalue_06020098, 0x001c4230, 80474, 0x00020098, 424);
+ROM_ASSET_LOAD_ANIM(whomp_seg6_animvalue_06020098, 0x001c2580, 80480, 0x00020098, 424);
 
 // 0x06020240
-ROM_ASSET_LOAD_ANIM(whomp_seg6_animindex_06020240, 0x001c4230, 80474, 0x00020240, 156);
+ROM_ASSET_LOAD_ANIM(whomp_seg6_animindex_06020240, 0x001c2580, 80480, 0x00020240, 156);
 
 // 0x060202DC
 static const struct Animation whomp_seg6_anim_060202DC = {

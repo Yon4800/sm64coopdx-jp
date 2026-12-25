@@ -50,16 +50,16 @@ UNUSED static const Lights1 spindrift_lights_unused4 = gdSPDefLights1(
 );
 
 // 0x050000C0
-ROM_ASSET_LOAD_VTX(spindrift_seg5_vertex_050000C0, 0x00160670, 20585, 0x000000c0, 96);
+ROM_ASSET_LOAD_VTX(spindrift_seg5_vertex_050000C0, 0x0015ea70, 20592, 0x000000c0, 96);
 
 // 0x05000120
-ROM_ASSET_LOAD_VTX(spindrift_seg5_vertex_05000120, 0x00160670, 20585, 0x00000120, 96);
+ROM_ASSET_LOAD_VTX(spindrift_seg5_vertex_05000120, 0x0015ea70, 20592, 0x00000120, 96);
 
 // 0x05000180
-ROM_ASSET_LOAD_VTX(spindrift_seg5_vertex_05000180, 0x00160670, 20585, 0x00000180, 144);
+ROM_ASSET_LOAD_VTX(spindrift_seg5_vertex_05000180, 0x0015ea70, 20592, 0x00000180, 144);
 
 // 0x05000210
-ROM_ASSET_LOAD_VTX(spindrift_seg5_vertex_05000210, 0x00160670, 20585, 0x00000210, 144);
+ROM_ASSET_LOAD_VTX(spindrift_seg5_vertex_05000210, 0x0015ea70, 20592, 0x00000210, 144);
 
 // 0x050002A0 - 0x05000328
 const Gfx spindrift_seg5_dl_050002A0[] = {

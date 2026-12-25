@@ -32,37 +32,37 @@ UNUSED static const Lights1 king_bobomb_lights_unused5 = gdSPDefLights1(
 );
 
 // 0x05000078
-ROM_ASSET_LOAD_TEXTURE(king_bobomb_seg5_texture_05000078, "actors/king_bobomb/bob-omb_buddy_left_side_unused.rgba16.inc.c", 0x00134d20, 26785, 0x00000078, 4096);
+ROM_ASSET_LOAD_TEXTURE(king_bobomb_seg5_texture_05000078, "actors/king_bobomb/bob-omb_buddy_left_side_unused.rgba16.inc.c", 0x00133120, 26800, 0x00000078, 4096);
 
 // 0x05001078
-ROM_ASSET_LOAD_TEXTURE(king_bobomb_seg5_texture_05001078, "actors/king_bobomb/bob-omb_buddy_right_side_unused.rgba16.inc.c", 0x00134d20, 26785, 0x00001078, 4096);
+ROM_ASSET_LOAD_TEXTURE(king_bobomb_seg5_texture_05001078, "actors/king_bobomb/bob-omb_buddy_right_side_unused.rgba16.inc.c", 0x00133120, 26800, 0x00001078, 4096);
 
 // 0x05002078
-ROM_ASSET_LOAD_TEXTURE(king_bobomb_seg5_texture_05002078, "actors/king_bobomb/king_bob-omb_arm.rgba16.inc.c", 0x00134d20, 26785, 0x00002078, 2048);
+ROM_ASSET_LOAD_TEXTURE(king_bobomb_seg5_texture_05002078, "actors/king_bobomb/king_bob-omb_arm.rgba16.inc.c", 0x00133120, 26800, 0x00002078, 2048);
 
 // 0x05002878
-ROM_ASSET_LOAD_TEXTURE(king_bobomb_seg5_texture_05002878, "actors/king_bobomb/king_bob-omb_body_unused.rgba16.inc.c", 0x00134d20, 26785, 0x00002878, 8192);
+ROM_ASSET_LOAD_TEXTURE(king_bobomb_seg5_texture_05002878, "actors/king_bobomb/king_bob-omb_body_unused.rgba16.inc.c", 0x00133120, 26800, 0x00002878, 8192);
 
 // 0x05004878
-ROM_ASSET_LOAD_TEXTURE(king_bobomb_seg5_texture_05004878, "actors/king_bobomb/king_bob-omb_eyes.rgba16.inc.c", 0x00134d20, 26785, 0x00004878, 4096);
+ROM_ASSET_LOAD_TEXTURE(king_bobomb_seg5_texture_05004878, "actors/king_bobomb/king_bob-omb_eyes.rgba16.inc.c", 0x00133120, 26800, 0x00004878, 4096);
 
 // 0x05005878
-ROM_ASSET_LOAD_TEXTURE(king_bobomb_seg5_texture_05005878, "actors/king_bobomb/king_bob-omb_hand.rgba16.inc.c", 0x0012a7e0, 32879, 0x00000040, 2048);
+ROM_ASSET_LOAD_TEXTURE(king_bobomb_seg5_texture_05005878, "actors/king_bobomb/king_bob-omb_hand.rgba16.inc.c", 0x00128be0, 32880, 0x00000040, 2048);
 
 // 0x05006078
-ROM_ASSET_LOAD_TEXTURE(king_bobomb_seg5_texture_05006078, "actors/king_bobomb/king_bob-omb_crown_rim.rgba16.inc.c", 0x00134d20, 26785, 0x00006078, 1024);
+ROM_ASSET_LOAD_TEXTURE(king_bobomb_seg5_texture_05006078, "actors/king_bobomb/king_bob-omb_crown_rim.rgba16.inc.c", 0x00133120, 26800, 0x00006078, 1024);
 
 // 0x05006478
-ROM_ASSET_LOAD_TEXTURE(king_bobomb_seg5_texture_05006478, "actors/king_bobomb/bob-omb_buddy_body_unused.rgba16.inc.c", 0x00134d20, 26785, 0x00006478, 8192);
+ROM_ASSET_LOAD_TEXTURE(king_bobomb_seg5_texture_05006478, "actors/king_bobomb/bob-omb_buddy_body_unused.rgba16.inc.c", 0x00133120, 26800, 0x00006478, 8192);
 
 // 0x05008478
-ROM_ASSET_LOAD_TEXTURE(king_bobomb_seg5_texture_05008478, "actors/king_bobomb/king_bob-omb_left_side.rgba16.inc.c", 0x00134d20, 26785, 0x00008478, 4096);
+ROM_ASSET_LOAD_TEXTURE(king_bobomb_seg5_texture_05008478, "actors/king_bobomb/king_bob-omb_left_side.rgba16.inc.c", 0x00133120, 26800, 0x00008478, 4096);
 
 // 0x05009478
-ROM_ASSET_LOAD_TEXTURE(king_bobomb_seg5_texture_05009478, "actors/king_bobomb/king_bob-omb_right_side.rgba16.inc.c", 0x00134d20, 26785, 0x00009478, 4096);
+ROM_ASSET_LOAD_TEXTURE(king_bobomb_seg5_texture_05009478, "actors/king_bobomb/king_bob-omb_right_side.rgba16.inc.c", 0x00133120, 26800, 0x00009478, 4096);
 
 // 0x0500A478
-ROM_ASSET_LOAD_VTX(king_bobomb_seg5_vertex_0500A478, 0x00134d20, 26785, 0x0000a478, 64);
+ROM_ASSET_LOAD_VTX(king_bobomb_seg5_vertex_0500A478, 0x00133120, 26800, 0x0000a478, 64);
 
 // 0x0500A4B8 - 0x0500A4F0
 const Gfx king_bobomb_seg5_dl_0500A4B8[] = {
@@ -93,7 +93,7 @@ const Gfx king_bobomb_seg5_dl_0500A4F0[] = {
 };
 
 // 0x0500A560
-ROM_ASSET_LOAD_VTX(king_bobomb_seg5_vertex_0500A560, 0x00134d20, 26785, 0x0000a560, 64);
+ROM_ASSET_LOAD_VTX(king_bobomb_seg5_vertex_0500A560, 0x00133120, 26800, 0x0000a560, 64);
 
 // 0x0500A5A0 - 0x0500A5D8
 const Gfx king_bobomb_seg5_dl_0500A5A0[] = {
@@ -124,7 +124,7 @@ const Gfx king_bobomb_seg5_dl_0500A5D8[] = {
 };
 
 // 0x0500A648
-ROM_ASSET_LOAD_VTX(king_bobomb_seg5_vertex_0500A648, 0x00134d20, 26785, 0x0000a648, 64);
+ROM_ASSET_LOAD_VTX(king_bobomb_seg5_vertex_0500A648, 0x00133120, 26800, 0x0000a648, 64);
 
 // 0x0500A688 - 0x0500A6C0
 const Gfx king_bobomb_seg5_dl_0500A688[] = {
@@ -155,7 +155,7 @@ const Gfx king_bobomb_seg5_dl_0500A6C0[] = {
 };
 
 // 0x0500A730
-ROM_ASSET_LOAD_VTX(king_bobomb_seg5_vertex_0500A730, 0x00134d20, 26785, 0x0000a478, 64);
+ROM_ASSET_LOAD_VTX(king_bobomb_seg5_vertex_0500A730, 0x00133120, 26800, 0x0000a478, 64);
 
 // 0x0500A770 - 0x0500A7A8
 const Gfx king_bobomb_seg5_dl_0500A770[] = {
@@ -186,7 +186,7 @@ const Gfx king_bobomb_seg5_dl_0500A7A8[] = {
 };
 
 // 0x0500A818
-ROM_ASSET_LOAD_VTX(king_bobomb_seg5_vertex_0500A818, 0x00134d20, 26785, 0x0000a560, 64);
+ROM_ASSET_LOAD_VTX(king_bobomb_seg5_vertex_0500A818, 0x00133120, 26800, 0x0000a560, 64);
 
 // 0x0500A858 - 0x0500A890
 const Gfx king_bobomb_seg5_dl_0500A858[] = {
@@ -217,7 +217,7 @@ const Gfx king_bobomb_seg5_dl_0500A890[] = {
 };
 
 // 0x0500A900
-ROM_ASSET_LOAD_VTX(king_bobomb_seg5_vertex_0500A900, 0x00134d20, 26785, 0x0000a648, 64);
+ROM_ASSET_LOAD_VTX(king_bobomb_seg5_vertex_0500A900, 0x00133120, 26800, 0x0000a648, 64);
 
 // 0x0500A940 - 0x0500A978
 const Gfx king_bobomb_seg5_dl_0500A940[] = {
@@ -254,10 +254,10 @@ static const Lights1 king_bobomb_seg5_lights_0500A9E8 = gdSPDefLights1(
 );
 
 // 0x0500AA00
-ROM_ASSET_LOAD_VTX(king_bobomb_seg5_vertex_0500AA00, 0x00134d20, 26785, 0x0000aa00, 256);
+ROM_ASSET_LOAD_VTX(king_bobomb_seg5_vertex_0500AA00, 0x00133120, 26800, 0x0000aa00, 256);
 
 // 0x0500AB00
-ROM_ASSET_LOAD_VTX(king_bobomb_seg5_vertex_0500AB00, 0x00134d20, 26785, 0x0000ab00, 192);
+ROM_ASSET_LOAD_VTX(king_bobomb_seg5_vertex_0500AB00, 0x00133120, 26800, 0x0000ab00, 192);
 
 // 0x0500ABC0 - 0x0500AD08
 const Gfx king_bobomb_seg5_dl_0500ABC0[] = {
@@ -303,10 +303,10 @@ static const Lights1 king_bobomb_seg5_lights_0500AD38 = gdSPDefLights1(
 );
 
 // 0x0500AD50
-ROM_ASSET_LOAD_VTX(king_bobomb_seg5_vertex_0500AD50, 0x00134d20, 26785, 0x0000ad50, 256);
+ROM_ASSET_LOAD_VTX(king_bobomb_seg5_vertex_0500AD50, 0x00133120, 26800, 0x0000ad50, 256);
 
 // 0x0500AE50
-ROM_ASSET_LOAD_VTX(king_bobomb_seg5_vertex_0500AE50, 0x00134d20, 26785, 0x0000ae50, 208);
+ROM_ASSET_LOAD_VTX(king_bobomb_seg5_vertex_0500AE50, 0x00133120, 26800, 0x0000ae50, 208);
 
 // 0x0500AF20 - 0x0500B068
 const Gfx king_bobomb_seg5_dl_0500AF20[] = {
@@ -347,10 +347,10 @@ const Gfx king_bobomb_seg5_dl_0500B068[] = {
 };
 
 // 0x0500B098
-ROM_ASSET_LOAD_VTX(king_bobomb_seg5_vertex_0500B098, 0x00134d20, 26785, 0x0000b098, 64);
+ROM_ASSET_LOAD_VTX(king_bobomb_seg5_vertex_0500B098, 0x00133120, 26800, 0x0000b098, 64);
 
 // 0x0500B0D8
-ROM_ASSET_LOAD_VTX(king_bobomb_seg5_vertex_0500B0D8, 0x00134d20, 26785, 0x0000b0d8, 64);
+ROM_ASSET_LOAD_VTX(king_bobomb_seg5_vertex_0500B0D8, 0x00133120, 26800, 0x0000b0d8, 64);
 
 // 0x0500B118 - 0x0500B150
 const Gfx king_bobomb_seg5_dl_0500B118[] = {
@@ -398,7 +398,7 @@ static const Lights1 king_bobomb_seg5_lights_0500B200 = gdSPDefLights1(
 );
 
 // 0x0500B218
-ROM_ASSET_LOAD_VTX(king_bobomb_seg5_vertex_0500B218, 0x00134d20, 26785, 0x0000b218, 96);
+ROM_ASSET_LOAD_VTX(king_bobomb_seg5_vertex_0500B218, 0x00133120, 26800, 0x0000b218, 96);
 
 // 0x0500B278 - 0x0500B2D0
 const Gfx king_bobomb_seg5_dl_0500B278[] = {
@@ -436,7 +436,7 @@ static const Lights1 king_bobomb_seg5_lights_0500B330 = gdSPDefLights1(
 );
 
 // 0x0500B348
-ROM_ASSET_LOAD_VTX(king_bobomb_seg5_vertex_0500B348, 0x00134d20, 26785, 0x0000b348, 128);
+ROM_ASSET_LOAD_VTX(king_bobomb_seg5_vertex_0500B348, 0x00133120, 26800, 0x0000b348, 128);
 
 // 0x0500B3C8 - 0x0500B418
 const Gfx king_bobomb_seg5_dl_0500B3C8[] = {
@@ -468,10 +468,10 @@ static const Lights1 king_bobomb_seg5_lights_0500B458 = gdSPDefLights1(
 );
 
 // 0x0500B470
-ROM_ASSET_LOAD_VTX(king_bobomb_seg5_vertex_0500B470, 0x00134d20, 26785, 0x0000b470, 256);
+ROM_ASSET_LOAD_VTX(king_bobomb_seg5_vertex_0500B470, 0x00133120, 26800, 0x0000b470, 256);
 
 // 0x0500B570
-ROM_ASSET_LOAD_VTX(king_bobomb_seg5_vertex_0500B570, 0x00134d20, 26785, 0x0000b570, 128);
+ROM_ASSET_LOAD_VTX(king_bobomb_seg5_vertex_0500B570, 0x00133120, 26800, 0x0000b570, 128);
 
 // 0x0500B5F0 - 0x0500B6C0
 const Gfx king_bobomb_seg5_dl_0500B5F0[] = {

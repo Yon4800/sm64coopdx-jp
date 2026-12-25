@@ -1,7 +1,7 @@
 #include "pc/rom_assets.h"
 // 0x0701ADE8 - 0x0701CE18
 #ifndef VERSION_JP
-ROM_ASSET_LOAD_COLLISION(lll_seg7_area_1_collision, 0x004784a0, 83204, 0x0001ade8, 8096);
+ROM_ASSET_LOAD_COLLISION(lll_seg7_area_1_collision, 0x004763c0, 83344, 0x0001ade8, 8096);
 #endif
 
 #ifdef VERSION_JP

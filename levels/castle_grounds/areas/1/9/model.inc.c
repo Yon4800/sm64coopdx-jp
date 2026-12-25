@@ -30,22 +30,22 @@ static const Lights1 castle_grounds_seg7_lights_0700BD38 = gdSPDefLights1(
 );
 
 // 0x0700BD50 - 0x0700BE10
-ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_0700BD50, 0x0044abc0, 39442, 0x0000bd50, 192);
+ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_0700BD50, 0x00448c80, 39072, 0x0000bd50, 192);
 
 // 0x0700BE10 - 0x0700BE90
-ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_0700BE10, 0x0044abc0, 39442, 0x0000be10, 128);
+ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_0700BE10, 0x00448c80, 39072, 0x0000be10, 128);
 
 // 0x0700BE90 - 0x0700BF50
-ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_0700BE90, 0x0044abc0, 39442, 0x0000be90, 192);
+ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_0700BE90, 0x00448c80, 39072, 0x0000be90, 192);
 
 // 0x0700BF50 - 0x0700BFB0
-ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_0700BF50, 0x0044abc0, 39442, 0x0000bf50, 96);
+ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_0700BF50, 0x00448c80, 39072, 0x0000bf50, 96);
 
 // 0x0700BFB0 - 0x0700C010
-ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_0700BFB0, 0x0044abc0, 39442, 0x0000bfb0, 96);
+ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_0700BFB0, 0x00448c80, 39072, 0x0000bfb0, 96);
 
 // 0x0700C010 - 0x0700C070
-ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_0700C010, 0x0044abc0, 39442, 0x0000c010, 96);
+ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_0700C010, 0x00448c80, 39072, 0x0000c010, 96);
 
 // 0x0700C070 - 0x0700C110
 static const Gfx castle_grounds_seg7_dl_0700C070[] = {

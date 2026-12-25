@@ -8,22 +8,22 @@ static const Lights1 warp_pipe_seg3_lights_030079E8 = gdSPDefLights1(
 );
 
 // 0x03007A00
-ROM_ASSET_LOAD_VTX(warp_pipe_seg3_vertex_03007A00, 0x00201410, 96653, 0x00007a00, 240);
+ROM_ASSET_LOAD_VTX(warp_pipe_seg3_vertex_03007A00, 0x001ff740, 96656, 0x00007a00, 240);
 
 // 0x03007AF0
-ROM_ASSET_LOAD_VTX(warp_pipe_seg3_vertex_03007AF0, 0x00201410, 96653, 0x00007af0, 240);
+ROM_ASSET_LOAD_VTX(warp_pipe_seg3_vertex_03007AF0, 0x001ff740, 96656, 0x00007af0, 240);
 
 // 0x03007BE0
-ROM_ASSET_LOAD_VTX(warp_pipe_seg3_vertex_03007BE0, 0x00201410, 96653, 0x00007be0, 240);
+ROM_ASSET_LOAD_VTX(warp_pipe_seg3_vertex_03007BE0, 0x001ff740, 96656, 0x00007be0, 240);
 
 // 0x03007CD0
-ROM_ASSET_LOAD_VTX(warp_pipe_seg3_vertex_03007CD0, 0x00201410, 96653, 0x00007cd0, 240);
+ROM_ASSET_LOAD_VTX(warp_pipe_seg3_vertex_03007CD0, 0x001ff740, 96656, 0x00007cd0, 240);
 
 // 0x03007DC0
-ROM_ASSET_LOAD_VTX(warp_pipe_seg3_vertex_03007DC0, 0x00201410, 96653, 0x00007dc0, 128);
+ROM_ASSET_LOAD_VTX(warp_pipe_seg3_vertex_03007DC0, 0x001ff740, 96656, 0x00007dc0, 128);
 
 // 0x03007E40
-ROM_ASSET_LOAD_TEXTURE(warp_pipe_seg3_texture_03007E40, "actors/warp_pipe/warp_pipe_side.rgba16.inc.c", 0x00201410, 96653, 0x00007e40, 4096);
+ROM_ASSET_LOAD_TEXTURE(warp_pipe_seg3_texture_03007E40, "actors/warp_pipe/warp_pipe_side.rgba16.inc.c", 0x001ff740, 96656, 0x00007e40, 4096);
 
 // 0x03008E40 - 0x03008F98
 const Gfx warp_pipe_seg3_dl_03008E40[] = {
@@ -87,13 +87,13 @@ static const Lights1 warp_pipe_seg3_lights_03009010 = gdSPDefLights1(
 );
 
 // 0x03009028
-ROM_ASSET_LOAD_VTX(warp_pipe_seg3_vertex_03009028, 0x00201410, 96653, 0x00009028, 256);
+ROM_ASSET_LOAD_VTX(warp_pipe_seg3_vertex_03009028, 0x001ff740, 96656, 0x00009028, 256);
 
 // 0x03009128
-ROM_ASSET_LOAD_VTX(warp_pipe_seg3_vertex_03009128, 0x00201410, 96653, 0x00009128, 64);
+ROM_ASSET_LOAD_VTX(warp_pipe_seg3_vertex_03009128, 0x001ff740, 96656, 0x00009128, 64);
 
 // 0x03009168
-ROM_ASSET_LOAD_TEXTURE(warp_pipe_seg3_texture_03009168, "actors/warp_pipe/warp_pipe_top.rgba16.inc.c", 0x00201410, 96653, 0x00009168, 2048);
+ROM_ASSET_LOAD_TEXTURE(warp_pipe_seg3_texture_03009168, "actors/warp_pipe/warp_pipe_top.rgba16.inc.c", 0x001ff740, 96656, 0x00009168, 2048);
 
 // 0x03009968 - 0x03009A20
 const Gfx warp_pipe_seg3_dl_03009968[] = {

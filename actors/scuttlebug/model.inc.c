@@ -14,25 +14,25 @@ UNUSED static const Lights1 scuttlebug_lights_unused2 = gdSPDefLights1(
 );
 
 // 0x06010108
-ROM_ASSET_LOAD_TEXTURE(scuttlebug_seg6_texture_06010108, "actors/scuttlebug/scuttlebug_eye.rgba16.inc.c", 0x001e7ee0, 40011, 0x00010108, 2048);
+ROM_ASSET_LOAD_TEXTURE(scuttlebug_seg6_texture_06010108, "actors/scuttlebug/scuttlebug_eye.rgba16.inc.c", 0x001e6210, 40016, 0x00010108, 2048);
 
 // 0x06010908
-ROM_ASSET_LOAD_TEXTURE(scuttlebug_seg6_texture_06010908, "actors/scuttlebug/scuttlebug_left_side.rgba16.inc.c", 0x001e7ee0, 40011, 0x00010908, 4096);
+ROM_ASSET_LOAD_TEXTURE(scuttlebug_seg6_texture_06010908, "actors/scuttlebug/scuttlebug_left_side.rgba16.inc.c", 0x001e6210, 40016, 0x00010908, 4096);
 
 // 0x06011908
-ROM_ASSET_LOAD_TEXTURE(scuttlebug_seg6_texture_06011908, "actors/scuttlebug/scuttlebug_right_side.rgba16.inc.c", 0x001e7ee0, 40011, 0x00011908, 4096);
+ROM_ASSET_LOAD_TEXTURE(scuttlebug_seg6_texture_06011908, "actors/scuttlebug/scuttlebug_right_side.rgba16.inc.c", 0x001e6210, 40016, 0x00011908, 4096);
 
 // 0x06012908
-ROM_ASSET_LOAD_TEXTURE(scuttlebug_seg6_texture_06012908, "actors/scuttlebug/scuttlebug_iris.rgba16.inc.c", 0x001e7ee0, 40011, 0x00012908, 2048);
+ROM_ASSET_LOAD_TEXTURE(scuttlebug_seg6_texture_06012908, "actors/scuttlebug/scuttlebug_iris.rgba16.inc.c", 0x001e6210, 40016, 0x00012908, 2048);
 
 // 0x06013108
-ROM_ASSET_LOAD_TEXTURE(scuttlebug_seg6_texture_06013108, "actors/scuttlebug/scuttlebug_leg.rgba16.inc.c", 0x001e7ee0, 40011, 0x00013108, 2048);
+ROM_ASSET_LOAD_TEXTURE(scuttlebug_seg6_texture_06013108, "actors/scuttlebug/scuttlebug_leg.rgba16.inc.c", 0x001e6210, 40016, 0x00013108, 2048);
 
 // 0x06013908
-ROM_ASSET_LOAD_VTX(scuttlebug_seg6_vertex_06013908, 0x001e7ee0, 40011, 0x00013908, 64);
+ROM_ASSET_LOAD_VTX(scuttlebug_seg6_vertex_06013908, 0x001e6210, 40016, 0x00013908, 64);
 
 // 0x06013948
-ROM_ASSET_LOAD_VTX(scuttlebug_seg6_vertex_06013948, 0x001e7ee0, 40011, 0x00013948, 64);
+ROM_ASSET_LOAD_VTX(scuttlebug_seg6_vertex_06013948, 0x001e6210, 40016, 0x00013948, 64);
 
 // 0x06013988 - 0x060139C0
 const Gfx scuttlebug_seg6_dl_06013988[] = {
@@ -74,7 +74,7 @@ const Gfx scuttlebug_seg6_dl_060139F8[] = {
 };
 
 // 0x06013A70
-ROM_ASSET_LOAD_VTX(scuttlebug_seg6_vertex_06013A70, 0x001e7ee0, 40011, 0x00013a70, 64);
+ROM_ASSET_LOAD_VTX(scuttlebug_seg6_vertex_06013A70, 0x001e6210, 40016, 0x00013a70, 64);
 
 // 0x06013AB0 - 0x06013AE8
 const Gfx scuttlebug_seg6_dl_06013AB0[] = {
@@ -105,7 +105,7 @@ const Gfx scuttlebug_seg6_dl_06013AE8[] = {
 };
 
 // 0x06013B58
-ROM_ASSET_LOAD_VTX(scuttlebug_seg6_vertex_06013B58, 0x001e7ee0, 40011, 0x00013a70, 64);
+ROM_ASSET_LOAD_VTX(scuttlebug_seg6_vertex_06013B58, 0x001e6210, 40016, 0x00013a70, 64);
 
 // 0x06013B98 - 0x06013BD0
 const Gfx scuttlebug_seg6_dl_06013B98[] = {
@@ -136,7 +136,7 @@ const Gfx scuttlebug_seg6_dl_06013BD0[] = {
 };
 
 // 0x06013C40
-ROM_ASSET_LOAD_VTX(scuttlebug_seg6_vertex_06013C40, 0x001e7ee0, 40011, 0x00013c40, 64);
+ROM_ASSET_LOAD_VTX(scuttlebug_seg6_vertex_06013C40, 0x001e6210, 40016, 0x00013c40, 64);
 
 // 0x06013C80 - 0x06013CB8
 const Gfx scuttlebug_seg6_dl_06013C80[] = {
@@ -167,7 +167,7 @@ const Gfx scuttlebug_seg6_dl_06013CB8[] = {
 };
 
 // 0x06013D28
-ROM_ASSET_LOAD_VTX(scuttlebug_seg6_vertex_06013D28, 0x001e7ee0, 40011, 0x00013d28, 64);
+ROM_ASSET_LOAD_VTX(scuttlebug_seg6_vertex_06013D28, 0x001e6210, 40016, 0x00013d28, 64);
 
 // 0x06013D68 - 0x06013DA0
 const Gfx scuttlebug_seg6_dl_06013D68[] = {
@@ -204,10 +204,10 @@ static const Lights1 scuttlebug_seg6_lights_06013E10 = gdSPDefLights1(
 );
 
 // 0x06013E28
-ROM_ASSET_LOAD_VTX(scuttlebug_seg6_vertex_06013E28, 0x001e7ee0, 40011, 0x00013e28, 256);
+ROM_ASSET_LOAD_VTX(scuttlebug_seg6_vertex_06013E28, 0x001e6210, 40016, 0x00013e28, 256);
 
 // 0x06013F28
-ROM_ASSET_LOAD_VTX(scuttlebug_seg6_vertex_06013F28, 0x001e7ee0, 40011, 0x00013f28, 160);
+ROM_ASSET_LOAD_VTX(scuttlebug_seg6_vertex_06013F28, 0x001e6210, 40016, 0x00013f28, 160);
 
 // 0x06013FC8 - 0x060140F0
 const Gfx scuttlebug_seg6_dl_06013FC8[] = {
@@ -243,7 +243,7 @@ const Gfx scuttlebug_seg6_dl_060140F0[] = {
 };
 
 // 0x06014110
-ROM_ASSET_LOAD_VTX(scuttlebug_seg6_vertex_06014110, 0x001e7ee0, 40011, 0x00014110, 64);
+ROM_ASSET_LOAD_VTX(scuttlebug_seg6_vertex_06014110, 0x001e6210, 40016, 0x00014110, 64);
 
 // 0x06014150 - 0x06014188
 const Gfx scuttlebug_seg6_dl_06014150[] = {
@@ -274,7 +274,7 @@ const Gfx scuttlebug_seg6_dl_06014188[] = {
 };
 
 // 0x060141F8
-ROM_ASSET_LOAD_VTX(scuttlebug_seg6_vertex_060141F8, 0x001e7ee0, 40011, 0x000141f8, 64);
+ROM_ASSET_LOAD_VTX(scuttlebug_seg6_vertex_060141F8, 0x001e6210, 40016, 0x000141f8, 64);
 
 // 0x06014238 - 0x06014270
 const Gfx scuttlebug_seg6_dl_06014238[] = {
@@ -311,7 +311,7 @@ static const Lights1 scuttlebug_seg6_lights_060142E0 = gdSPDefLights1(
 );
 
 // 0x060142F8
-ROM_ASSET_LOAD_VTX(scuttlebug_seg6_vertex_060142F8, 0x001e7ee0, 40011, 0x000142f8, 64);
+ROM_ASSET_LOAD_VTX(scuttlebug_seg6_vertex_060142F8, 0x001e6210, 40016, 0x000142f8, 64);
 
 // 0x06014338 - 0x06014378
 const Gfx scuttlebug_seg6_dl_06014338[] = {

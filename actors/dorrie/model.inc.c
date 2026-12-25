@@ -2,13 +2,13 @@
 // Dorrie
 
 // 0x06009BA0
-ROM_ASSET_LOAD_TEXTURE(dorrie_seg6_texture_06009BA0, "actors/dorrie/dorrie_eye.rgba16.inc.c", 0x001e7ee0, 40011, 0x00009ba0, 512);
+ROM_ASSET_LOAD_TEXTURE(dorrie_seg6_texture_06009BA0, "actors/dorrie/dorrie_eye.rgba16.inc.c", 0x001e6210, 40016, 0x00009ba0, 512);
 
 // 0x06009DA0
-ROM_ASSET_LOAD_TEXTURE(dorrie_seg6_texture_06009DA0, "actors/dorrie/dorrie_skin.rgba16.inc.c", 0x001e7ee0, 40011, 0x00009da0, 4096);
+ROM_ASSET_LOAD_TEXTURE(dorrie_seg6_texture_06009DA0, "actors/dorrie/dorrie_skin.rgba16.inc.c", 0x001e6210, 40016, 0x00009da0, 4096);
 
 // 0x0600ADA0
-ROM_ASSET_LOAD_TEXTURE(dorrie_seg6_texture_0600ADA0, "actors/dorrie/dorrie_tongue.rgba16.inc.c", 0x001c4230, 80474, 0x000223d0, 2048);
+ROM_ASSET_LOAD_TEXTURE(dorrie_seg6_texture_0600ADA0, "actors/dorrie/dorrie_tongue.rgba16.inc.c", 0x001c2580, 80480, 0x000223d0, 2048);
 
 // 0x0600B5A0
 static const Lights1 dorrie_seg6_lights_0600B5A0 = gdSPDefLights1(
@@ -17,16 +17,16 @@ static const Lights1 dorrie_seg6_lights_0600B5A0 = gdSPDefLights1(
 );
 
 // 0x0600B5B8
-ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600B5B8, 0x001e7ee0, 40011, 0x0000b5b8, 96);
+ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600B5B8, 0x001e6210, 40016, 0x0000b5b8, 96);
 
 // 0x0600B618
-ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600B618, 0x001e7ee0, 40011, 0x0000b618, 256);
+ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600B618, 0x001e6210, 40016, 0x0000b618, 256);
 
 // 0x0600B718
-ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600B718, 0x001e7ee0, 40011, 0x0000b718, 240);
+ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600B718, 0x001e6210, 40016, 0x0000b718, 240);
 
 // 0x0600B808
-ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600B808, 0x001e7ee0, 40011, 0x0000b808, 224);
+ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600B808, 0x001e6210, 40016, 0x0000b808, 224);
 
 // 0x0600B8E8 - 0x0600B940
 const Gfx dorrie_seg6_dl_0600B8E8[] = {
@@ -113,13 +113,13 @@ static const Lights1 dorrie_seg6_lights_0600BBC0 = gdSPDefLights1(
 );
 
 // 0x0600BBD8
-ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600BBD8, 0x001e7ee0, 40011, 0x0000bbd8, 192);
+ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600BBD8, 0x001e6210, 40016, 0x0000bbd8, 192);
 
 // 0x0600BC98
-ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600BC98, 0x001e7ee0, 40011, 0x0000bc98, 256);
+ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600BC98, 0x001e6210, 40016, 0x0000bc98, 256);
 
 // 0x0600BD98
-ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600BD98, 0x001e7ee0, 40011, 0x0000bd98, 208);
+ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600BD98, 0x001e6210, 40016, 0x0000bd98, 208);
 
 // 0x0600BE68 - 0x0600BF10
 const Gfx dorrie_seg6_dl_0600BE68[] = {
@@ -200,10 +200,10 @@ static const Lights1 dorrie_seg6_lights_0600C0F8 = gdSPDefLights1(
 );
 
 // 0x0600C110
-ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600C110, 0x001e7ee0, 40011, 0x0000c110, 256);
+ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600C110, 0x001e6210, 40016, 0x0000c110, 256);
 
 // 0x0600C210
-ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600C210, 0x001e7ee0, 40011, 0x0000c210, 256);
+ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600C210, 0x001e6210, 40016, 0x0000c210, 256);
 
 // 0x0600C310 - 0x0600C468
 const Gfx dorrie_seg6_dl_0600C310[] = {
@@ -267,13 +267,13 @@ static const Lights1 dorrie_seg6_lights_0600C510 = gdSPDefLights1(
 );
 
 // 0x0600C528
-ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600C528, 0x001e7ee0, 40011, 0x0000c528, 256);
+ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600C528, 0x001e6210, 40016, 0x0000c528, 256);
 
 // 0x0600C628
-ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600C628, 0x001e7ee0, 40011, 0x0000c628, 256);
+ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600C628, 0x001e6210, 40016, 0x0000c628, 256);
 
 // 0x0600C728
-ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600C728, 0x001e7ee0, 40011, 0x0000c728, 48);
+ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600C728, 0x001e6210, 40016, 0x0000c728, 48);
 
 // 0x0600C758 - 0x0600C8B8
 const Gfx dorrie_seg6_dl_0600C758[] = {
@@ -338,19 +338,19 @@ static const Lights1 dorrie_seg6_lights_0600C960 = gdSPDefLights1(
 );
 
 // 0x0600C978
-ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600C978, 0x001e7ee0, 40011, 0x0000c978, 240);
+ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600C978, 0x001e6210, 40016, 0x0000c978, 240);
 
 // 0x0600CA68
-ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600CA68, 0x001e7ee0, 40011, 0x0000ca68, 240);
+ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600CA68, 0x001e6210, 40016, 0x0000ca68, 240);
 
 // 0x0600CB58
-ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600CB58, 0x001e7ee0, 40011, 0x0000cb58, 256);
+ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600CB58, 0x001e6210, 40016, 0x0000cb58, 256);
 
 // 0x0600CC58
-ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600CC58, 0x001e7ee0, 40011, 0x0000cc58, 256);
+ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600CC58, 0x001e6210, 40016, 0x0000cc58, 256);
 
 // 0x0600CD58
-ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600CD58, 0x001e7ee0, 40011, 0x0000cd58, 144);
+ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600CD58, 0x001e6210, 40016, 0x0000cd58, 144);
 
 // 0x0600CDE8 - 0x0600CFD0
 const Gfx dorrie_seg6_dl_0600CDE8[] = {
@@ -425,13 +425,13 @@ static const Lights1 dorrie_seg6_lights_0600D078 = gdSPDefLights1(
 );
 
 // 0x0600D090
-ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600D090, 0x001e7ee0, 40011, 0x0000d090, 240);
+ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600D090, 0x001e6210, 40016, 0x0000d090, 240);
 
 // 0x0600D180
-ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600D180, 0x001e7ee0, 40011, 0x0000d180, 256);
+ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600D180, 0x001e6210, 40016, 0x0000d180, 256);
 
 // 0x0600D280
-ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600D280, 0x001e7ee0, 40011, 0x0000d280, 128);
+ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600D280, 0x001e6210, 40016, 0x0000d280, 128);
 
 // 0x0600D300 - 0x0600D440
 const Gfx dorrie_seg6_dl_0600D300[] = {
@@ -494,10 +494,10 @@ static const Lights1 dorrie_seg6_lights_0600D4E8 = gdSPDefLights1(
 );
 
 // 0x0600D500
-ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600D500, 0x001e7ee0, 40011, 0x0000d500, 240);
+ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600D500, 0x001e6210, 40016, 0x0000d500, 240);
 
 // 0x0600D5F0
-ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600D5F0, 0x001e7ee0, 40011, 0x0000d5f0, 48);
+ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600D5F0, 0x001e6210, 40016, 0x0000d5f0, 48);
 
 // 0x0600D620 - 0x0600D6D8
 const Gfx dorrie_seg6_dl_0600D620[] = {
@@ -551,7 +551,7 @@ static const Lights1 dorrie_seg6_lights_0600D780 = gdSPDefLights1(
 );
 
 // 0x0600D798
-ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600D798, 0x001e7ee0, 40011, 0x0000d798, 128);
+ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600D798, 0x001e6210, 40016, 0x0000d798, 128);
 
 // 0x0600D818 - 0x0600D8B0
 const Gfx dorrie_seg6_dl_0600D818[] = {
@@ -602,7 +602,7 @@ static const Lights1 dorrie_seg6_lights_0600D958 = gdSPDefLights1(
 );
 
 // 0x0600D970
-ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600D970, 0x001e7ee0, 40011, 0x0000d970, 128);
+ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600D970, 0x001e6210, 40016, 0x0000d970, 128);
 
 // 0x0600D9F0 - 0x0600DA88
 const Gfx dorrie_seg6_dl_0600D9F0[] = {
@@ -653,7 +653,7 @@ static const Lights1 dorrie_seg6_lights_0600DB30 = gdSPDefLights1(
 );
 
 // 0x0600DB48
-ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600DB48, 0x001e7ee0, 40011, 0x0000db48, 128);
+ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600DB48, 0x001e6210, 40016, 0x0000db48, 128);
 
 // 0x0600DBC8 - 0x0600DC60
 const Gfx dorrie_seg6_dl_0600DBC8[] = {
@@ -704,7 +704,7 @@ static const Lights1 dorrie_seg6_lights_0600DD08 = gdSPDefLights1(
 );
 
 // 0x0600DD20
-ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600DD20, 0x001e7ee0, 40011, 0x0000dd20, 128);
+ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600DD20, 0x001e6210, 40016, 0x0000dd20, 128);
 
 // 0x0600DDA0 - 0x0600DE38
 const Gfx dorrie_seg6_dl_0600DDA0[] = {
@@ -749,7 +749,7 @@ const Gfx dorrie_seg6_dl_0600DE38[] = {
 };
 
 // 0x0600DEE0
-ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600DEE0, 0x001e7ee0, 40011, 0x0000dee0, 128);
+ROM_ASSET_LOAD_VTX(dorrie_seg6_vertex_0600DEE0, 0x001e6210, 40016, 0x0000dee0, 128);
 
 // 0x0600DF60 - 0x0600DFA8
 const Gfx dorrie_seg6_dl_0600DF60[] = {

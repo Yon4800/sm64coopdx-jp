@@ -28,7 +28,7 @@ static const struct Animation anim_4E[] = {
 };
 
 
-ROM_ASSET_LOAD_ANIM(anim_4D_4E_indices, 0x00528650, 252, 0x00000000, 252);
+ROM_ASSET_LOAD_ANIM(anim_4D_4E_indices, 0x005265f0, 252, 0x00000000, 252);
 
-ROM_ASSET_LOAD_ANIM(anim_4D_4E_values, 0x0052874c, 2456, 0x00000000, 2456);
+ROM_ASSET_LOAD_ANIM(anim_4D_4E_values, 0x005266ec, 2456, 0x00000000, 2456);
 

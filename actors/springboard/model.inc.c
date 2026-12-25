@@ -8,34 +8,34 @@ static const Lights1 springboard_seg5_lights_05000000 = gdSPDefLights1(
 );
 
 // 0x05000018
-ROM_ASSET_LOAD_TEXTURE(springboard_seg5_texture_05000018, "actors/springboard/springboard_top_unused.rgba16.inc.c", 0x00165a50, 4471, 0x00000018, 2048);
+ROM_ASSET_LOAD_TEXTURE(springboard_seg5_texture_05000018, "actors/springboard/springboard_top_unused.rgba16.inc.c", 0x00163e50, 4480, 0x00000018, 2048);
 
 // 0x05000818
-ROM_ASSET_LOAD_TEXTURE(springboard_seg5_texture_05000818, "actors/springboard/springboard_base_unused.rgba16.inc.c", 0x00165a50, 4471, 0x00000818, 2048);
+ROM_ASSET_LOAD_TEXTURE(springboard_seg5_texture_05000818, "actors/springboard/springboard_base_unused.rgba16.inc.c", 0x00163e50, 4480, 0x00000818, 2048);
 
 // 0x05001018
-ROM_ASSET_LOAD_VTX(springboard_seg5_vertex_05001018, 0x00165a50, 4471, 0x00001018, 256);
+ROM_ASSET_LOAD_VTX(springboard_seg5_vertex_05001018, 0x00163e50, 4480, 0x00001018, 256);
 
 // 0x05001118
-ROM_ASSET_LOAD_VTX(springboard_seg5_vertex_05001118, 0x00165a50, 4471, 0x00001118, 240);
+ROM_ASSET_LOAD_VTX(springboard_seg5_vertex_05001118, 0x00163e50, 4480, 0x00001118, 240);
 
 // 0x05001208
-ROM_ASSET_LOAD_VTX(springboard_seg5_vertex_05001208, 0x00165a50, 4471, 0x00001208, 176);
+ROM_ASSET_LOAD_VTX(springboard_seg5_vertex_05001208, 0x00163e50, 4480, 0x00001208, 176);
 
 // 0x050012B8
-ROM_ASSET_LOAD_VTX(springboard_seg5_vertex_050012B8, 0x00165a50, 4471, 0x000012b8, 240);
+ROM_ASSET_LOAD_VTX(springboard_seg5_vertex_050012B8, 0x00163e50, 4480, 0x000012b8, 240);
 
 // 0x050013A8
-ROM_ASSET_LOAD_VTX(springboard_seg5_vertex_050013A8, 0x00165a50, 4471, 0x000013a8, 176);
+ROM_ASSET_LOAD_VTX(springboard_seg5_vertex_050013A8, 0x00163e50, 4480, 0x000013a8, 176);
 
 // 0x05001458
-ROM_ASSET_LOAD_VTX(springboard_seg5_vertex_05001458, 0x00165a50, 4471, 0x00001458, 256);
+ROM_ASSET_LOAD_VTX(springboard_seg5_vertex_05001458, 0x00163e50, 4480, 0x00001458, 256);
 
 // 0x05001558
-ROM_ASSET_LOAD_VTX(springboard_seg5_vertex_05001558, 0x00165a50, 4471, 0x00001558, 256);
+ROM_ASSET_LOAD_VTX(springboard_seg5_vertex_05001558, 0x00163e50, 4480, 0x00001558, 256);
 
 // 0x05001658
-ROM_ASSET_LOAD_VTX(springboard_seg5_vertex_05001658, 0x00165a50, 4471, 0x00001658, 96);
+ROM_ASSET_LOAD_VTX(springboard_seg5_vertex_05001658, 0x00163e50, 4480, 0x00001658, 96);
 
 // 0x050016B8 - 0x05001800
 const Gfx springboard_checkerboard_seg5_dl_050016B8[] = {

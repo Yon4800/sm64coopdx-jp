@@ -1,6 +1,6 @@
 #include "pc/rom_assets.h"
 // 0x0700BC88 - 0x0700BCC8
-ROM_ASSET_LOAD_VTX(ssl_seg7_vertex_0700BC88, 0x003e76b0, 82641, 0x0000bc88, 64);
+ROM_ASSET_LOAD_VTX(ssl_seg7_vertex_0700BC88, 0x003e5710, 82656, 0x0000bc88, 64);
 
 // 0x0700BCC8 - 0x0700BD00
 static const Gfx ssl_seg7_dl_0700BCC8[] = {

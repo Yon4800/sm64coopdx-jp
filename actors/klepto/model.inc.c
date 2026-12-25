@@ -7,19 +7,19 @@ UNUSED static const u64 klepto_unused_1 = 0;
 // Klepto
 
 // 0x05000008
-ROM_ASSET_LOAD_TEXTURE(klepto_seg5_texture_05000008, "actors/klepto/klepto_chest_tuft.rgba16.inc.c", 0x00145e90, 48337, 0x00000008, 2048);
+ROM_ASSET_LOAD_TEXTURE(klepto_seg5_texture_05000008, "actors/klepto/klepto_chest_tuft.rgba16.inc.c", 0x00144290, 48352, 0x00000008, 2048);
 
 // 0x05000808
-ROM_ASSET_LOAD_TEXTURE(klepto_seg5_texture_05000808, "actors/klepto/klepto_eye.rgba16.inc.c", 0x00145e90, 48337, 0x00000808, 2048);
+ROM_ASSET_LOAD_TEXTURE(klepto_seg5_texture_05000808, "actors/klepto/klepto_eye.rgba16.inc.c", 0x00144290, 48352, 0x00000808, 2048);
 
 // 0x05001008
-ROM_ASSET_LOAD_TEXTURE(klepto_seg5_texture_05001008, "actors/klepto/klepto_beak.rgba16.inc.c", 0x00145e90, 48337, 0x00001008, 4096);
+ROM_ASSET_LOAD_TEXTURE(klepto_seg5_texture_05001008, "actors/klepto/klepto_beak.rgba16.inc.c", 0x00144290, 48352, 0x00001008, 4096);
 
 // 0x05002008
-ROM_ASSET_LOAD_TEXTURE(klepto_seg5_texture_05002008, "actors/klepto/klepto_wing.rgba16.inc.c", 0x00145e90, 48337, 0x00002008, 4096);
+ROM_ASSET_LOAD_TEXTURE(klepto_seg5_texture_05002008, "actors/klepto/klepto_wing.rgba16.inc.c", 0x00144290, 48352, 0x00002008, 4096);
 
 // 0x05003008
-ROM_ASSET_LOAD_TEXTURE(klepto_seg5_texture_05003008, "actors/klepto/klepto_wing_flap.rgba16.inc.c", 0x00145e90, 48337, 0x00003008, 2048);
+ROM_ASSET_LOAD_TEXTURE(klepto_seg5_texture_05003008, "actors/klepto/klepto_wing_flap.rgba16.inc.c", 0x00144290, 48352, 0x00003008, 2048);
 
 // 0x05003808
 static const Lights1 klepto_seg5_lights_05003808 = gdSPDefLights1(
@@ -34,16 +34,16 @@ static const Lights1 klepto_seg5_lights_05003820 = gdSPDefLights1(
 );
 
 // 0x05003838
-ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_05003838, 0x00145e90, 48337, 0x00003838, 96);
+ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_05003838, 0x00144290, 48352, 0x00003838, 96);
 
 // 0x05003898
-ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_05003898, 0x00145e90, 48337, 0x00003898, 240);
+ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_05003898, 0x00144290, 48352, 0x00003898, 240);
 
 // 0x05003988
-ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_05003988, 0x00145e90, 48337, 0x00003988, 48);
+ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_05003988, 0x00144290, 48352, 0x00003988, 48);
 
 // 0x050039B8
-ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_050039B8, 0x00145e90, 48337, 0x000039b8, 176);
+ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_050039B8, 0x00144290, 48352, 0x000039b8, 176);
 
 // 0x05003A68 - 0x05003AC0
 const Gfx klepto_seg5_dl_05003A68[] = {
@@ -117,7 +117,7 @@ static const Lights1 klepto_seg5_lights_05003C58 = gdSPDefLights1(
 );
 
 // 0x05003C70
-ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_05003C70, 0x00145e90, 48337, 0x00003c70, 144);
+ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_05003C70, 0x00144290, 48352, 0x00003c70, 144);
 
 // 0x05003D00 - 0x05003D80
 const Gfx klepto_seg5_dl_05003D00[] = {
@@ -150,7 +150,7 @@ static const Lights1 klepto_seg5_lights_05003DB0 = gdSPDefLights1(
 );
 
 // 0x05003DC8
-ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_05003DC8, 0x00145e90, 48337, 0x00003dc8, 160);
+ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_05003DC8, 0x00144290, 48352, 0x00003dc8, 160);
 
 // 0x05003E68 - 0x05003F20
 const Gfx klepto_seg5_dl_05003E68[] = {
@@ -194,7 +194,7 @@ static const Lights1 klepto_seg5_lights_05003F80 = gdSPDefLights1(
 );
 
 // 0x05003F98
-ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_05003F98, 0x00145e90, 48337, 0x00003f98, 192);
+ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_05003F98, 0x00144290, 48352, 0x00003f98, 192);
 
 // 0x05004058 - 0x05004118
 const Gfx klepto_seg5_dl_05004058[] = {
@@ -231,7 +231,7 @@ static const Lights1 klepto_seg5_lights_05004148 = gdSPDefLights1(
 );
 
 // 0x05004160
-ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_05004160, 0x00145e90, 48337, 0x00004160, 64);
+ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_05004160, 0x00144290, 48352, 0x00004160, 64);
 
 // 0x050041A0 - 0x050041E8
 const Gfx klepto_seg5_dl_050041A0[] = {
@@ -270,7 +270,7 @@ static const Lights1 klepto_seg5_lights_05004258 = gdSPDefLights1(
 );
 
 // 0x05004270
-ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_05004270, 0x00145e90, 48337, 0x00004270, 96);
+ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_05004270, 0x00144290, 48352, 0x00004270, 96);
 
 // 0x050042D0 - 0x05004330
 const Gfx klepto_seg5_dl_050042D0[] = {
@@ -301,7 +301,7 @@ static const Lights1 klepto_seg5_lights_05004360 = gdSPDefLights1(
 );
 
 // 0x05004378
-ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_05004378, 0x00145e90, 48337, 0x00004270, 96);
+ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_05004378, 0x00144290, 48352, 0x00004270, 96);
 
 // 0x050043D8 - 0x05004438
 const Gfx klepto_seg5_dl_050043D8[] = {
@@ -338,13 +338,13 @@ static const Lights1 klepto_seg5_lights_05004480 = gdSPDefLights1(
 );
 
 // 0x05004498
-ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_05004498, 0x00145e90, 48337, 0x00004498, 192);
+ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_05004498, 0x00144290, 48352, 0x00004498, 192);
 
 // 0x05004558
-ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_05004558, 0x00145e90, 48337, 0x00004558, 240);
+ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_05004558, 0x00144290, 48352, 0x00004558, 240);
 
 // 0x05004648
-ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_05004648, 0x00145e90, 48337, 0x00004648, 80);
+ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_05004648, 0x00144290, 48352, 0x00004648, 80);
 
 // 0x05004698 - 0x050047C8
 const Gfx klepto_seg5_dl_05004698[] = {
@@ -397,13 +397,13 @@ static const Lights1 klepto_seg5_lights_05004810 = gdSPDefLights1(
 );
 
 // 0x05004828
-ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_05004828, 0x00145e90, 48337, 0x00004498, 192);
+ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_05004828, 0x00144290, 48352, 0x00004498, 192);
 
 // 0x050048E8
-ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_050048E8, 0x00145e90, 48337, 0x00004558, 240);
+ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_050048E8, 0x00144290, 48352, 0x00004558, 240);
 
 // 0x050049D8
-ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_050049D8, 0x00145e90, 48337, 0x00004648, 80);
+ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_050049D8, 0x00144290, 48352, 0x00004648, 80);
 
 // 0x05004A28 - 0x05004B58
 const Gfx klepto_seg5_dl_05004A28[] = {
@@ -450,7 +450,7 @@ static const Lights1 klepto_seg5_lights_05004B88 = gdSPDefLights1(
 );
 
 // 0x05004BA0
-ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_05004BA0, 0x00145e90, 48337, 0x00004ba0, 64);
+ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_05004BA0, 0x00144290, 48352, 0x00004ba0, 64);
 
 // 0x05004BE0 - 0x05004C28
 const Gfx klepto_seg5_dl_05004BE0[] = {
@@ -489,7 +489,7 @@ static const Lights1 klepto_seg5_lights_05004C98 = gdSPDefLights1(
 );
 
 // 0x05004CB0
-ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_05004CB0, 0x00145e90, 48337, 0x00004cb0, 64);
+ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_05004CB0, 0x00144290, 48352, 0x00004cb0, 64);
 
 // 0x05004CF0 - 0x05004D38
 const Gfx klepto_seg5_dl_05004CF0[] = {
@@ -528,7 +528,7 @@ static const Lights1 klepto_seg5_lights_05004DA8 = gdSPDefLights1(
 );
 
 // 0x05004DC0
-ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_05004DC0, 0x00145e90, 48337, 0x00004dc0, 64);
+ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_05004DC0, 0x00144290, 48352, 0x00004dc0, 64);
 
 // 0x05004E00 - 0x05004E48
 const Gfx klepto_seg5_dl_05004E00[] = {
@@ -567,7 +567,7 @@ static const Lights1 klepto_seg5_lights_05004EB8 = gdSPDefLights1(
 );
 
 // 0x05004ED0
-ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_05004ED0, 0x00145e90, 48337, 0x00004ed0, 64);
+ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_05004ED0, 0x00144290, 48352, 0x00004ed0, 64);
 
 // 0x05004F10 - 0x05004F58
 const Gfx klepto_seg5_dl_05004F10[] = {
@@ -606,7 +606,7 @@ static const Lights1 klepto_seg5_lights_05004FC8 = gdSPDefLights1(
 );
 
 // 0x05004FE0
-ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_05004FE0, 0x00145e90, 48337, 0x00004fe0, 64);
+ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_05004FE0, 0x00144290, 48352, 0x00004fe0, 64);
 
 // 0x05005020 - 0x05005068
 const Gfx klepto_seg5_dl_05005020[] = {
@@ -645,7 +645,7 @@ static const Lights1 klepto_seg5_lights_050050D8 = gdSPDefLights1(
 );
 
 // 0x050050F0
-ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_050050F0, 0x00145e90, 48337, 0x000050f0, 64);
+ROM_ASSET_LOAD_VTX(klepto_seg5_vertex_050050F0, 0x00144290, 48352, 0x000050f0, 64);
 
 // 0x05005130 - 0x05005178
 const Gfx klepto_seg5_dl_05005130[] = {

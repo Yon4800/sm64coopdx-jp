@@ -1,9 +1,9 @@
 #include "pc/rom_assets.h"
 // 0x0600E060
-ROM_ASSET_LOAD_ANIM(dorrie_seg6_animvalue_0600E060, 0x001e7ee0, 40011, 0x0000e060, 72);
+ROM_ASSET_LOAD_ANIM(dorrie_seg6_animvalue_0600E060, 0x001e6210, 40016, 0x0000e060, 72);
 
 // 0x0600E0A8
-ROM_ASSET_LOAD_ANIM(dorrie_seg6_animindex_0600E0A8, 0x001e7ee0, 40011, 0x0000e0a8, 228);
+ROM_ASSET_LOAD_ANIM(dorrie_seg6_animindex_0600E0A8, 0x001e6210, 40016, 0x0000e0a8, 228);
 
 // 0x0600E18C
 static const struct Animation dorrie_seg6_anim_0600E18C = {

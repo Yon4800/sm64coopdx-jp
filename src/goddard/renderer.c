@@ -210,41 +210,41 @@ UNUSED static struct DynListBankInfo sDynLists[] = {     // @ 801A8704
 
 // textures and display list data
 
-ROM_ASSET_LOAD_TEXTURE(gd_texture_hand_open, "textures/intro_raw/hand_open.rgba16.inc.c", 0x00258d80, 2048, 0x00000000, 2048);
+ROM_ASSET_LOAD_TEXTURE(gd_texture_hand_open, "textures/intro_raw/hand_open.rgba16.inc.c", 0x00256f00, 2048, 0x00000000, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(gd_texture_hand_closed, "textures/intro_raw/hand_closed.rgba16.inc.c", 0x00259588, 2048, 0x00000000, 2048);
+ROM_ASSET_LOAD_TEXTURE(gd_texture_hand_closed, "textures/intro_raw/hand_closed.rgba16.inc.c", 0x00257708, 2048, 0x00000000, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(gd_texture_red_star_0, "textures/intro_raw/red_star_0.rgba16.inc.c", 0x00259d88, 2048, 0x00000000, 2048);
+ROM_ASSET_LOAD_TEXTURE(gd_texture_red_star_0, "textures/intro_raw/red_star_0.rgba16.inc.c", 0x00257f08, 2048, 0x00000000, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(gd_texture_red_star_1, "textures/intro_raw/red_star_1.rgba16.inc.c", 0x0025a588, 2048, 0x00000000, 2048);
+ROM_ASSET_LOAD_TEXTURE(gd_texture_red_star_1, "textures/intro_raw/red_star_1.rgba16.inc.c", 0x00258708, 2048, 0x00000000, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(gd_texture_red_star_2, "textures/intro_raw/red_star_2.rgba16.inc.c", 0x0025ad88, 2048, 0x00000000, 2048);
+ROM_ASSET_LOAD_TEXTURE(gd_texture_red_star_2, "textures/intro_raw/red_star_2.rgba16.inc.c", 0x00258f08, 2048, 0x00000000, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(gd_texture_red_star_3, "textures/intro_raw/red_star_3.rgba16.inc.c", 0x0025b588, 2048, 0x00000000, 2048);
+ROM_ASSET_LOAD_TEXTURE(gd_texture_red_star_3, "textures/intro_raw/red_star_3.rgba16.inc.c", 0x00259708, 2048, 0x00000000, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(gd_texture_red_star_4, "textures/intro_raw/red_star_4.rgba16.inc.c", 0x0025bd88, 2048, 0x00000000, 2048);
+ROM_ASSET_LOAD_TEXTURE(gd_texture_red_star_4, "textures/intro_raw/red_star_4.rgba16.inc.c", 0x00259f08, 2048, 0x00000000, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(gd_texture_red_star_5, "textures/intro_raw/red_star_5.rgba16.inc.c", 0x0025c588, 2048, 0x00000000, 2048);
+ROM_ASSET_LOAD_TEXTURE(gd_texture_red_star_5, "textures/intro_raw/red_star_5.rgba16.inc.c", 0x0025a708, 2048, 0x00000000, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(gd_texture_red_star_6, "textures/intro_raw/red_star_6.rgba16.inc.c", 0x0025cd88, 2048, 0x00000000, 2048);
+ROM_ASSET_LOAD_TEXTURE(gd_texture_red_star_6, "textures/intro_raw/red_star_6.rgba16.inc.c", 0x0025af08, 2048, 0x00000000, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(gd_texture_red_star_7, "textures/intro_raw/red_star_7.rgba16.inc.c", 0x0025d588, 2048, 0x00000000, 2048);
+ROM_ASSET_LOAD_TEXTURE(gd_texture_red_star_7, "textures/intro_raw/red_star_7.rgba16.inc.c", 0x0025b708, 2048, 0x00000000, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(gd_texture_white_star_0, "textures/intro_raw/white_star_0.rgba16.inc.c", 0x0025dd88, 2048, 0x00000000, 2048);
+ROM_ASSET_LOAD_TEXTURE(gd_texture_white_star_0, "textures/intro_raw/white_star_0.rgba16.inc.c", 0x0025bf08, 2048, 0x00000000, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(gd_texture_white_star_1, "textures/intro_raw/white_star_1.rgba16.inc.c", 0x0025e588, 2048, 0x00000000, 2048);
+ROM_ASSET_LOAD_TEXTURE(gd_texture_white_star_1, "textures/intro_raw/white_star_1.rgba16.inc.c", 0x0025c708, 2048, 0x00000000, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(gd_texture_white_star_2, "textures/intro_raw/white_star_2.rgba16.inc.c", 0x0025ed88, 2048, 0x00000000, 2048);
+ROM_ASSET_LOAD_TEXTURE(gd_texture_white_star_2, "textures/intro_raw/white_star_2.rgba16.inc.c", 0x0025cf08, 2048, 0x00000000, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(gd_texture_white_star_3, "textures/intro_raw/white_star_3.rgba16.inc.c", 0x0025f588, 2048, 0x00000000, 2048);
+ROM_ASSET_LOAD_TEXTURE(gd_texture_white_star_3, "textures/intro_raw/white_star_3.rgba16.inc.c", 0x0025d708, 2048, 0x00000000, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(gd_texture_white_star_4, "textures/intro_raw/white_star_4.rgba16.inc.c", 0x0025fd88, 2048, 0x00000000, 2048);
+ROM_ASSET_LOAD_TEXTURE(gd_texture_white_star_4, "textures/intro_raw/white_star_4.rgba16.inc.c", 0x0025df08, 2048, 0x00000000, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(gd_texture_white_star_5, "textures/intro_raw/white_star_5.rgba16.inc.c", 0x00260588, 2048, 0x00000000, 2048);
+ROM_ASSET_LOAD_TEXTURE(gd_texture_white_star_5, "textures/intro_raw/white_star_5.rgba16.inc.c", 0x0025e708, 2048, 0x00000000, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(gd_texture_white_star_6, "textures/intro_raw/white_star_6.rgba16.inc.c", 0x00260d88, 2048, 0x00000000, 2048);
+ROM_ASSET_LOAD_TEXTURE(gd_texture_white_star_6, "textures/intro_raw/white_star_6.rgba16.inc.c", 0x0025ef08, 2048, 0x00000000, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(gd_texture_white_star_7, "textures/intro_raw/white_star_7.rgba16.inc.c", 0x00261588, 2048, 0x00000000, 2048);
+ROM_ASSET_LOAD_TEXTURE(gd_texture_white_star_7, "textures/intro_raw/white_star_7.rgba16.inc.c", 0x0025f708, 2048, 0x00000000, 2048);
 
 static Vtx_t gd_vertex_star[] = {
     {{-64,   0, 0}, 0, {  0, 992}, {0x00, 0x00, 0x7F}},
@@ -405,20 +405,20 @@ static Gfx *gd_silver_star_dl_array[] = {
     gd_dl_silver_star_7,
 };
 
-ROM_ASSET_LOAD_TEXTURE(gd_texture_sparkle_0, "textures/intro_raw/sparkle_0.rgba16.inc.c", 0x00262088, 2048, 0x00000000, 2048);
+ROM_ASSET_LOAD_TEXTURE(gd_texture_sparkle_0, "textures/intro_raw/sparkle_0.rgba16.inc.c", 0x00260208, 2048, 0x00000000, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(gd_texture_sparkle_1, "textures/intro_raw/sparkle_1.rgba16.inc.c", 0x00262888, 2048, 0x00000000, 2048);
+ROM_ASSET_LOAD_TEXTURE(gd_texture_sparkle_1, "textures/intro_raw/sparkle_1.rgba16.inc.c", 0x00260a08, 2048, 0x00000000, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(gd_texture_sparkle_2, "textures/intro_raw/sparkle_2.rgba16.inc.c", 0x00263088, 2048, 0x00000000, 2048);
+ROM_ASSET_LOAD_TEXTURE(gd_texture_sparkle_2, "textures/intro_raw/sparkle_2.rgba16.inc.c", 0x00261208, 2048, 0x00000000, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(gd_texture_sparkle_3, "textures/intro_raw/sparkle_3.rgba16.inc.c", 0x00263888, 2048, 0x00000000, 2048);
+ROM_ASSET_LOAD_TEXTURE(gd_texture_sparkle_3, "textures/intro_raw/sparkle_3.rgba16.inc.c", 0x00261a08, 2048, 0x00000000, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(gd_texture_sparkle_4, "textures/intro_raw/sparkle_4.rgba16.inc.c", 0x00264088, 2048, 0x00000000, 2048);
+ROM_ASSET_LOAD_TEXTURE(gd_texture_sparkle_4, "textures/intro_raw/sparkle_4.rgba16.inc.c", 0x00262208, 2048, 0x00000000, 2048);
 
 //! No reference to this texture. Two DL's uses the same previous texture
 //  instead of using this texture.
 // Fixed via setting TEXTURE_FIX to 1.
-ROM_ASSET_LOAD_TEXTURE(gd_texture_sparkle_5, "textures/intro_raw/sparkle_5.rgba16.inc.c", 0x00264888, 2048, 0x00000000, 2048);
+ROM_ASSET_LOAD_TEXTURE(gd_texture_sparkle_5, "textures/intro_raw/sparkle_5.rgba16.inc.c", 0x00262a08, 2048, 0x00000000, 2048);
 
 static Vtx_t gd_vertex_sparkle[] = {
     {{   -32,      0,      0}, 0, {      0,   1984}, {  0x00, 0x00, 0x7F, 0x00}},
@@ -601,7 +601,7 @@ static Gfx *gd_silver_sparkle_dl_array[] = {
 #endif
 };
 
-ROM_ASSET_LOAD_TEXTURE(gd_texture_mario_face_shine, "textures/intro_raw/mario_face_shine.ia8.inc.c", 0x00265350, 1024, 0x00000000, 1024);
+ROM_ASSET_LOAD_TEXTURE(gd_texture_mario_face_shine, "textures/intro_raw/mario_face_shine.ia8.inc.c", 0x002634d0, 1024, 0x00000000, 1024);
 
 static Gfx gd_dl_mario_face_shine[] = {
     gsSPSetGeometryMode(G_TEXTURE_GEN),

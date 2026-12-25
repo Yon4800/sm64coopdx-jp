@@ -2,16 +2,16 @@
 // Snufit
 
 // 0x060070E0
-ROM_ASSET_LOAD_TEXTURE(snufit_seg6_texture_060070E0, "actors/snufit/snufit_body.rgba16.inc.c", 0x001e7ee0, 40011, 0x000070e0, 2048);
+ROM_ASSET_LOAD_TEXTURE(snufit_seg6_texture_060070E0, "actors/snufit/snufit_body.rgba16.inc.c", 0x001e6210, 40016, 0x000070e0, 2048);
 
 // 0x060078E0
-ROM_ASSET_LOAD_TEXTURE(snufit_seg6_texture_060078E0, "actors/snufit/snufit_eye.rgba16.inc.c", 0x001e7ee0, 40011, 0x000078e0, 2048);
+ROM_ASSET_LOAD_TEXTURE(snufit_seg6_texture_060078E0, "actors/snufit/snufit_eye.rgba16.inc.c", 0x001e6210, 40016, 0x000078e0, 2048);
 
 // 0x060080E0
-ROM_ASSET_LOAD_TEXTURE(snufit_seg6_texture_060080E0, "actors/snufit/snufit_mask_strap.rgba16.inc.c", 0x001e7ee0, 40011, 0x000080e0, 1024);
+ROM_ASSET_LOAD_TEXTURE(snufit_seg6_texture_060080E0, "actors/snufit/snufit_mask_strap.rgba16.inc.c", 0x001e6210, 40016, 0x000080e0, 1024);
 
 // 0x060084E0
-ROM_ASSET_LOAD_TEXTURE(snufit_seg6_texture_060084E0, "actors/snufit/snufit_mouth.rgba16.inc.c", 0x001e7ee0, 40011, 0x000084e0, 2048);
+ROM_ASSET_LOAD_TEXTURE(snufit_seg6_texture_060084E0, "actors/snufit/snufit_mouth.rgba16.inc.c", 0x001e6210, 40016, 0x000084e0, 2048);
 
 // 0x06008CE0
 static const Lights1 snufit_seg6_lights_06008CE0 = gdSPDefLights1(
@@ -26,22 +26,22 @@ static const Lights1 snufit_seg6_lights_06008CF8 = gdSPDefLights1(
 );
 
 // 0x06008D10
-ROM_ASSET_LOAD_VTX(snufit_seg6_vertex_06008D10, 0x001e7ee0, 40011, 0x00008d10, 224);
+ROM_ASSET_LOAD_VTX(snufit_seg6_vertex_06008D10, 0x001e6210, 40016, 0x00008d10, 224);
 
 // 0x06008DF0
-ROM_ASSET_LOAD_VTX(snufit_seg6_vertex_06008DF0, 0x001e7ee0, 40011, 0x00008df0, 192);
+ROM_ASSET_LOAD_VTX(snufit_seg6_vertex_06008DF0, 0x001e6210, 40016, 0x00008df0, 192);
 
 // 0x06008EB0
-ROM_ASSET_LOAD_VTX(snufit_seg6_vertex_06008EB0, 0x001e7ee0, 40011, 0x00008eb0, 224);
+ROM_ASSET_LOAD_VTX(snufit_seg6_vertex_06008EB0, 0x001e6210, 40016, 0x00008eb0, 224);
 
 // 0x06008F90
-ROM_ASSET_LOAD_VTX(snufit_seg6_vertex_06008F90, 0x001e7ee0, 40011, 0x00008f90, 224);
+ROM_ASSET_LOAD_VTX(snufit_seg6_vertex_06008F90, 0x001e6210, 40016, 0x00008f90, 224);
 
 // 0x06009070
-ROM_ASSET_LOAD_VTX(snufit_seg6_vertex_06009070, 0x001e7ee0, 40011, 0x00009070, 256);
+ROM_ASSET_LOAD_VTX(snufit_seg6_vertex_06009070, 0x001e6210, 40016, 0x00009070, 256);
 
 // 0x06009170
-ROM_ASSET_LOAD_VTX(snufit_seg6_vertex_06009170, 0x001e7ee0, 40011, 0x00009170, 112);
+ROM_ASSET_LOAD_VTX(snufit_seg6_vertex_06009170, 0x001e6210, 40016, 0x00009170, 112);
 
 // 0x060091E0 - 0x06009278
 const Gfx snufit_seg6_dl_060091E0[] = {
@@ -139,10 +139,10 @@ static const Lights1 snufit_seg6_lights_06009530 = gdSPDefLights1(
 );
 
 // 0x06009548
-ROM_ASSET_LOAD_VTX(snufit_seg6_vertex_06009548, 0x001e7ee0, 40011, 0x00009548, 192);
+ROM_ASSET_LOAD_VTX(snufit_seg6_vertex_06009548, 0x001e6210, 40016, 0x00009548, 192);
 
 // 0x06009608
-ROM_ASSET_LOAD_VTX(snufit_seg6_vertex_06009608, 0x001e7ee0, 40011, 0x00009608, 96);
+ROM_ASSET_LOAD_VTX(snufit_seg6_vertex_06009608, 0x001e6210, 40016, 0x00009608, 96);
 
 // 0x06009668 - 0x06009700
 const Gfx snufit_seg6_dl_06009668[] = {
@@ -199,7 +199,7 @@ static const Lights1 snufit_seg6_lights_060097C8 = gdSPDefLights1(
 );
 
 // 0x060097E0
-ROM_ASSET_LOAD_VTX(snufit_seg6_vertex_060097E0, 0x001e7ee0, 40011, 0x000097e0, 192);
+ROM_ASSET_LOAD_VTX(snufit_seg6_vertex_060097E0, 0x001e6210, 40016, 0x000097e0, 192);
 
 // 0x060098A0 - 0x06009938
 const Gfx snufit_seg6_dl_060098A0[] = {
@@ -235,7 +235,7 @@ const Gfx snufit_seg6_dl_06009938[] = {
 };
 
 // 0x06009998
-ROM_ASSET_LOAD_VTX(snufit_seg6_vertex_06009998, 0x001e7ee0, 40011, 0x00009998, 64);
+ROM_ASSET_LOAD_VTX(snufit_seg6_vertex_06009998, 0x001e6210, 40016, 0x00009998, 64);
 
 // 0x060099D8 - 0x06009A10
 const Gfx snufit_seg6_dl_060099D8[] = {
@@ -272,7 +272,7 @@ static const Lights1 snufit_seg6_lights_06009A80 = gdSPDefLights1(
 );
 
 // 0x06009A98
-ROM_ASSET_LOAD_VTX(snufit_seg6_vertex_06009A98, 0x001e7ee0, 40011, 0x00009a98, 128);
+ROM_ASSET_LOAD_VTX(snufit_seg6_vertex_06009A98, 0x001e6210, 40016, 0x00009a98, 128);
 
 // 0x06009B18 - 0x06009B68
 const Gfx snufit_seg6_dl_06009B18[] = {

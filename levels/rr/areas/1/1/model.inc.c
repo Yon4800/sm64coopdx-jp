@@ -1,6 +1,6 @@
 #include "pc/rom_assets.h"
 // 0x07002000 - 0x07002100
-ROM_ASSET_LOAD_VTX(dl_cruiser_metal_holes_vertex_group, 0x00437870, 75979, 0x00002000, 256);
+ROM_ASSET_LOAD_VTX(dl_cruiser_metal_holes_vertex_group, 0x004358d0, 76080, 0x00002000, 256);
 
 // 0x07002100 - 0x07002168
 static const Gfx dl_cruiser_metal_holes_model[] = {

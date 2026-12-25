@@ -6,7 +6,7 @@ static const Lights1 ttc_lights_surface_treadmill = gdSPDefLights1(
 );
 
 // 0x07015F90 - 0x07016790
-ROM_ASSET_LOAD_TEXTURE(ttc_yellow_triangle, "levels/ttc/2.rgba16.inc.c", 0x0042cf20, 42199, 0x00015f90, 2048);
+ROM_ASSET_LOAD_TEXTURE(ttc_yellow_triangle, "levels/ttc/2.rgba16.inc.c", 0x0042af80, 42208, 0x00015f90, 2048);
 
 // 0x07016790 - 0x07016808
 const Gfx ttc_dl_surface_treadmill_begin[] = {

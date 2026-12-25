@@ -20,34 +20,34 @@ UNUSED static const Lights1 chain_chomp_lights_unused3 = gdSPDefLights1(
 );
 
 // 0x060213D0
-ROM_ASSET_LOAD_TEXTURE(chain_chomp_seg6_texture_060213D0, "actors/chain_chomp/chain_chomp_bright_shine.rgba16.inc.c", 0x001c4230, 80474, 0x000213d0, 2048);
+ROM_ASSET_LOAD_TEXTURE(chain_chomp_seg6_texture_060213D0, "actors/chain_chomp/chain_chomp_bright_shine.rgba16.inc.c", 0x001c2580, 80480, 0x000213d0, 2048);
 
 // 0x06021BD0
-ROM_ASSET_LOAD_TEXTURE(chain_chomp_seg6_texture_06021BD0, "actors/chain_chomp/chain_chomp_dull_shine.rgba16.inc.c", 0x001c4230, 80474, 0x00021bd0, 2048);
+ROM_ASSET_LOAD_TEXTURE(chain_chomp_seg6_texture_06021BD0, "actors/chain_chomp/chain_chomp_dull_shine.rgba16.inc.c", 0x001c2580, 80480, 0x00021bd0, 2048);
 
 // 0x060223D0
-ROM_ASSET_LOAD_TEXTURE(chain_chomp_seg6_texture_060223D0, "actors/chain_chomp/chain_chomp_tongue.rgba16.inc.c", 0x001c4230, 80474, 0x000223d0, 2048);
+ROM_ASSET_LOAD_TEXTURE(chain_chomp_seg6_texture_060223D0, "actors/chain_chomp/chain_chomp_tongue.rgba16.inc.c", 0x001c2580, 80480, 0x000223d0, 2048);
 
 // 0x06022BD0
-ROM_ASSET_LOAD_TEXTURE(chain_chomp_seg6_texture_06022BD0, "actors/chain_chomp/chain_chomp_tooth.rgba16.inc.c", 0x00166c60, 26968, 0x00006af0, 2048);
+ROM_ASSET_LOAD_TEXTURE(chain_chomp_seg6_texture_06022BD0, "actors/chain_chomp/chain_chomp_tooth.rgba16.inc.c", 0x00165060, 26976, 0x00006af0, 2048);
 
 // 0x060233D0
-ROM_ASSET_LOAD_TEXTURE(chain_chomp_seg6_texture_060233D0, "actors/chain_chomp/chain_chomp_eye.rgba16.inc.c", 0x001c4230, 80474, 0x000233d0, 2048);
+ROM_ASSET_LOAD_TEXTURE(chain_chomp_seg6_texture_060233D0, "actors/chain_chomp/chain_chomp_eye.rgba16.inc.c", 0x001c2580, 80480, 0x000233d0, 2048);
 
 // 0x06023BD0
-ROM_ASSET_LOAD_VTX(chain_chomp_seg6_vertex_06023BD0, 0x001c4230, 80474, 0x00023bd0, 80);
+ROM_ASSET_LOAD_VTX(chain_chomp_seg6_vertex_06023BD0, 0x001c2580, 80480, 0x00023bd0, 80);
 
 // 0x06023C20
-ROM_ASSET_LOAD_VTX(chain_chomp_seg6_vertex_06023C20, 0x001c4230, 80474, 0x00023c20, 256);
+ROM_ASSET_LOAD_VTX(chain_chomp_seg6_vertex_06023C20, 0x001c2580, 80480, 0x00023c20, 256);
 
 // 0x06023D20
-ROM_ASSET_LOAD_VTX(chain_chomp_seg6_vertex_06023D20, 0x001c4230, 80474, 0x00023d20, 240);
+ROM_ASSET_LOAD_VTX(chain_chomp_seg6_vertex_06023D20, 0x001c2580, 80480, 0x00023d20, 240);
 
 // 0x06023E10
-ROM_ASSET_LOAD_VTX(chain_chomp_seg6_vertex_06023E10, 0x001c4230, 80474, 0x00023e10, 240);
+ROM_ASSET_LOAD_VTX(chain_chomp_seg6_vertex_06023E10, 0x001c2580, 80480, 0x00023e10, 240);
 
 // 0x06023F00
-ROM_ASSET_LOAD_VTX(chain_chomp_seg6_vertex_06023F00, 0x001c4230, 80474, 0x00023f00, 256);
+ROM_ASSET_LOAD_VTX(chain_chomp_seg6_vertex_06023F00, 0x001c2580, 80480, 0x00023f00, 256);
 
 // 0x06024000 - 0x06024040
 const Gfx chain_chomp_seg6_dl_06024000[] = {
@@ -124,19 +124,19 @@ const Gfx chain_chomp_seg6_dl_06024240[] = {
 };
 
 // 0x060242D0
-ROM_ASSET_LOAD_VTX(chain_chomp_seg6_vertex_060242D0, 0x001c4230, 80474, 0x000242d0, 224);
+ROM_ASSET_LOAD_VTX(chain_chomp_seg6_vertex_060242D0, 0x001c2580, 80480, 0x000242d0, 224);
 
 // 0x060243B0
-ROM_ASSET_LOAD_VTX(chain_chomp_seg6_vertex_060243B0, 0x001c4230, 80474, 0x000243b0, 256);
+ROM_ASSET_LOAD_VTX(chain_chomp_seg6_vertex_060243B0, 0x001c2580, 80480, 0x000243b0, 256);
 
 // 0x060244B0
-ROM_ASSET_LOAD_VTX(chain_chomp_seg6_vertex_060244B0, 0x001c4230, 80474, 0x000244b0, 256);
+ROM_ASSET_LOAD_VTX(chain_chomp_seg6_vertex_060244B0, 0x001c2580, 80480, 0x000244b0, 256);
 
 // 0x060245B0
-ROM_ASSET_LOAD_VTX(chain_chomp_seg6_vertex_060245B0, 0x001c4230, 80474, 0x000245b0, 256);
+ROM_ASSET_LOAD_VTX(chain_chomp_seg6_vertex_060245B0, 0x001c2580, 80480, 0x000245b0, 256);
 
 // 0x060246B0
-ROM_ASSET_LOAD_VTX(chain_chomp_seg6_vertex_060246B0, 0x001c4230, 80474, 0x000246b0, 80);
+ROM_ASSET_LOAD_VTX(chain_chomp_seg6_vertex_060246B0, 0x001c2580, 80480, 0x000246b0, 80);
 
 // 0x06024700 - 0x06024900
 const Gfx chain_chomp_seg6_dl_06024700[] = {
@@ -219,7 +219,7 @@ static const Lights1 chain_chomp_seg6_lights_060249D0 = gdSPDefLights1(
 );
 
 // 0x060249E8
-ROM_ASSET_LOAD_VTX(chain_chomp_seg6_vertex_060249E8, 0x001c4230, 80474, 0x000249e8, 192);
+ROM_ASSET_LOAD_VTX(chain_chomp_seg6_vertex_060249E8, 0x001c2580, 80480, 0x000249e8, 192);
 
 // 0x06024AA8 - 0x06024B00
 const Gfx chain_chomp_seg6_dl_06024AA8[] = {
@@ -253,10 +253,10 @@ const Gfx chain_chomp_seg6_dl_06024B00[] = {
 };
 
 // 0x06024B70
-ROM_ASSET_LOAD_VTX(chain_chomp_seg6_vertex_06024B70, 0x001c4230, 80474, 0x00024b70, 240);
+ROM_ASSET_LOAD_VTX(chain_chomp_seg6_vertex_06024B70, 0x001c2580, 80480, 0x00024b70, 240);
 
 // 0x06024C60
-ROM_ASSET_LOAD_VTX(chain_chomp_seg6_vertex_06024C60, 0x001c4230, 80474, 0x00024c60, 144);
+ROM_ASSET_LOAD_VTX(chain_chomp_seg6_vertex_06024C60, 0x001c2580, 80480, 0x00024c60, 144);
 
 // 0x06024CF0 - 0x06024D60
 const Gfx chain_chomp_seg6_dl_06024CF0[] = {
@@ -292,10 +292,10 @@ const Gfx chain_chomp_seg6_dl_06024D60[] = {
 };
 
 // 0x06024DD0
-ROM_ASSET_LOAD_VTX(chain_chomp_seg6_vertex_06024DD0, 0x001c4230, 80474, 0x00024dd0, 240);
+ROM_ASSET_LOAD_VTX(chain_chomp_seg6_vertex_06024DD0, 0x001c2580, 80480, 0x00024dd0, 240);
 
 // 0x06024EC0
-ROM_ASSET_LOAD_VTX(chain_chomp_seg6_vertex_06024EC0, 0x001c4230, 80474, 0x00024ec0, 144);
+ROM_ASSET_LOAD_VTX(chain_chomp_seg6_vertex_06024EC0, 0x001c2580, 80480, 0x00024ec0, 144);
 
 // 0x06024F50 - 0x06024FC0
 const Gfx chain_chomp_seg6_dl_06024F50[] = {

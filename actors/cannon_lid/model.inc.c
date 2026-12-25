@@ -8,10 +8,10 @@ static const Lights1 cannon_lid_seg8_lights_08004040 = gdSPDefLights1(
 );
 
 // 0x08004058
-ROM_ASSET_LOAD_TEXTURE(cannon_lid_seg8_texture_08004058, "actors/cannon_lid/cannon_lid.rgba16.inc.c", 0x001f2200, 59076, 0x00004058, 2048);
+ROM_ASSET_LOAD_TEXTURE(cannon_lid_seg8_texture_08004058, "actors/cannon_lid/cannon_lid.rgba16.inc.c", 0x001f0530, 59088, 0x00004058, 2048);
 
 // 0x08004858
-ROM_ASSET_LOAD_VTX(cannon_lid_seg8_vertex_08004858, 0x001f2200, 59076, 0x00004858, 64);
+ROM_ASSET_LOAD_VTX(cannon_lid_seg8_vertex_08004858, 0x001f0530, 59088, 0x00004858, 64);
 
 // 0x08004898 - 0x080048E0
 const Gfx cannon_lid_seg8_dl_08004898[] = {

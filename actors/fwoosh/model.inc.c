@@ -2,10 +2,10 @@
 // Fwoosh
 
 // 0x050157C8
-ROM_ASSET_LOAD_VTX(fwoosh_seg5_vertex_050157C8, 0x001521d0, 57608, 0x000157c8, 64);
+ROM_ASSET_LOAD_VTX(fwoosh_seg5_vertex_050157C8, 0x001505d0, 57616, 0x000157c8, 64);
 
 // 0x05015808
-ROM_ASSET_LOAD_TEXTURE(fwoosh_seg5_texture_05015808, "actors/fwoosh/fwoosh_face.ia16.inc.c", 0x001521d0, 57608, 0x00015808, 2048);
+ROM_ASSET_LOAD_TEXTURE(fwoosh_seg5_texture_05015808, "actors/fwoosh/fwoosh_face.ia16.inc.c", 0x001505d0, 57616, 0x00015808, 2048);
 
 // 0x05016008 - 0x05016040
 const Gfx fwoosh_seg5_dl_05016008[] = {

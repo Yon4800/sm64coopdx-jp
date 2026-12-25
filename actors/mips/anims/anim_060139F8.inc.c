@@ -1,9 +1,9 @@
 #include "pc/rom_assets.h"
 // 0x060136B4
-ROM_ASSET_LOAD_ANIM(mips_seg6_animvalue_060136B4, 0x001d8310, 51422, 0x000137a4, 620);
+ROM_ASSET_LOAD_ANIM(mips_seg6_animvalue_060136B4, 0x001d6660, 51392, 0x000136b4, 620);
 
 // 0x06013920
-ROM_ASSET_LOAD_ANIM(mips_seg6_animindex_06013920, 0x001d8310, 51422, 0x00013a10, 216);
+ROM_ASSET_LOAD_ANIM(mips_seg6_animindex_06013920, 0x001d6660, 51392, 0x00013920, 216);
 
 // 0x060139F8
 static const struct Animation mips_seg6_anim_060139F8 = {

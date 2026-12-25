@@ -1,9 +1,9 @@
 #include "pc/rom_assets.h"
 // 0x0500EAE4
-ROM_ASSET_LOAD_ANIM(ukiki_seg5_animvalue_0500EAE4, 0x001521d0, 57608, 0x0000eae4, 676);
+ROM_ASSET_LOAD_ANIM(ukiki_seg5_animvalue_0500EAE4, 0x001505d0, 57616, 0x0000eae4, 676);
 
 // 0x0500ED88
-ROM_ASSET_LOAD_ANIM(ukiki_seg5_animindex_0500ED88, 0x001521d0, 57608, 0x0000ed88, 288);
+ROM_ASSET_LOAD_ANIM(ukiki_seg5_animindex_0500ED88, 0x001505d0, 57616, 0x0000ed88, 288);
 
 // 0x0500EEA8
 static const struct Animation ukiki_seg5_anim_0500EEA8 = {

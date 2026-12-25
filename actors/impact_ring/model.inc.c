@@ -2,16 +2,16 @@
 // Impact Ring
 
 // 0x0601C9D0
-ROM_ASSET_LOAD_VTX(impact_ring_seg6_vertex_0601C9D0, 0x00188440, 199722, 0x0001c9d0, 64);
+ROM_ASSET_LOAD_VTX(impact_ring_seg6_vertex_0601C9D0, 0x00186810, 199664, 0x0001c9d0, 64);
 
 // 0x0601CA10
-ROM_ASSET_LOAD_VTX(impact_ring_seg6_vertex_0601CA10, 0x00188440, 199722, 0x0001ca10, 64);
+ROM_ASSET_LOAD_VTX(impact_ring_seg6_vertex_0601CA10, 0x00186810, 199664, 0x0001ca10, 64);
 
 // 0x0601CA50
-ROM_ASSET_LOAD_TEXTURE(impact_ring_seg6_texture_0601CA50, "actors/impact_ring/impact_ring_left_side.ia16.inc.c", 0x00188440, 199722, 0x0001ca50, 4096);
+ROM_ASSET_LOAD_TEXTURE(impact_ring_seg6_texture_0601CA50, "actors/impact_ring/impact_ring_left_side.ia16.inc.c", 0x00186810, 199664, 0x0001ca50, 4096);
 
 // 0x0601DA50
-ROM_ASSET_LOAD_TEXTURE(impact_ring_seg6_texture_0601DA50, "actors/impact_ring/impact_ring_right_side.ia16.inc.c", 0x00188440, 199722, 0x0001da50, 4096);
+ROM_ASSET_LOAD_TEXTURE(impact_ring_seg6_texture_0601DA50, "actors/impact_ring/impact_ring_right_side.ia16.inc.c", 0x00186810, 199664, 0x0001da50, 4096);
 
 // 0x0601EA50 - 0x0601EA88
 const Gfx impact_ring_seg6_dl_0601EA50[] = {

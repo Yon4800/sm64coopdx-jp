@@ -19,7 +19,7 @@ static const Vtx rr_seg7_vertex_070127E8[] = {
     {{{   768,   -921,  -1842}, 0, {    96,   2904}, {0x96, 0x96, 0x96, 0xff}}},
 };
 #else
-ROM_ASSET_LOAD_VTX(rr_seg7_vertex_070127E8, 0x00437870, 75979, 0x000127e8, 240);
+ROM_ASSET_LOAD_VTX(rr_seg7_vertex_070127E8, 0x004358d0, 76080, 0x000127e8, 240);
 #endif
 
 // 0x070128D8 - 0x070129B8
@@ -41,7 +41,7 @@ static const Vtx rr_seg7_vertex_070128D8[] = {
     {{{ -1706,  -1177,  -2269}, 0, { -4118,   5076}, {0x96, 0x96, 0x96, 0xff}}},
 };
 #else
-ROM_ASSET_LOAD_VTX(rr_seg7_vertex_070128D8, 0x00437870, 75979, 0x000128d8, 224);
+ROM_ASSET_LOAD_VTX(rr_seg7_vertex_070128D8, 0x004358d0, 76080, 0x000128d8, 224);
 #endif
 
 // 0x070129B8 - 0x07012AA8
@@ -64,7 +64,7 @@ static const Vtx rr_seg7_vertex_070129B8[] = {
     {{{   461,   1126,   1697}, 0, { -1818,   -798}, {0x96, 0x96, 0x96, 0xff}}},
 };
 #else
-ROM_ASSET_LOAD_VTX(rr_seg7_vertex_070129B8, 0x00437870, 75979, 0x000129b8, 240);
+ROM_ASSET_LOAD_VTX(rr_seg7_vertex_070129B8, 0x004358d0, 76080, 0x000129b8, 240);
 #endif
 
 // 0x07012AA8 - 0x07012B98
@@ -87,7 +87,7 @@ static const Vtx rr_seg7_vertex_07012AA8[] = {
     {{{  -562,   1178,    161}, 0, {     0,    990}, {0xc8, 0xc8, 0xc8, 0xff}}},
 };
 #else
-ROM_ASSET_LOAD_VTX(rr_seg7_vertex_07012AA8, 0x00437870, 75979, 0x00012aa8, 240);
+ROM_ASSET_LOAD_VTX(rr_seg7_vertex_07012AA8, 0x004358d0, 76080, 0x00012aa8, 240);
 #endif
 
 // 0x07012B98 - 0x07012C98
@@ -111,7 +111,7 @@ static const Vtx rr_seg7_vertex_07012B98[] = {
     {{{  -153,   -869,  -1842}, 0, {     0,    990}, {0xc8, 0xc8, 0xc8, 0xff}}},
 };
 #else
-ROM_ASSET_LOAD_VTX(rr_seg7_vertex_07012B98, 0x00437870, 75979, 0x00012b98, 256);
+ROM_ASSET_LOAD_VTX(rr_seg7_vertex_07012B98, 0x004358d0, 76080, 0x00012b98, 256);
 #endif
 
 // 0x07012C98 - 0x07012D78
@@ -133,7 +133,7 @@ static const Vtx rr_seg7_vertex_07012C98[] = {
     {{{   614,    256,  -1842}, 0, { -2854,   2640}, {0x58, 0x87, 0xb9, 0xff}}},
 };
 #else
-ROM_ASSET_LOAD_VTX(rr_seg7_vertex_07012C98, 0x00437870, 75979, 0x00012c98, 224);
+ROM_ASSET_LOAD_VTX(rr_seg7_vertex_07012C98, 0x004358d0, 76080, 0x00012c98, 224);
 #endif
 
 // 0x07012D78 - 0x07012E68
@@ -156,7 +156,7 @@ static const Vtx rr_seg7_vertex_07012D78[] = {
     {{{   461,    256,  -1842}, 0, { -1914,   2360}, {0x58, 0x87, 0xb9, 0xff}}},
 };
 #else
-ROM_ASSET_LOAD_VTX(rr_seg7_vertex_07012D78, 0x00437870, 75979, 0x00012d78, 240);
+ROM_ASSET_LOAD_VTX(rr_seg7_vertex_07012D78, 0x004358d0, 76080, 0x00012d78, 240);
 #endif
 
 // 0x07012E68 - 0x07012F58
@@ -179,7 +179,7 @@ static const Vtx rr_seg7_vertex_07012E68[] = {
     {{{  1485,    102,  -1842}, 0, {-12888,   5612}, {0x52, 0x7f, 0xac, 0xff}}},
 };
 #else
-ROM_ASSET_LOAD_VTX(rr_seg7_vertex_07012E68, 0x00437870, 75979, 0x00012e68, 240);
+ROM_ASSET_LOAD_VTX(rr_seg7_vertex_07012E68, 0x004358d0, 76080, 0x00012e68, 240);
 #endif
 
 // 0x07012F58 - 0x07013038
@@ -201,7 +201,7 @@ static const Vtx rr_seg7_vertex_07012F58[] = {
     {{{   461,   1126,   -248}, 0, {  2012,   1244}, {0x7d, 0x7d, 0x7d, 0xff}}},
 };
 #else
-ROM_ASSET_LOAD_VTX(rr_seg7_vertex_07012F58, 0x00437870, 75979, 0x00012f58, 224);
+ROM_ASSET_LOAD_VTX(rr_seg7_vertex_07012F58, 0x004358d0, 76080, 0x00012f58, 224);
 #endif
 
 // 0x07013038 - 0x07013128
@@ -224,7 +224,7 @@ static const Vtx rr_seg7_vertex_07013038[] = {
     {{{   768,   -921,  -1842}, 0, {     0,    990}, {0x7d, 0x7d, 0x7d, 0xff}}},
 };
 #else
-ROM_ASSET_LOAD_VTX(rr_seg7_vertex_07013038, 0x00437870, 75979, 0x00013038, 240);
+ROM_ASSET_LOAD_VTX(rr_seg7_vertex_07013038, 0x004358d0, 76080, 0x00013038, 240);
 #endif
 
 // 0x07013128 - 0x07013208
@@ -246,7 +246,7 @@ static const Vtx rr_seg7_vertex_07013128[] = {
     {{{   768,   -921,  -2252}, 0, {   990,   2010}, {0x7d, 0x7d, 0x7d, 0xff}}},
 };
 #else
-ROM_ASSET_LOAD_VTX(rr_seg7_vertex_07013128, 0x00437870, 75979, 0x00013128, 224);
+ROM_ASSET_LOAD_VTX(rr_seg7_vertex_07013128, 0x004358d0, 76080, 0x00013128, 224);
 #endif
 
 // 0x07013208 - 0x070132F8
@@ -269,7 +269,7 @@ static const Vtx rr_seg7_vertex_07013208[] = {
     {{{ -2321,   -972,   -631}, 0, {   478,   1498}, {0x7d, 0x7d, 0x7d, 0xff}}},
 };
 #else
-ROM_ASSET_LOAD_VTX(rr_seg7_vertex_07013208, 0x00437870, 75979, 0x00013208, 240);
+ROM_ASSET_LOAD_VTX(rr_seg7_vertex_07013208, 0x004358d0, 76080, 0x00013208, 240);
 #endif
 
 // 0x070132F8 - 0x070133E8
@@ -292,7 +292,7 @@ static const Vtx rr_seg7_vertex_070132F8[] = {
     {{{   154,   1178,   2107}, 0, {  1118,     96}, {0x7d, 0x7d, 0x7d, 0xff}}},
 };
 #else
-ROM_ASSET_LOAD_VTX(rr_seg7_vertex_070132F8, 0x00437870, 75979, 0x000132f8, 240);
+ROM_ASSET_LOAD_VTX(rr_seg7_vertex_070132F8, 0x004358d0, 76080, 0x000132f8, 240);
 #endif
 
 // 0x070133E8 - 0x070134C8
@@ -314,7 +314,7 @@ static const Vtx rr_seg7_vertex_070133E8[] = {
     {{{  1485,   1126,   1697}, 0, {  4312,  -1310}, {0x44, 0x44, 0x44, 0xff}}},
 };
 #else
-ROM_ASSET_LOAD_VTX(rr_seg7_vertex_070133E8, 0x00437870, 75979, 0x000133e8, 224);
+ROM_ASSET_LOAD_VTX(rr_seg7_vertex_070133E8, 0x004358d0, 76080, 0x000133e8, 224);
 #endif
 
 // 0x070134C8 - 0x070135C8
@@ -338,7 +338,7 @@ static const Vtx rr_seg7_vertex_070134C8[] = {
     {{{   768,   -921,  -2252}, 0, {  3290,   -288}, {0x55, 0x55, 0x55, 0xff}}},
 };
 #else
-ROM_ASSET_LOAD_VTX(rr_seg7_vertex_070134C8, 0x00437870, 75979, 0x000134c8, 256);
+ROM_ASSET_LOAD_VTX(rr_seg7_vertex_070134C8, 0x004358d0, 76080, 0x000134c8, 256);
 #endif
 
 // 0x070135C8 - 0x070136A8
@@ -360,7 +360,7 @@ static const Vtx rr_seg7_vertex_070135C8[] = {
     {{{  1587,    922,    161}, 0, {  4822,   6864}, {0x91, 0x91, 0x91, 0xff}}},
 };
 #else
-ROM_ASSET_LOAD_VTX(rr_seg7_vertex_070135C8, 0x00437870, 75979, 0x000135c8, 224);
+ROM_ASSET_LOAD_VTX(rr_seg7_vertex_070135C8, 0x004358d0, 76080, 0x000135c8, 224);
 #endif
 
 // 0x070136A8 - 0x07013728
@@ -376,7 +376,7 @@ static const Vtx rr_seg7_vertex_070136A8[] = {
     {{{   461,   1178,   -248}, 0, {  2650,   3416}, {0x91, 0x91, 0x91, 0xff}}},
 };
 #else
-ROM_ASSET_LOAD_VTX(rr_seg7_vertex_070136A8, 0x00437870, 75979, 0x000136a8, 128);
+ROM_ASSET_LOAD_VTX(rr_seg7_vertex_070136A8, 0x004358d0, 76080, 0x000136a8, 128);
 #endif
 
 // 0x07013728 - 0x07013828
@@ -400,7 +400,7 @@ static const Vtx rr_seg7_vertex_07013728[] = {
     {{{   461,    307,   2107}, 0, {     0,   -460}, {0x32, 0x61, 0x77, 0xff}}},
 };
 #else
-ROM_ASSET_LOAD_VTX(rr_seg7_vertex_07013728, 0x00437870, 75979, 0x00013728, 256);
+ROM_ASSET_LOAD_VTX(rr_seg7_vertex_07013728, 0x004358d0, 76080, 0x00013728, 256);
 #endif
 
 // 0x07013828 - 0x070138A8
@@ -416,7 +416,7 @@ static const Vtx rr_seg7_vertex_07013828[] = {
     {{{  -204,   -204,   2107}, 0, {  2012,    890}, {0xff, 0xe5, 0x43, 0xff}}},
 };
 #else
-ROM_ASSET_LOAD_VTX(rr_seg7_vertex_07013828, 0x00437870, 75979, 0x00013828, 128);
+ROM_ASSET_LOAD_VTX(rr_seg7_vertex_07013828, 0x004358d0, 76080, 0x00013828, 128);
 #endif
 
 // 0x070138A8 - 0x07013998
@@ -439,7 +439,7 @@ static const Vtx rr_seg7_vertex_070138A8[] = {
     {{{  1167,   2161,   1893}, 0, { -3660,    798}, {0x97, 0xa9, 0xcd, 0xff}}},
 };
 #else
-ROM_ASSET_LOAD_VTX(rr_seg7_vertex_070138A8, 0x00437870, 75979, 0x000138a8, 240);
+ROM_ASSET_LOAD_VTX(rr_seg7_vertex_070138A8, 0x004358d0, 76080, 0x000138a8, 240);
 #endif
 
 // 0x07013998 - 0x07013A88
@@ -462,7 +462,7 @@ static const Vtx rr_seg7_vertex_07013998[] = {
     {{{  1185,   1178,   1889}, 0, {  1424,    754}, {0x97, 0xa9, 0xcd, 0xff}}},
 };
 #else
-ROM_ASSET_LOAD_VTX(rr_seg7_vertex_07013998, 0x00437870, 75979, 0x00013998, 240);
+ROM_ASSET_LOAD_VTX(rr_seg7_vertex_07013998, 0x004358d0, 76080, 0x00013998, 240);
 #endif
 
 // 0x07013A88 - 0x07013B88
@@ -486,7 +486,7 @@ static const Vtx rr_seg7_vertex_07013A88[] = {
     {{{  1201,   1178,   1889}, 0, {  1578,    716}, {0x52, 0x70, 0xac, 0xff}}},
 };
 #else
-ROM_ASSET_LOAD_VTX(rr_seg7_vertex_07013A88, 0x00437870, 75979, 0x00013a88, 256);
+ROM_ASSET_LOAD_VTX(rr_seg7_vertex_07013A88, 0x004358d0, 76080, 0x00013a88, 256);
 #endif
 
 // 0x07013B88 - 0x07013C88
@@ -510,7 +510,7 @@ static const Vtx rr_seg7_vertex_07013B88[] = {
     {{{  1208,   1178,   1902}, 0, {  1654,    696}, {0x79, 0x8c, 0xeb, 0xff}}},
 };
 #else
-ROM_ASSET_LOAD_VTX(rr_seg7_vertex_07013B88, 0x00437870, 75979, 0x00013b88, 256);
+ROM_ASSET_LOAD_VTX(rr_seg7_vertex_07013B88, 0x004358d0, 76080, 0x00013b88, 256);
 #endif
 
 // 0x07013C88 - 0x07013D78
@@ -533,7 +533,7 @@ static const Vtx rr_seg7_vertex_07013C88[] = {
     {{{  1203,   2074,   1881}, 0, {     0,      0}, {0x00, 0x96, 0x96, 0xff}}},
 };
 #else// this list is shorter in non-JP versions.
-ROM_ASSET_LOAD_VTX(rr_seg7_vertex_07013C88, 0x00437870, 75979, 0x00013c88, 96);
+ROM_ASSET_LOAD_VTX(rr_seg7_vertex_07013C88, 0x004358d0, 76080, 0x00013c88, 96);
 #endif
 
 // this list doesn't exist in non-JP versions.

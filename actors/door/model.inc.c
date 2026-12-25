@@ -14,58 +14,58 @@ static const Lights1 door_seg3_lights_03009CF8 = gdSPDefLights1(
 );
 
 // 0x03009D10
-ROM_ASSET_LOAD_TEXTURE(door_seg3_texture_03009D10, "actors/door/polished_wooden_door.rgba16.inc.c", 0x00201410, 96653, 0x00009d10, 4096);
+ROM_ASSET_LOAD_TEXTURE(door_seg3_texture_03009D10, "actors/door/polished_wooden_door.rgba16.inc.c", 0x001ff740, 96656, 0x00009d10, 4096);
 
 // 0x0300AD10
-ROM_ASSET_LOAD_TEXTURE(door_seg3_texture_0300AD10, "actors/door/polished_wooden_door_overlay.rgba16.inc.c", 0x00201410, 96653, 0x0000ad10, 4096);
+ROM_ASSET_LOAD_TEXTURE(door_seg3_texture_0300AD10, "actors/door/polished_wooden_door_overlay.rgba16.inc.c", 0x001ff740, 96656, 0x0000ad10, 4096);
 
 // 0x0300BD10
-ROM_ASSET_LOAD_TEXTURE(door_seg3_texture_0300BD10, "actors/door/rough_wooden_door.rgba16.inc.c", 0x00201410, 96653, 0x0000bd10, 4096);
+ROM_ASSET_LOAD_TEXTURE(door_seg3_texture_0300BD10, "actors/door/rough_wooden_door.rgba16.inc.c", 0x001ff740, 96656, 0x0000bd10, 4096);
 
 // 0x0300CD10
-ROM_ASSET_LOAD_TEXTURE(door_seg3_texture_0300CD10, "actors/door/rough_wooden_door_overlay.rgba16.inc.c", 0x00201410, 96653, 0x0000cd10, 2048);
+ROM_ASSET_LOAD_TEXTURE(door_seg3_texture_0300CD10, "actors/door/rough_wooden_door_overlay.rgba16.inc.c", 0x001ff740, 96656, 0x0000cd10, 2048);
 
 // 0x0300D510
-ROM_ASSET_LOAD_TEXTURE(door_seg3_texture_0300D510, "actors/door/metal_door.rgba16.inc.c", 0x00201410, 96653, 0x0000d510, 4096);
+ROM_ASSET_LOAD_TEXTURE(door_seg3_texture_0300D510, "actors/door/metal_door.rgba16.inc.c", 0x001ff740, 96656, 0x0000d510, 4096);
 
 // 0x0300E510
-ROM_ASSET_LOAD_TEXTURE(door_seg3_texture_0300E510, "actors/door/metal_door_overlay.rgba16.inc.c", 0x00201410, 96653, 0x0000e510, 2048);
+ROM_ASSET_LOAD_TEXTURE(door_seg3_texture_0300E510, "actors/door/metal_door_overlay.rgba16.inc.c", 0x001ff740, 96656, 0x0000e510, 2048);
 
 // 0x0300ED10
-ROM_ASSET_LOAD_TEXTURE(door_seg3_texture_0300ED10, "actors/door/hmc_mural_door.rgba16.inc.c", 0x00201410, 96653, 0x0000ed10, 4096);
+ROM_ASSET_LOAD_TEXTURE(door_seg3_texture_0300ED10, "actors/door/hmc_mural_door.rgba16.inc.c", 0x001ff740, 96656, 0x0000ed10, 4096);
 
 // 0x0300FD10
-ROM_ASSET_LOAD_TEXTURE(door_seg3_texture_0300FD10, "actors/door/hmc_mural_door_overlay.rgba16.inc.c", 0x00201410, 96653, 0x0000fd10, 2048);
+ROM_ASSET_LOAD_TEXTURE(door_seg3_texture_0300FD10, "actors/door/hmc_mural_door_overlay.rgba16.inc.c", 0x001ff740, 96656, 0x0000fd10, 2048);
 
 // 0x03010510
-ROM_ASSET_LOAD_TEXTURE(door_seg3_texture_03010510, "actors/door/bbh_door.rgba16.inc.c", 0x00201410, 96653, 0x00010510, 4096);
+ROM_ASSET_LOAD_TEXTURE(door_seg3_texture_03010510, "actors/door/bbh_door.rgba16.inc.c", 0x001ff740, 96656, 0x00010510, 4096);
 
 // 0x03011510
-ROM_ASSET_LOAD_TEXTURE(door_seg3_texture_03011510, "actors/door/bbh_door_overlay.rgba16.inc.c", 0x00201410, 96653, 0x00011510, 2048);
+ROM_ASSET_LOAD_TEXTURE(door_seg3_texture_03011510, "actors/door/bbh_door_overlay.rgba16.inc.c", 0x001ff740, 96656, 0x00011510, 2048);
 
 // 0x03011D10
-ROM_ASSET_LOAD_TEXTURE(door_seg3_texture_03011D10, "actors/door/zero_star_door_sign.rgba16.inc.c", 0x00201410, 96653, 0x00011d10, 2048);
+ROM_ASSET_LOAD_TEXTURE(door_seg3_texture_03011D10, "actors/door/zero_star_door_sign.rgba16.inc.c", 0x001ff740, 96656, 0x00011d10, 2048);
 
 // 0x03012510
-ROM_ASSET_LOAD_TEXTURE(door_seg3_texture_03012510, "actors/door/one_star_door_sign.rgba16.inc.c", 0x00201410, 96653, 0x00012510, 2048);
+ROM_ASSET_LOAD_TEXTURE(door_seg3_texture_03012510, "actors/door/one_star_door_sign.rgba16.inc.c", 0x001ff740, 96656, 0x00012510, 2048);
 
 // 0x03012D10
-ROM_ASSET_LOAD_TEXTURE(door_seg3_texture_03012D10, "actors/door/three_star_door_sign.rgba16.inc.c", 0x00201410, 96653, 0x00012d10, 2048);
+ROM_ASSET_LOAD_TEXTURE(door_seg3_texture_03012D10, "actors/door/three_star_door_sign.rgba16.inc.c", 0x001ff740, 96656, 0x00012d10, 2048);
 
 // 0x03013510
-ROM_ASSET_LOAD_TEXTURE(door_seg3_texture_03013510, "actors/door/door_lock.rgba16.inc.c", 0x00201410, 96653, 0x00013510, 1024);
+ROM_ASSET_LOAD_TEXTURE(door_seg3_texture_03013510, "actors/door/door_lock.rgba16.inc.c", 0x001ff740, 96656, 0x00013510, 1024);
 
 // 0x03013910
-ROM_ASSET_LOAD_VTX(door_seg3_vertex_03013910, 0x00201410, 96653, 0x00013910, 256);
+ROM_ASSET_LOAD_VTX(door_seg3_vertex_03013910, 0x001ff740, 96656, 0x00013910, 256);
 
 // 0x03013A10
-ROM_ASSET_LOAD_VTX(door_seg3_vertex_03013A10, 0x00201410, 96653, 0x00013a10, 128);
+ROM_ASSET_LOAD_VTX(door_seg3_vertex_03013A10, 0x001ff740, 96656, 0x00013a10, 128);
 
 // 0x03013A90
-ROM_ASSET_LOAD_VTX(door_seg3_vertex_03013A90, 0x00201410, 96653, 0x00013a90, 192);
+ROM_ASSET_LOAD_VTX(door_seg3_vertex_03013A90, 0x001ff740, 96656, 0x00013a90, 192);
 
 // 0x03013B50
-ROM_ASSET_LOAD_VTX(door_seg3_vertex_03013B50, 0x00201410, 96653, 0x00013b50, 192);
+ROM_ASSET_LOAD_VTX(door_seg3_vertex_03013B50, 0x001ff740, 96656, 0x00013b50, 192);
 
 // 0x03013C10 - 0x03013CC8
 const Gfx door_seg3_dl_03013C10[] = {
@@ -162,10 +162,10 @@ const Gfx door_seg3_dl_03013EA8[] = {
 };
 
 // 0x03013F20
-ROM_ASSET_LOAD_VTX(door_seg3_vertex_03013F20, 0x00201410, 96653, 0x00013f20, 128);
+ROM_ASSET_LOAD_VTX(door_seg3_vertex_03013F20, 0x001ff740, 96656, 0x00013f20, 128);
 
 // 0x03013FA0
-ROM_ASSET_LOAD_VTX(door_seg3_vertex_03013FA0, 0x00201410, 96653, 0x00013fa0, 128);
+ROM_ASSET_LOAD_VTX(door_seg3_vertex_03013FA0, 0x001ff740, 96656, 0x00013fa0, 128);
 
 // 0x03014020 - 0x03014100
 const Gfx door_seg3_dl_03014020[] = {
@@ -212,10 +212,10 @@ const Gfx door_seg3_dl_03014128[] = {
 };
 
 // 0x03014140
-ROM_ASSET_LOAD_VTX(door_seg3_vertex_03014140, 0x00201410, 96653, 0x00014140, 64);
+ROM_ASSET_LOAD_VTX(door_seg3_vertex_03014140, 0x001ff740, 96656, 0x00014140, 64);
 
 // 0x03014180
-ROM_ASSET_LOAD_VTX(door_seg3_vertex_03014180, 0x00201410, 96653, 0x00014180, 64);
+ROM_ASSET_LOAD_VTX(door_seg3_vertex_03014180, 0x001ff740, 96656, 0x00014180, 64);
 
 // 0x030141C0 - 0x03014218
 const Gfx door_seg3_dl_030141C0[] = {
@@ -303,10 +303,10 @@ const Gfx door_seg3_dl_03014340[] = {
 };
 
 // 0x03014370
-ROM_ASSET_LOAD_VTX(door_seg3_vertex_03014370, 0x00201410, 96653, 0x00014370, 128);
+ROM_ASSET_LOAD_VTX(door_seg3_vertex_03014370, 0x001ff740, 96656, 0x00014370, 128);
 
 // 0x030143F0
-ROM_ASSET_LOAD_VTX(door_seg3_vertex_030143F0, 0x00201410, 96653, 0x000143f0, 128);
+ROM_ASSET_LOAD_VTX(door_seg3_vertex_030143F0, 0x001ff740, 96656, 0x000143f0, 128);
 
 // 0x03014470 - 0x030144E0
 const Gfx door_seg3_dl_03014470[] = {
@@ -352,16 +352,16 @@ const Gfx door_seg3_dl_03014540[] = {
 };
 
 // 0x03014558
-ROM_ASSET_LOAD_VTX(door_seg3_vertex_03014558, 0x00201410, 96653, 0x00014558, 256);
+ROM_ASSET_LOAD_VTX(door_seg3_vertex_03014558, 0x001ff740, 96656, 0x00014558, 256);
 
 // 0x03014658
-ROM_ASSET_LOAD_VTX(door_seg3_vertex_03014658, 0x00201410, 96653, 0x00014658, 128);
+ROM_ASSET_LOAD_VTX(door_seg3_vertex_03014658, 0x001ff740, 96656, 0x00014658, 128);
 
 // 0x030146D8
-ROM_ASSET_LOAD_VTX(door_seg3_vertex_030146D8, 0x00201410, 96653, 0x000146d8, 240);
+ROM_ASSET_LOAD_VTX(door_seg3_vertex_030146D8, 0x001ff740, 96656, 0x000146d8, 240);
 
 // 0x030147C8
-ROM_ASSET_LOAD_VTX(door_seg3_vertex_030147C8, 0x00201410, 96653, 0x000147c8, 192);
+ROM_ASSET_LOAD_VTX(door_seg3_vertex_030147C8, 0x001ff740, 96656, 0x000147c8, 192);
 
 // 0x03014888 - 0x030149C0
 const Gfx door_seg3_dl_03014888[] = {
@@ -550,10 +550,10 @@ const Gfx door_seg3_dl_03014D40[] = {
 };
 
 // 0x03014DF0
-ROM_ASSET_LOAD_VTX(door_seg3_vertex_03014DF0, 0x00201410, 96653, 0x00014df0, 128);
+ROM_ASSET_LOAD_VTX(door_seg3_vertex_03014DF0, 0x001ff740, 96656, 0x00014df0, 128);
 
 // 0x03014E70
-ROM_ASSET_LOAD_VTX(door_seg3_vertex_03014E70, 0x00201410, 96653, 0x00014e70, 128);
+ROM_ASSET_LOAD_VTX(door_seg3_vertex_03014E70, 0x001ff740, 96656, 0x00014e70, 128);
 
 // 0x03014EF0 - 0x03014F30
 const Gfx door_seg3_dl_03014EF0[] = {

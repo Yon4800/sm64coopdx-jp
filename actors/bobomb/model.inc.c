@@ -2,25 +2,25 @@
 // Bobomb
 
 // 0x0801DA60
-ROM_ASSET_LOAD_TEXTURE(bobomb_seg8_texture_0801DA60, "actors/bobomb/bob-omb_left_side.rgba16.inc.c", 0x001f2200, 59076, 0x0001da60, 4096);
+ROM_ASSET_LOAD_TEXTURE(bobomb_seg8_texture_0801DA60, "actors/bobomb/bob-omb_left_side.rgba16.inc.c", 0x001f0530, 59088, 0x0001da60, 4096);
 
 // 0x0801EA60
-ROM_ASSET_LOAD_TEXTURE(bobomb_seg8_texture_0801EA60, "actors/bobomb/bob-omb_right_side.rgba16.inc.c", 0x001f2200, 59076, 0x0001ea60, 4096);
+ROM_ASSET_LOAD_TEXTURE(bobomb_seg8_texture_0801EA60, "actors/bobomb/bob-omb_right_side.rgba16.inc.c", 0x001f0530, 59088, 0x0001ea60, 4096);
 
 // 0x0801FA60
-ROM_ASSET_LOAD_TEXTURE(bobomb_seg8_texture_0801FA60, "actors/bobomb/bob-omb_buddy_left_side.rgba16.inc.c", 0x00134d20, 26785, 0x00000078, 4096);
+ROM_ASSET_LOAD_TEXTURE(bobomb_seg8_texture_0801FA60, "actors/bobomb/bob-omb_buddy_left_side.rgba16.inc.c", 0x00133120, 26800, 0x00000078, 4096);
 
 // 0x08020A60
-ROM_ASSET_LOAD_TEXTURE(bobomb_seg8_texture_08020A60, "actors/bobomb/bob-omb_buddy_right_side.rgba16.inc.c", 0x00134d20, 26785, 0x00001078, 4096);
+ROM_ASSET_LOAD_TEXTURE(bobomb_seg8_texture_08020A60, "actors/bobomb/bob-omb_buddy_right_side.rgba16.inc.c", 0x00133120, 26800, 0x00001078, 4096);
 
 // 0x08021A60
-ROM_ASSET_LOAD_TEXTURE(bobomb_seg8_texture_08021A60, "actors/bobomb/bob-omb_eyes.rgba16.inc.c", 0x00134d20, 26785, 0x00004878, 2048);
+ROM_ASSET_LOAD_TEXTURE(bobomb_seg8_texture_08021A60, "actors/bobomb/bob-omb_eyes.rgba16.inc.c", 0x00133120, 26800, 0x00004878, 2048);
 
 // 0x08022260
-ROM_ASSET_LOAD_TEXTURE(bobomb_seg8_texture_08022260, "actors/bobomb/bob-omb_eyes_blink.rgba16.inc.c", 0x00134d20, 26785, 0x00005078, 2048);
+ROM_ASSET_LOAD_TEXTURE(bobomb_seg8_texture_08022260, "actors/bobomb/bob-omb_eyes_blink.rgba16.inc.c", 0x00133120, 26800, 0x00005078, 2048);
 
 // 0x08022A60
-ROM_ASSET_LOAD_VTX(bobomb_seg8_vertex_08022A60, 0x001f2200, 59076, 0x00022a60, 96);
+ROM_ASSET_LOAD_VTX(bobomb_seg8_vertex_08022A60, 0x001f0530, 59088, 0x00022a60, 96);
 
 // 0x08022AC0 - 0x08022B08
 const Gfx bobomb_seg8_dl_08022AC0[] = {
@@ -68,10 +68,10 @@ const Gfx bobomb_seg8_dl_08022B88[] = {
 };
 
 // 0x08022BB8
-ROM_ASSET_LOAD_VTX(bobomb_seg8_vertex_08022BB8, 0x001f2200, 59076, 0x00022bb8, 64);
+ROM_ASSET_LOAD_VTX(bobomb_seg8_vertex_08022BB8, 0x001f0530, 59088, 0x00022bb8, 64);
 
 // 0x08022BF8
-ROM_ASSET_LOAD_VTX(bobomb_seg8_vertex_08022BF8, 0x001f2200, 59076, 0x00022bf8, 64);
+ROM_ASSET_LOAD_VTX(bobomb_seg8_vertex_08022BF8, 0x001f0530, 59088, 0x00022bf8, 64);
 
 // 0x08022C38 - 0x08022CA0
 const Gfx bobomb_seg8_dl_08022C38[] = {
@@ -158,22 +158,22 @@ static const Lights1 bobomb_lights_unused = gdSPDefLights1(
 );
 
 // 0x08022E30
-ROM_ASSET_LOAD_VTX(bobomb_seg8_vertex_08022E30, 0x001f2200, 59076, 0x00022e30, 256);
+ROM_ASSET_LOAD_VTX(bobomb_seg8_vertex_08022E30, 0x001f0530, 59088, 0x00022e30, 256);
 
 // 0x08022F30
-ROM_ASSET_LOAD_VTX(bobomb_seg8_vertex_08022F30, 0x001f2200, 59076, 0x00022f30, 64);
+ROM_ASSET_LOAD_VTX(bobomb_seg8_vertex_08022F30, 0x001f0530, 59088, 0x00022f30, 64);
 
 // 0x08022F70
-ROM_ASSET_LOAD_VTX(bobomb_seg8_vertex_08022F70, 0x001f2200, 59076, 0x00022f70, 256);
+ROM_ASSET_LOAD_VTX(bobomb_seg8_vertex_08022F70, 0x001f0530, 59088, 0x00022f70, 256);
 
 // 0x08023070
-ROM_ASSET_LOAD_VTX(bobomb_seg8_vertex_08023070, 0x001f2200, 59076, 0x00023070, 64);
+ROM_ASSET_LOAD_VTX(bobomb_seg8_vertex_08023070, 0x001f0530, 59088, 0x00023070, 64);
 
 // 0x080230B0
-ROM_ASSET_LOAD_VTX(bobomb_seg8_vertex_080230B0, 0x001f2200, 59076, 0x000230b0, 224);
+ROM_ASSET_LOAD_VTX(bobomb_seg8_vertex_080230B0, 0x001f0530, 59088, 0x000230b0, 224);
 
 // 0x08023190
-ROM_ASSET_LOAD_VTX(bobomb_seg8_vertex_08023190, 0x001f2200, 59076, 0x00023190, 224);
+ROM_ASSET_LOAD_VTX(bobomb_seg8_vertex_08023190, 0x001f0530, 59088, 0x00023190, 224);
 
 // 0x08023270 - 0x08023378
 const Gfx bobomb_seg8_dl_08023270[] = {

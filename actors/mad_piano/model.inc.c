@@ -26,22 +26,22 @@ UNUSED static const Lights1 mad_piano_lights_unused4 = gdSPDefLights1(
 );
 
 // 0x05006AF0
-ROM_ASSET_LOAD_TEXTURE(mad_piano_seg5_texture_05006AF0, "actors/mad_piano/mad_piano_tooth.rgba16.inc.c", 0x00166c60, 26968, 0x00006af0, 2048);
+ROM_ASSET_LOAD_TEXTURE(mad_piano_seg5_texture_05006AF0, "actors/mad_piano/mad_piano_tooth.rgba16.inc.c", 0x00165060, 26976, 0x00006af0, 2048);
 
 // 0x050072F0
-ROM_ASSET_LOAD_TEXTURE(mad_piano_seg5_texture_050072F0, "actors/mad_piano/mad_piano_body.rgba16.inc.c", 0x00166c60, 26968, 0x000072f0, 1024);
+ROM_ASSET_LOAD_TEXTURE(mad_piano_seg5_texture_050072F0, "actors/mad_piano/mad_piano_body.rgba16.inc.c", 0x00165060, 26976, 0x000072f0, 1024);
 
 // 0x050076F0
-ROM_ASSET_LOAD_TEXTURE(mad_piano_seg5_texture_050076F0, "actors/mad_piano/mad_piano_keys_corner.rgba16.inc.c", 0x00166c60, 26968, 0x000076f0, 1024);
+ROM_ASSET_LOAD_TEXTURE(mad_piano_seg5_texture_050076F0, "actors/mad_piano/mad_piano_keys_corner.rgba16.inc.c", 0x00165060, 26976, 0x000076f0, 1024);
 
 // 0x05007AF0
-ROM_ASSET_LOAD_TEXTURE(mad_piano_seg5_texture_05007AF0, "actors/mad_piano/mad_piano_mouth.rgba16.inc.c", 0x00166c60, 26968, 0x00007af0, 1024);
+ROM_ASSET_LOAD_TEXTURE(mad_piano_seg5_texture_05007AF0, "actors/mad_piano/mad_piano_mouth.rgba16.inc.c", 0x00165060, 26976, 0x00007af0, 1024);
 
 // 0x05007EF0
-ROM_ASSET_LOAD_TEXTURE(mad_piano_seg5_texture_05007EF0, "actors/mad_piano/mad_piano_keys.rgba16.inc.c", 0x00166c60, 26968, 0x00007ef0, 1024);
+ROM_ASSET_LOAD_TEXTURE(mad_piano_seg5_texture_05007EF0, "actors/mad_piano/mad_piano_keys.rgba16.inc.c", 0x00165060, 26976, 0x00007ef0, 1024);
 
 // 0x050082F0
-ROM_ASSET_LOAD_TEXTURE(mad_piano_seg5_texture_050082F0, "actors/mad_piano/mad_piano_keys_edge.rgba16.inc.c", 0x00166c60, 26968, 0x000082f0, 1024);
+ROM_ASSET_LOAD_TEXTURE(mad_piano_seg5_texture_050082F0, "actors/mad_piano/mad_piano_keys_edge.rgba16.inc.c", 0x00165060, 26976, 0x000082f0, 1024);
 
 // 0x050086F0
 static const Lights1 mad_piano_seg5_lights_050086F0 = gdSPDefLights1(
@@ -50,19 +50,19 @@ static const Lights1 mad_piano_seg5_lights_050086F0 = gdSPDefLights1(
 );
 
 // 0x05008708
-ROM_ASSET_LOAD_VTX(mad_piano_seg5_vertex_05008708, 0x00166c60, 26968, 0x00008708, 160);
+ROM_ASSET_LOAD_VTX(mad_piano_seg5_vertex_05008708, 0x00165060, 26976, 0x00008708, 160);
 
 // 0x050087A8
-ROM_ASSET_LOAD_VTX(mad_piano_seg5_vertex_050087A8, 0x00166c60, 26968, 0x000087a8, 240);
+ROM_ASSET_LOAD_VTX(mad_piano_seg5_vertex_050087A8, 0x00165060, 26976, 0x000087a8, 240);
 
 // 0x05008898
-ROM_ASSET_LOAD_VTX(mad_piano_seg5_vertex_05008898, 0x00166c60, 26968, 0x00008898, 240);
+ROM_ASSET_LOAD_VTX(mad_piano_seg5_vertex_05008898, 0x00165060, 26976, 0x00008898, 240);
 
 // 0x05008988
-ROM_ASSET_LOAD_VTX(mad_piano_seg5_vertex_05008988, 0x00166c60, 26968, 0x00008988, 240);
+ROM_ASSET_LOAD_VTX(mad_piano_seg5_vertex_05008988, 0x00165060, 26976, 0x00008988, 240);
 
 // 0x05008A78
-ROM_ASSET_LOAD_VTX(mad_piano_seg5_vertex_05008A78, 0x00166c60, 26968, 0x00008a78, 240);
+ROM_ASSET_LOAD_VTX(mad_piano_seg5_vertex_05008A78, 0x00165060, 26976, 0x00008a78, 240);
 
 // 0x05008B68 - 0x05008BD0
 const Gfx mad_piano_seg5_dl_05008B68[] = {
@@ -149,37 +149,37 @@ static const Lights1 mad_piano_seg5_lights_05008D88 = gdSPDefLights1(
 );
 
 // 0x05008DA0
-ROM_ASSET_LOAD_VTX(mad_piano_seg5_vertex_05008DA0, 0x00166c60, 26968, 0x00008da0, 208);
+ROM_ASSET_LOAD_VTX(mad_piano_seg5_vertex_05008DA0, 0x00165060, 26976, 0x00008da0, 208);
 
 // 0x05008E70
-ROM_ASSET_LOAD_VTX(mad_piano_seg5_vertex_05008E70, 0x00166c60, 26968, 0x00008e70, 240);
+ROM_ASSET_LOAD_VTX(mad_piano_seg5_vertex_05008E70, 0x00165060, 26976, 0x00008e70, 240);
 
 // 0x05008F60
-ROM_ASSET_LOAD_VTX(mad_piano_seg5_vertex_05008F60, 0x00166c60, 26968, 0x00008f60, 240);
+ROM_ASSET_LOAD_VTX(mad_piano_seg5_vertex_05008F60, 0x00165060, 26976, 0x00008f60, 240);
 
 // 0x05009050
-ROM_ASSET_LOAD_VTX(mad_piano_seg5_vertex_05009050, 0x00166c60, 26968, 0x00009050, 256);
+ROM_ASSET_LOAD_VTX(mad_piano_seg5_vertex_05009050, 0x00165060, 26976, 0x00009050, 256);
 
 // 0x05009150
-ROM_ASSET_LOAD_VTX(mad_piano_seg5_vertex_05009150, 0x00166c60, 26968, 0x00009150, 240);
+ROM_ASSET_LOAD_VTX(mad_piano_seg5_vertex_05009150, 0x00165060, 26976, 0x00009150, 240);
 
 // 0x05009240
-ROM_ASSET_LOAD_VTX(mad_piano_seg5_vertex_05009240, 0x00166c60, 26968, 0x00009240, 240);
+ROM_ASSET_LOAD_VTX(mad_piano_seg5_vertex_05009240, 0x00165060, 26976, 0x00009240, 240);
 
 // 0x05009330
-ROM_ASSET_LOAD_VTX(mad_piano_seg5_vertex_05009330, 0x00166c60, 26968, 0x00009330, 192);
+ROM_ASSET_LOAD_VTX(mad_piano_seg5_vertex_05009330, 0x00165060, 26976, 0x00009330, 192);
 
 // 0x050093F0
-ROM_ASSET_LOAD_VTX(mad_piano_seg5_vertex_050093F0, 0x00166c60, 26968, 0x000093f0, 64);
+ROM_ASSET_LOAD_VTX(mad_piano_seg5_vertex_050093F0, 0x00165060, 26976, 0x000093f0, 64);
 
 // 0x05009430
-ROM_ASSET_LOAD_VTX(mad_piano_seg5_vertex_05009430, 0x00166c60, 26968, 0x00009430, 64);
+ROM_ASSET_LOAD_VTX(mad_piano_seg5_vertex_05009430, 0x00165060, 26976, 0x00009430, 64);
 
 // 0x05009470
-ROM_ASSET_LOAD_VTX(mad_piano_seg5_vertex_05009470, 0x00166c60, 26968, 0x00009470, 128);
+ROM_ASSET_LOAD_VTX(mad_piano_seg5_vertex_05009470, 0x00165060, 26976, 0x00009470, 128);
 
 // 0x050094F0
-ROM_ASSET_LOAD_VTX(mad_piano_seg5_vertex_050094F0, 0x00166c60, 26968, 0x000094f0, 160);
+ROM_ASSET_LOAD_VTX(mad_piano_seg5_vertex_050094F0, 0x00165060, 26976, 0x000094f0, 160);
 
 // 0x05009590 - 0x050096C8
 const Gfx mad_piano_seg5_dl_05009590[] = {

@@ -26,43 +26,43 @@ UNUSED static const Lights1 wiggler_head_lights_unused2 = gdSPDefLights1(
 );
 
 // 0x0500C8D8
-ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500C8D8, 0x00180bb0, 29674, 0x0000b278, 256);
+ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500C8D8, 0x0017ef80, 29680, 0x0000b278, 256);
 
 // 0x0500C9D8
-ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500C9D8, 0x00180bb0, 29674, 0x0000b378, 256);
+ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500C9D8, 0x0017ef80, 29680, 0x0000b378, 256);
 
 // 0x0500CAD8
-ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500CAD8, 0x00180bb0, 29674, 0x0000b478, 256);
+ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500CAD8, 0x0017ef80, 29680, 0x0000b478, 256);
 
 // 0x0500CBD8
-ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500CBD8, 0x00180bb0, 29674, 0x0000b578, 64);
+ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500CBD8, 0x0017ef80, 29680, 0x0000b578, 64);
 
 // 0x0500CC18
-ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500CC18, 0x00180bb0, 29674, 0x0000cc18, 240);
+ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500CC18, 0x0017ef80, 29680, 0x0000cc18, 240);
 
 // 0x0500CD08
-ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500CD08, 0x00180bb0, 29674, 0x0000cd08, 240);
+ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500CD08, 0x0017ef80, 29680, 0x0000cd08, 240);
 
 // 0x0500CDF8
-ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500CDF8, 0x00180bb0, 29674, 0x0000b798, 256);
+ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500CDF8, 0x0017ef80, 29680, 0x0000b798, 256);
 
 // 0x0500CEF8
-ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500CEF8, 0x00180bb0, 29674, 0x0000b898, 256);
+ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500CEF8, 0x0017ef80, 29680, 0x0000b898, 256);
 
 // 0x0500CFF8
-ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500CFF8, 0x00180bb0, 29674, 0x0000cff8, 256);
+ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500CFF8, 0x0017ef80, 29680, 0x0000cff8, 256);
 
 // 0x0500D0F8
-ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500D0F8, 0x00180bb0, 29674, 0x0000d0f8, 64);
+ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500D0F8, 0x0017ef80, 29680, 0x0000d0f8, 64);
 
 // 0x0500D138
-ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500D138, 0x00180bb0, 29674, 0x0000d138, 240);
+ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500D138, 0x0017ef80, 29680, 0x0000d138, 240);
 
 // 0x0500D228
-ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500D228, 0x00180bb0, 29674, 0x0000d228, 240);
+ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500D228, 0x0017ef80, 29680, 0x0000d228, 240);
 
 // Unused vertices? what are these? [D318]
-ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500D318, 0x00180bb0, 29674, 0x0000d318, 2304);
+ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500D318, 0x0017ef80, 29680, 0x0000d318, 2304);
 
 // 0x0500DC18 - 0x0500DD70
 const Gfx wiggler_seg5_dl_0500DC18[] = {
@@ -183,10 +183,10 @@ const Gfx wiggler_seg5_dl_0500E060[] = {
 };
 
 // 0x0500E0E8
-ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500E0E8, 0x00180bb0, 29674, 0x0000e0e8, 64);
+ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500E0E8, 0x0017ef80, 29680, 0x0000e0e8, 64);
 
 // 0x0500E128
-ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500E128, 0x00180bb0, 29674, 0x0000e128, 64);
+ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500E128, 0x0017ef80, 29680, 0x0000e128, 64);
 
 // 0x0500E168 - 0x0500E1A0
 const Gfx wiggler_seg5_dl_0500E168[] = {
@@ -228,7 +228,7 @@ const Gfx wiggler_seg5_dl_0500E1D8[] = {
 };
 
 // 0x0500E250
-ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500E250, 0x00180bb0, 29674, 0x0000e250, 96);
+ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500E250, 0x0017ef80, 29680, 0x0000e250, 96);
 
 // 0x0500E2B0 - 0x0500E2F8
 const Gfx wiggler_seg5_dl_0500E2B0[] = {
@@ -260,7 +260,7 @@ const Gfx wiggler_seg5_dl_0500E2F8[] = {
 };
 
 // 0x0500E368
-ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500E368, 0x00180bb0, 29674, 0x0000e368, 128);
+ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500E368, 0x0017ef80, 29680, 0x0000e368, 128);
 
 // 0x0500E3E8 - 0x0500E430
 const Gfx wiggler_seg5_dl_0500E3E8[] = {
@@ -292,7 +292,7 @@ const Gfx wiggler_seg5_dl_0500E430[] = {
 };
 
 // 0x0500E4A0
-ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500E4A0, 0x00180bb0, 29674, 0x0000e4a0, 64);
+ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500E4A0, 0x0017ef80, 29680, 0x0000e4a0, 64);
 
 // 0x0500E4E0 - 0x0500E518
 const Gfx wiggler_seg5_dl_0500E4E0[] = {
@@ -323,10 +323,10 @@ const Gfx wiggler_seg5_dl_0500E518[] = {
 };
 
 // 0x0500E588
-ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500E588, 0x00180bb0, 29674, 0x0000e588, 64);
+ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500E588, 0x0017ef80, 29680, 0x0000e588, 64);
 
 // 0x0500E5C8
-ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500E5C8, 0x00180bb0, 29674, 0x0000e5c8, 64);
+ROM_ASSET_LOAD_VTX(wiggler_seg5_vertex_0500E5C8, 0x0017ef80, 29680, 0x0000e5c8, 64);
 
 // 0x0500E608 - 0x0500E640
 const Gfx wiggler_seg5_dl_0500E608[] = {

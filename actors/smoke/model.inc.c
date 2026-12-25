@@ -2,10 +2,10 @@
 // Smoke
 
 // 0x05007280
-ROM_ASSET_LOAD_VTX(smoke_seg5_vertex_05007280, 0x001521d0, 57608, 0x00007280, 64);
+ROM_ASSET_LOAD_VTX(smoke_seg5_vertex_05007280, 0x001505d0, 57616, 0x00007280, 64);
 
 // 0x050072C0
-ROM_ASSET_LOAD_TEXTURE(smoke_seg5_texture_050072C0, "actors/smoke/smoke.ia16.inc.c", 0x001521d0, 57608, 0x000072c0, 2048);
+ROM_ASSET_LOAD_TEXTURE(smoke_seg5_texture_050072C0, "actors/smoke/smoke.ia16.inc.c", 0x001505d0, 57616, 0x000072c0, 2048);
 
 // 0x05007AC0 - 0x05007AF8
 const Gfx smoke_seg5_dl_05007AC0[] = {

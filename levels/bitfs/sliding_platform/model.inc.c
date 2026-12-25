@@ -1,9 +1,9 @@
 #include "pc/rom_assets.h"
 // 0x070113A8 - 0x070114A8
-ROM_ASSET_LOAD_VTX(bitfs_seg7_vertex_070113A8, 0x004614d0, 37742, 0x000113a8, 256);
+ROM_ASSET_LOAD_VTX(bitfs_seg7_vertex_070113A8, 0x0045f410, 37744, 0x000113a8, 256);
 
 // 0x070114A8 - 0x070114E8
-ROM_ASSET_LOAD_VTX(bitfs_seg7_vertex_070114A8, 0x004614d0, 37742, 0x000114a8, 64);
+ROM_ASSET_LOAD_VTX(bitfs_seg7_vertex_070114A8, 0x0045f410, 37744, 0x000114a8, 64);
 
 // 0x070114E8 - 0x07011568
 static const Gfx bitfs_seg7_dl_070114E8[] = {

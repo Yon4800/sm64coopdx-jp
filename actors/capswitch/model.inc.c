@@ -38,13 +38,13 @@ static const Lights1 capswitch_seg5_lights_05001C30 = gdSPDefLights1(
 );
 
 // 0x05001C48
-ROM_ASSET_LOAD_TEXTURE(capswitch_seg5_texture_05001C48, "actors/capswitch/cap_switch_head.ia16.inc.c", 0x00165a50, 4471, 0x00001c48, 4096);
+ROM_ASSET_LOAD_TEXTURE(capswitch_seg5_texture_05001C48, "actors/capswitch/cap_switch_head.ia16.inc.c", 0x00163e50, 4480, 0x00001c48, 4096);
 
 // 0x05002C48
-ROM_ASSET_LOAD_TEXTURE(capswitch_seg5_texture_05002C48, "actors/capswitch/cap_switch_base.rgba16.inc.c", 0x00165a50, 4471, 0x00002c48, 128);
+ROM_ASSET_LOAD_TEXTURE(capswitch_seg5_texture_05002C48, "actors/capswitch/cap_switch_base.rgba16.inc.c", 0x00163e50, 4480, 0x00002c48, 128);
 
 // 0x05002CC8
-ROM_ASSET_LOAD_VTX(capswitch_seg5_vertex_05002CC8, 0x00165a50, 4471, 0x00002cc8, 192);
+ROM_ASSET_LOAD_VTX(capswitch_seg5_vertex_05002CC8, 0x00163e50, 4480, 0x00002cc8, 192);
 
 // 0x05002D88 - 0x05002E00
 const Gfx capswitch_seg5_dl_05002D88[] = {
@@ -78,10 +78,10 @@ const Gfx cap_switch_exclamation_seg5_dl_05002E00[] = {
 };
 
 // 0x05002E60
-ROM_ASSET_LOAD_VTX(capswitch_seg5_vertex_05002E60, 0x00165a50, 4471, 0x00002e60, 256);
+ROM_ASSET_LOAD_VTX(capswitch_seg5_vertex_05002E60, 0x00163e50, 4480, 0x00002e60, 256);
 
 // 0x05002F60
-ROM_ASSET_LOAD_VTX(capswitch_seg5_vertex_05002F60, 0x00165a50, 4471, 0x00002f60, 192);
+ROM_ASSET_LOAD_VTX(capswitch_seg5_vertex_05002F60, 0x00163e50, 4480, 0x00002f60, 192);
 
 // 0x05003020 - 0x05003120
 const Gfx capswitch_seg5_dl_05003020[] = {
@@ -125,7 +125,7 @@ const Gfx cap_switch_base_seg5_dl_05003120[] = {
 };
 
 //0x05003180
-ROM_ASSET_LOAD_VTX(capswitch_seg5_vertex_05003180, 0x00165a50, 4471, 0x00003180, 256);
+ROM_ASSET_LOAD_VTX(capswitch_seg5_vertex_05003180, 0x00163e50, 4480, 0x00003180, 256);
 
 // 0x05003280 - 0x05003350
 const Gfx capswitch_seg5_dl_05003280[] = {

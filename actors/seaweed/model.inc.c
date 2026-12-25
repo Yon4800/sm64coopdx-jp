@@ -8,19 +8,19 @@ static const Lights1 seaweed_seg6_lights_06007DF8 = gdSPDefLights1(
 );
 
 // 0x06007E10
-ROM_ASSET_LOAD_TEXTURE(seaweed_seg6_texture_06007E10, "actors/seaweed/seaweed_tip.rgba16.inc.c", 0x001b9cc0, 41188, 0x00007e10, 2048);
+ROM_ASSET_LOAD_TEXTURE(seaweed_seg6_texture_06007E10, "actors/seaweed/seaweed_tip.rgba16.inc.c", 0x001b8010, 41200, 0x00007e10, 2048);
 
 // 0x06008610
-ROM_ASSET_LOAD_TEXTURE(seaweed_seg6_texture_06008610, "actors/seaweed/seaweed_upper_center.rgba16.inc.c", 0x001b9cc0, 41188, 0x00008610, 2048);
+ROM_ASSET_LOAD_TEXTURE(seaweed_seg6_texture_06008610, "actors/seaweed/seaweed_upper_center.rgba16.inc.c", 0x001b8010, 41200, 0x00008610, 2048);
 
 // 0x06008E10
-ROM_ASSET_LOAD_TEXTURE(seaweed_seg6_texture_06008E10, "actors/seaweed/seaweed_lower_center.rgba16.inc.c", 0x001b9cc0, 41188, 0x00008e10, 2048);
+ROM_ASSET_LOAD_TEXTURE(seaweed_seg6_texture_06008E10, "actors/seaweed/seaweed_lower_center.rgba16.inc.c", 0x001b8010, 41200, 0x00008e10, 2048);
 
 // 0x06009610
-ROM_ASSET_LOAD_TEXTURE(seaweed_seg6_texture_06009610, "actors/seaweed/seaweed_base.rgba16.inc.c", 0x001b9cc0, 41188, 0x00009610, 2048);
+ROM_ASSET_LOAD_TEXTURE(seaweed_seg6_texture_06009610, "actors/seaweed/seaweed_base.rgba16.inc.c", 0x001b8010, 41200, 0x00009610, 2048);
 
 // 0x06009E10
-ROM_ASSET_LOAD_VTX(seaweed_seg6_vertex_06009E10, 0x001b9cc0, 41188, 0x00009e10, 64);
+ROM_ASSET_LOAD_VTX(seaweed_seg6_vertex_06009E10, 0x001b8010, 41200, 0x00009e10, 64);
 
 // 0x06009E50 - 0x06009E98
 const Gfx seaweed_seg6_dl_06009E50[] = {
@@ -53,7 +53,7 @@ const Gfx seaweed_seg6_dl_06009E98[] = {
 };
 
 // 0x06009F08
-ROM_ASSET_LOAD_VTX(seaweed_seg6_vertex_06009F08, 0x001b9cc0, 41188, 0x00009f08, 64);
+ROM_ASSET_LOAD_VTX(seaweed_seg6_vertex_06009F08, 0x001b8010, 41200, 0x00009f08, 64);
 
 // 0x06009F48 - 0x06009F90
 const Gfx seaweed_seg6_dl_06009F48[] = {
@@ -86,7 +86,7 @@ const Gfx seaweed_seg6_dl_06009F90[] = {
 };
 
 // 0x0600A000
-ROM_ASSET_LOAD_VTX(seaweed_seg6_vertex_0600A000, 0x001b9cc0, 41188, 0x0000a000, 64);
+ROM_ASSET_LOAD_VTX(seaweed_seg6_vertex_0600A000, 0x001b8010, 41200, 0x0000a000, 64);
 
 // 0x0600A040 - 0x0600A088
 const Gfx seaweed_seg6_dl_0600A040[] = {
@@ -119,7 +119,7 @@ const Gfx seaweed_seg6_dl_0600A088[] = {
 };
 
 // 0x0600A0F8
-ROM_ASSET_LOAD_VTX(seaweed_seg6_vertex_0600A0F8, 0x001b9cc0, 41188, 0x0000a0f8, 64);
+ROM_ASSET_LOAD_VTX(seaweed_seg6_vertex_0600A0F8, 0x001b8010, 41200, 0x0000a0f8, 64);
 
 // 0x0600A138 - 0x0600A180
 const Gfx seaweed_seg6_dl_0600A138[] = {

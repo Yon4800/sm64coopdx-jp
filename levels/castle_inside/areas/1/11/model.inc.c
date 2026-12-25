@@ -1,6 +1,6 @@
 #include "pc/rom_assets.h"
 // 0x07031608 - 0x070316C8
-ROM_ASSET_LOAD_VTX(inside_castle_seg7_vertex_07031608, 0x00396340, 232834, 0x00031608, 192);
+ROM_ASSET_LOAD_VTX(inside_castle_seg7_vertex_07031608, 0x003948d0, 231536, 0x00031608, 192);
 
 // 0x070316C8 - 0x07031720
 static const Gfx inside_castle_seg7_dl_070316C8[] = {

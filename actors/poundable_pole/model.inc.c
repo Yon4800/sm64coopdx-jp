@@ -8,22 +8,22 @@ static const Lights1 poundable_pole_seg6_lights_06001038 = gdSPDefLights1(
 );
 
 // 0x06001050
-ROM_ASSET_LOAD_TEXTURE(poundable_pole_seg6_texture_06001050, "actors/poundable_pole/poundable_pole_top.rgba16.inc.c", 0x001c4230, 80474, 0x00001050, 2048);
+ROM_ASSET_LOAD_TEXTURE(poundable_pole_seg6_texture_06001050, "actors/poundable_pole/poundable_pole_top.rgba16.inc.c", 0x001c2580, 80480, 0x00001050, 2048);
 
 // 0x06001850
-ROM_ASSET_LOAD_TEXTURE(poundable_pole_seg6_texture_06001850, "actors/poundable_pole/poundable_pole_side.rgba16.inc.c", 0x001c4230, 80474, 0x00001850, 2048);
+ROM_ASSET_LOAD_TEXTURE(poundable_pole_seg6_texture_06001850, "actors/poundable_pole/poundable_pole_side.rgba16.inc.c", 0x001c2580, 80480, 0x00001850, 2048);
 
 // 0x06002050
-ROM_ASSET_LOAD_VTX(poundable_pole_seg6_vertex_06002050, 0x001c4230, 80474, 0x00002050, 128);
+ROM_ASSET_LOAD_VTX(poundable_pole_seg6_vertex_06002050, 0x001c2580, 80480, 0x00002050, 128);
 
 // 0x060020D0
-ROM_ASSET_LOAD_VTX(poundable_pole_seg6_vertex_060020D0, 0x001c4230, 80474, 0x000020d0, 240);
+ROM_ASSET_LOAD_VTX(poundable_pole_seg6_vertex_060020D0, 0x001c2580, 80480, 0x000020d0, 240);
 
 // 0x060021C0
-ROM_ASSET_LOAD_VTX(poundable_pole_seg6_vertex_060021C0, 0x001c4230, 80474, 0x000021c0, 240);
+ROM_ASSET_LOAD_VTX(poundable_pole_seg6_vertex_060021C0, 0x001c2580, 80480, 0x000021c0, 240);
 
 // 0x060022B0
-ROM_ASSET_LOAD_VTX(poundable_pole_seg6_vertex_060022B0, 0x001c4230, 80474, 0x000022b0, 64);
+ROM_ASSET_LOAD_VTX(poundable_pole_seg6_vertex_060022B0, 0x001c2580, 80480, 0x000022b0, 64);
 
 // 0x060022F0 - 0x06002358
 const Gfx poundable_pole_seg6_dl_060022F0[] = {

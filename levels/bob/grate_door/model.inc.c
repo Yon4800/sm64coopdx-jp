@@ -1,6 +1,6 @@
 #include "pc/rom_assets.h"
 // 0x0700E810 - 0x0700E860
-ROM_ASSET_LOAD_VTX(bob_seg7_vertex_0700E810, 0x003fc2b0, 38830, 0x0000e810, 80);
+ROM_ASSET_LOAD_VTX(bob_seg7_vertex_0700E810, 0x003fa310, 38832, 0x0000e810, 80);
 
 // 0x0700E860 - 0x0700E8A0
 static const Gfx bob_seg7_dl_0700E860[] = {

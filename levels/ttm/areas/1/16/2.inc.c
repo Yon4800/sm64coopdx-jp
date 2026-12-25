@@ -1,6 +1,6 @@
 #include "pc/rom_assets.h"
 // 0x0700EB40 - 0x0700EC00
-ROM_ASSET_LOAD_VTX(ttm_seg7_vertex_0700EB40, 0x004d1910, 104662, 0x0000eb40, 192);
+ROM_ASSET_LOAD_VTX(ttm_seg7_vertex_0700EB40, 0x004cf8b0, 104672, 0x0000eb40, 192);
 
 // 0x0700EC00 - 0x0700EC58
 static const Gfx ttm_seg7_dl_0700EC00[] = {

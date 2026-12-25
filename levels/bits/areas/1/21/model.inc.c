@@ -1,9 +1,9 @@
 #include "pc/rom_assets.h"
 // 0x07012B80 - 0x07012C80
-ROM_ASSET_LOAD_VTX(bits_seg7_vertex_07012B80, 0x0046c3a0, 47442, 0x00012b80, 256);
+ROM_ASSET_LOAD_VTX(bits_seg7_vertex_07012B80, 0x0046a2e0, 47424, 0x00012b80, 256);
 
 // 0x07012C80 - 0x07012CC0
-ROM_ASSET_LOAD_VTX(bits_seg7_vertex_07012C80, 0x0046c3a0, 47442, 0x00012c80, 64);
+ROM_ASSET_LOAD_VTX(bits_seg7_vertex_07012C80, 0x0046a2e0, 47424, 0x00012c80, 64);
 
 // 0x07012CC0 - 0x07012D40
 static const Gfx bits_seg7_dl_07012CC0[] = {

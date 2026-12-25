@@ -14,61 +14,61 @@ static const Lights1 haunted_cage_seg5_lights_0500C270 = gdSPDefLights1(
 );
 
 // 0x0500C288
-ROM_ASSET_LOAD_TEXTURE(haunted_cage_seg5_texture_0500C288, "actors/haunted_cage/bbh_cage_floor.rgba16.inc.c", 0x00166c60, 26968, 0x0000c288, 2048);
+ROM_ASSET_LOAD_TEXTURE(haunted_cage_seg5_texture_0500C288, "actors/haunted_cage/bbh_cage_floor.rgba16.inc.c", 0x00165060, 26976, 0x0000c288, 2048);
 
 // 0x0500CA88
-ROM_ASSET_LOAD_TEXTURE(haunted_cage_seg5_texture_0500CA88, "actors/haunted_cage/bbh_cage_double_ornament.rgba16.inc.c", 0x00166c60, 26968, 0x0000ca88, 2048);
+ROM_ASSET_LOAD_TEXTURE(haunted_cage_seg5_texture_0500CA88, "actors/haunted_cage/bbh_cage_double_ornament.rgba16.inc.c", 0x00165060, 26976, 0x0000ca88, 2048);
 
 // 0x0500D288
-ROM_ASSET_LOAD_TEXTURE(haunted_cage_seg5_texture_0500D288, "actors/haunted_cage/bbh_cage_ornament.rgba16.inc.c", 0x00166c60, 26968, 0x0000d288, 1024);
+ROM_ASSET_LOAD_TEXTURE(haunted_cage_seg5_texture_0500D288, "actors/haunted_cage/bbh_cage_ornament.rgba16.inc.c", 0x00165060, 26976, 0x0000d288, 1024);
 
 // 0x0500D688
-ROM_ASSET_LOAD_TEXTURE(haunted_cage_seg5_texture_0500D688, "actors/haunted_cage/bbh_cage_wooden_base.rgba16.inc.c", 0x00166c60, 26968, 0x0000d688, 1024);
+ROM_ASSET_LOAD_TEXTURE(haunted_cage_seg5_texture_0500D688, "actors/haunted_cage/bbh_cage_wooden_base.rgba16.inc.c", 0x00165060, 26976, 0x0000d688, 1024);
 
 // 0x0500DA88
-ROM_ASSET_LOAD_TEXTURE(haunted_cage_seg5_texture_0500DA88, "actors/haunted_cage/bbh_cage_bars.rgba16.inc.c", 0x00166c60, 26968, 0x0000da88, 2048);
+ROM_ASSET_LOAD_TEXTURE(haunted_cage_seg5_texture_0500DA88, "actors/haunted_cage/bbh_cage_bars.rgba16.inc.c", 0x00165060, 26976, 0x0000da88, 2048);
 
 // possibly garbage. does not at all appear to be a texture and is unreferenced
 // also could be some sort of shader mask from much earlier in development, considering
 // Big Boo's Haunt was a very very early level.
 // 0x0500E288
-ROM_ASSET_LOAD_TEXTURE(haunted_cage_seg5_texture_0500E288, "actors/haunted_cage/bbh_cage_garbage.rgba16.inc.c", 0x00166c60, 26968, 0x0000e288, 2048);
+ROM_ASSET_LOAD_TEXTURE(haunted_cage_seg5_texture_0500E288, "actors/haunted_cage/bbh_cage_garbage.rgba16.inc.c", 0x00165060, 26976, 0x0000e288, 2048);
 
 // 0x0500EA88
-ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500EA88, 0x00166c60, 26968, 0x0000ea88, 240);
+ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500EA88, 0x00165060, 26976, 0x0000ea88, 240);
 
 // 0x0500EB78
-ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500EB78, 0x00166c60, 26968, 0x0000eb78, 240);
+ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500EB78, 0x00165060, 26976, 0x0000eb78, 240);
 
 // 0x0500EC68
-ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500EC68, 0x00166c60, 26968, 0x0000ec68, 96);
+ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500EC68, 0x00165060, 26976, 0x0000ec68, 96);
 
 // 0x0500ECC8
-ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500ECC8, 0x00166c60, 26968, 0x0000ecc8, 240);
+ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500ECC8, 0x00165060, 26976, 0x0000ecc8, 240);
 
 // 0x0500EDB8
-ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500EDB8, 0x00166c60, 26968, 0x0000edb8, 224);
+ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500EDB8, 0x00165060, 26976, 0x0000edb8, 224);
 
 // 0x0500EE98
-ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500EE98, 0x00166c60, 26968, 0x0000ee98, 240);
+ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500EE98, 0x00165060, 26976, 0x0000ee98, 240);
 
 // 0x0500EF88
-ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500EF88, 0x00166c60, 26968, 0x0000ef88, 128);
+ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500EF88, 0x00165060, 26976, 0x0000ef88, 128);
 
 // 0x0500F008
-ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500F008, 0x00166c60, 26968, 0x0000f008, 256);
+ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500F008, 0x00165060, 26976, 0x0000f008, 256);
 
 // 0x0500F108
-ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500F108, 0x00166c60, 26968, 0x0000f108, 256);
+ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500F108, 0x00165060, 26976, 0x0000f108, 256);
 
 // 0x0500F208
-ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500F208, 0x00166c60, 26968, 0x0000f208, 256);
+ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500F208, 0x00165060, 26976, 0x0000f208, 256);
 
 // 0x0500F308
-ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500F308, 0x00166c60, 26968, 0x0000f308, 256);
+ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500F308, 0x00165060, 26976, 0x0000f308, 256);
 
 // 0x0500F408
-ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500F408, 0x00166c60, 26968, 0x0000f408, 192);
+ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500F408, 0x00165060, 26976, 0x0000f408, 192);
 
 // 0x0500F4C8 - 0x0500F660
 const Gfx haunted_cage_seg5_dl_0500F4C8[] = {
@@ -180,13 +180,13 @@ static const Lights1 haunted_cage_seg5_lights_0500F888 = gdSPDefLights1(
 );
 
 // 0x0500F8A0
-ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500F8A0, 0x00166c60, 26968, 0x0000f8a0, 240);
+ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500F8A0, 0x00165060, 26976, 0x0000f8a0, 240);
 
 // 0x0500F990
-ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500F990, 0x00166c60, 26968, 0x0000f990, 240);
+ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500F990, 0x00165060, 26976, 0x0000f990, 240);
 
 // 0x0500FA80
-ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500FA80, 0x00166c60, 26968, 0x0000fa80, 192);
+ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500FA80, 0x00165060, 26976, 0x0000fa80, 192);
 
 // 0x0500FB40 - 0x0500FC28
 const Gfx haunted_cage_seg5_dl_0500FB40[] = {
@@ -237,16 +237,16 @@ static const Lights1 haunted_cage_seg5_lights_0500FC98 = gdSPDefLights1(
 );
 
 // 0x0500FCB0
-ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500FCB0, 0x00166c60, 26968, 0x0000fcb0, 240);
+ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500FCB0, 0x00165060, 26976, 0x0000fcb0, 240);
 
 // 0x0500FDA0
-ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500FDA0, 0x00166c60, 26968, 0x0000fda0, 224);
+ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500FDA0, 0x00165060, 26976, 0x0000fda0, 224);
 
 // 0x0500FE80
-ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500FE80, 0x00166c60, 26968, 0x0000fe80, 256);
+ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500FE80, 0x00165060, 26976, 0x0000fe80, 256);
 
 // 0x0500FF80
-ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500FF80, 0x00166c60, 26968, 0x0000ff80, 112);
+ROM_ASSET_LOAD_VTX(haunted_cage_seg5_vertex_0500FF80, 0x00165060, 26976, 0x0000ff80, 112);
 
 // 0x0500FFF0 - 0x05010100
 const Gfx haunted_cage_seg5_dl_0500FFF0[] = {

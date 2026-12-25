@@ -2,7 +2,7 @@
 // Mips
 
 // 0x0600FB80
-ROM_ASSET_LOAD_TEXTURE(mips_seg6_texture_0600FB80, "actors/mips/mips_eyes.rgba16.inc.c", 0x001d8310, 51422, 0x0000fc70, 2048);
+ROM_ASSET_LOAD_TEXTURE(mips_seg6_texture_0600FB80, "actors/mips/mips_eyes.rgba16.inc.c", 0x001d6660, 51392, 0x0000fb80, 2048);
 
 // 0x06010380
 static const Lights1 mips_seg6_lights_06010380 = gdSPDefLights1(
@@ -17,16 +17,16 @@ static const Lights1 mips_seg6_lights_06010398 = gdSPDefLights1(
 );
 
 // 0x060103B0
-ROM_ASSET_LOAD_VTX(mips_seg6_vertex_060103B0, 0x001d8310, 51422, 0x000104a0, 256);
+ROM_ASSET_LOAD_VTX(mips_seg6_vertex_060103B0, 0x001d6660, 51392, 0x000103b0, 256);
 
 // 0x060104B0
-ROM_ASSET_LOAD_VTX(mips_seg6_vertex_060104B0, 0x001d8310, 51422, 0x000105a0, 208);
+ROM_ASSET_LOAD_VTX(mips_seg6_vertex_060104B0, 0x001d6660, 51392, 0x000104b0, 208);
 
 // 0x06010580
-ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06010580, 0x001d8310, 51422, 0x00010670, 64);
+ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06010580, 0x001d6660, 51392, 0x00010580, 64);
 
 // 0x060105C0
-ROM_ASSET_LOAD_VTX(mips_seg6_vertex_060105C0, 0x001d8310, 51422, 0x000106b0, 64);
+ROM_ASSET_LOAD_VTX(mips_seg6_vertex_060105C0, 0x001d6660, 51392, 0x000105c0, 64);
 
 // 0x06010600 - 0x06010748
 const Gfx mips_seg6_dl_06010600[] = {
@@ -96,13 +96,13 @@ static const Lights1 mips_seg6_lights_06010820 = gdSPDefLights1(
 );
 
 // 0x06010838
-ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06010838, 0x001d8310, 51422, 0x00010928, 240);
+ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06010838, 0x001d6660, 51392, 0x00010838, 240);
 
 // 0x06010928
-ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06010928, 0x001d8310, 51422, 0x00010a18, 240);
+ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06010928, 0x001d6660, 51392, 0x00010928, 240);
 
 // 0x06010A18
-ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06010A18, 0x001d8310, 51422, 0x00010b08, 128);
+ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06010A18, 0x001d6660, 51392, 0x00010a18, 128);
 
 // 0x06010A98 - 0x06010C40
 const Gfx mips_seg6_dl_06010A98[] = {
@@ -169,10 +169,10 @@ static const Lights1 mips_seg6_lights_06010CB8 = gdSPDefLights1(
 );
 
 // 0x06010CD0
-ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06010CD0, 0x001d8310, 51422, 0x00010dc0, 96);
+ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06010CD0, 0x001d6660, 51392, 0x00010cd0, 96);
 
 // 0x06010D30
-ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06010D30, 0x001d8310, 51422, 0x00010e20, 128);
+ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06010D30, 0x001d6660, 51392, 0x00010d30, 128);
 
 // 0x06010DB0 - 0x06010E60
 const Gfx mips_seg6_dl_06010DB0[] = {
@@ -229,13 +229,13 @@ static const Lights1 mips_seg6_lights_06010EF0 = gdSPDefLights1(
 );
 
 // 0x06010F08
-ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06010F08, 0x001d8310, 51422, 0x00010ff8, 80);
+ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06010F08, 0x001d6660, 51392, 0x00010f08, 80);
 
 // 0x06010F58
-ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06010F58, 0x001d8310, 51422, 0x00011048, 48);
+ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06010F58, 0x001d6660, 51392, 0x00010f58, 48);
 
 // 0x06010F88
-ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06010F88, 0x001d8310, 51422, 0x00011078, 112);
+ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06010F88, 0x001d6660, 51392, 0x00010f88, 112);
 
 // 0x06010FF8 - 0x060110B0
 const Gfx mips_seg6_dl_06010FF8[] = {
@@ -289,10 +289,10 @@ static const Lights1 mips_seg6_lights_06011128 = gdSPDefLights1(
 );
 
 // 0x06011140
-ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06011140, 0x001d8310, 51422, 0x00011230, 96);
+ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06011140, 0x001d6660, 51392, 0x00011140, 96);
 
 // 0x060111A0
-ROM_ASSET_LOAD_VTX(mips_seg6_vertex_060111A0, 0x001d8310, 51422, 0x00011290, 160);
+ROM_ASSET_LOAD_VTX(mips_seg6_vertex_060111A0, 0x001d6660, 51392, 0x000111a0, 160);
 
 // 0x06011240 - 0x06011310
 const Gfx mips_seg6_dl_06011240[] = {
@@ -345,10 +345,10 @@ static const Lights1 mips_seg6_lights_06011388 = gdSPDefLights1(
 );
 
 // 0x060113A0
-ROM_ASSET_LOAD_VTX(mips_seg6_vertex_060113A0, 0x001d8310, 51422, 0x00011490, 80);
+ROM_ASSET_LOAD_VTX(mips_seg6_vertex_060113A0, 0x001d6660, 51392, 0x000113a0, 80);
 
 // 0x060113F0
-ROM_ASSET_LOAD_VTX(mips_seg6_vertex_060113F0, 0x001d8310, 51422, 0x000114e0, 128);
+ROM_ASSET_LOAD_VTX(mips_seg6_vertex_060113F0, 0x001d6660, 51392, 0x000113f0, 128);
 
 // 0x06011470 - 0x06011520
 const Gfx mips_seg6_dl_06011470[] = {
@@ -400,10 +400,10 @@ static const Lights1 mips_seg6_lights_06011598 = gdSPDefLights1(
 );
 
 // 0x060115B0
-ROM_ASSET_LOAD_VTX(mips_seg6_vertex_060115B0, 0x001d8310, 51422, 0x000116a0, 96);
+ROM_ASSET_LOAD_VTX(mips_seg6_vertex_060115B0, 0x001d6660, 51392, 0x000115b0, 96);
 
 // 0x06011610
-ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06011610, 0x001d8310, 51422, 0x00011700, 160);
+ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06011610, 0x001d6660, 51392, 0x00011610, 160);
 
 // 0x060116B0 - 0x06011780
 const Gfx mips_seg6_dl_060116B0[] = {
@@ -456,10 +456,10 @@ static const Lights1 mips_seg6_lights_060117F8 = gdSPDefLights1(
 );
 
 // 0x06011810
-ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06011810, 0x001d8310, 51422, 0x00011900, 80);
+ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06011810, 0x001d6660, 51392, 0x00011810, 80);
 
 // 0x06011860
-ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06011860, 0x001d8310, 51422, 0x00011950, 128);
+ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06011860, 0x001d6660, 51392, 0x00011860, 128);
 
 // 0x060118E0 - 0x06011990
 const Gfx mips_seg6_dl_060118E0[] = {
@@ -511,10 +511,10 @@ static const Lights1 mips_seg6_lights_06011A08 = gdSPDefLights1(
 );
 
 // 0x06011A20
-ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06011A20, 0x001d8310, 51422, 0x00011b10, 96);
+ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06011A20, 0x001d6660, 51392, 0x00011a20, 96);
 
 // 0x06011A80
-ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06011A80, 0x001d8310, 51422, 0x00011b70, 128);
+ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06011A80, 0x001d6660, 51392, 0x00011a80, 128);
 
 // 0x06011B00 - 0x06011BB0
 const Gfx mips_seg6_dl_06011B00[] = {
@@ -565,10 +565,10 @@ static const Lights1 mips_seg6_lights_06011C28 = gdSPDefLights1(
 );
 
 // 0x06011C40
-ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06011C40, 0x001d8310, 51422, 0x00011d30, 96);
+ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06011C40, 0x001d6660, 51392, 0x00011c40, 96);
 
 // 0x06011CA0
-ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06011CA0, 0x001d8310, 51422, 0x00011d90, 112);
+ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06011CA0, 0x001d6660, 51392, 0x00011ca0, 112);
 
 // 0x06011D10 - 0x06011DB0
 const Gfx mips_seg6_dl_06011D10[] = {
@@ -612,7 +612,7 @@ static const Lights1 mips_seg6_lights_06011E10 = gdSPDefLights1(
 );
 
 // 0x06011E28
-ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06011E28, 0x001d8310, 51422, 0x00011f18, 96);
+ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06011E28, 0x001d6660, 51392, 0x00011e28, 96);
 
 // 0x06011E88 - 0x06011ED8
 const Gfx mips_seg6_dl_06011E88[] = {
@@ -640,7 +640,7 @@ static const Lights1 mips_seg6_lights_06011EF8 = gdSPDefLights1(
 );
 
 // 0x06011F10
-ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06011F10, 0x001d8310, 51422, 0x00012000, 96);
+ROM_ASSET_LOAD_VTX(mips_seg6_vertex_06011F10, 0x001d6660, 51392, 0x00011f10, 96);
 
 // 0x06011F70 - 0x06011FC0
 const Gfx mips_seg6_dl_06011F70[] = {

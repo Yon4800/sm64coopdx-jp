@@ -6,10 +6,10 @@ static const Lights1 bbh_seg7_lights_0701FB20 = gdSPDefLights1(
 );
 
 // 0x0701FB38 - 0x0701FB78
-ROM_ASSET_LOAD_VTX(bbh_seg7_vertex_0701FB38, 0x00371c40, 68724, 0x0001fb38, 64);
+ROM_ASSET_LOAD_VTX(bbh_seg7_vertex_0701FB38, 0x003701e0, 68736, 0x0001fb38, 64);
 
 // 0x0701FB78 - 0x0701FC78
-ROM_ASSET_LOAD_VTX(bbh_seg7_vertex_0701FB78, 0x00371c40, 68724, 0x0001fb78, 256);
+ROM_ASSET_LOAD_VTX(bbh_seg7_vertex_0701FB78, 0x003701e0, 68736, 0x0001fb78, 256);
 
 // 0x0701FC78 - 0x0701FCC0
 static const Gfx bbh_seg7_dl_0701FC78[] = {

@@ -8,13 +8,13 @@ static const Lights1 metal_box_seg8_lights_08023980 = gdSPDefLights1(
 );
 
 // 0x08023998
-ROM_ASSET_LOAD_TEXTURE(metal_box_seg8_texture_08023998, "actors/metal_box/metal_box_side.rgba16.inc.c", 0x001f2200, 59076, 0x00023998, 4096);
+ROM_ASSET_LOAD_TEXTURE(metal_box_seg8_texture_08023998, "actors/metal_box/metal_box_side.rgba16.inc.c", 0x001f0530, 59088, 0x00023998, 4096);
 
 // 0x08024998
-ROM_ASSET_LOAD_VTX(metal_box_seg8_vertex_08024998, 0x001f2200, 59076, 0x00024998, 256);
+ROM_ASSET_LOAD_VTX(metal_box_seg8_vertex_08024998, 0x001f0530, 59088, 0x00024998, 256);
 
 // 0x08024A98
-ROM_ASSET_LOAD_VTX(metal_box_seg8_vertex_08024A98, 0x001f2200, 59076, 0x00024a98, 128);
+ROM_ASSET_LOAD_VTX(metal_box_seg8_vertex_08024A98, 0x001f0530, 59088, 0x00024a98, 128);
 
 // 0x08024B18 - 0x08024BB8
 const Gfx metal_box_seg8_dl_08024B18[] = {

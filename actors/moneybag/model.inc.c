@@ -2,10 +2,10 @@
 // Moneybag
 
 // 0x060039B0
-ROM_ASSET_LOAD_TEXTURE(moneybag_seg6_texture_060039B0, "actors/moneybag/moneybag_mouth.rgba16.inc.c", 0x001e51f0, 11160, 0x000039b0, 4096);
+ROM_ASSET_LOAD_TEXTURE(moneybag_seg6_texture_060039B0, "actors/moneybag/moneybag_mouth.rgba16.inc.c", 0x001e3520, 11168, 0x000039b0, 4096);
 
 // 0x060049B0
-ROM_ASSET_LOAD_TEXTURE(moneybag_seg6_texture_060049B0, "actors/moneybag/moneybag_eyes.rgba16.inc.c", 0x001e51f0, 11160, 0x000049b0, 2048);
+ROM_ASSET_LOAD_TEXTURE(moneybag_seg6_texture_060049B0, "actors/moneybag/moneybag_eyes.rgba16.inc.c", 0x001e3520, 11168, 0x000049b0, 2048);
 
 // 0x060051B0
 static const Lights1 moneybag_seg6_lights_060051B0 = gdSPDefLights1(
@@ -20,10 +20,10 @@ static const Lights1 moneybag_seg6_lights_060051C8 = gdSPDefLights1(
 );
 
 // 0x060051E0
-ROM_ASSET_LOAD_VTX(moneybag_seg6_vertex_060051E0, 0x001e51f0, 11160, 0x000051e0, 160);
+ROM_ASSET_LOAD_VTX(moneybag_seg6_vertex_060051E0, 0x001e3520, 11168, 0x000051e0, 160);
 
 // 0x06005280
-ROM_ASSET_LOAD_VTX(moneybag_seg6_vertex_06005280, 0x001e51f0, 11160, 0x00005280, 128);
+ROM_ASSET_LOAD_VTX(moneybag_seg6_vertex_06005280, 0x001e3520, 11168, 0x00005280, 128);
 
 // 0x06005300 - 0x06005358
 const Gfx moneybag_seg6_dl_06005300[] = {
@@ -75,10 +75,10 @@ static const Lights1 moneybag_seg6_lights_06005428 = gdSPDefLights1(
 );
 
 // 0x06005440
-ROM_ASSET_LOAD_VTX(moneybag_seg6_vertex_06005440, 0x001e51f0, 11160, 0x00005440, 224);
+ROM_ASSET_LOAD_VTX(moneybag_seg6_vertex_06005440, 0x001e3520, 11168, 0x00005440, 224);
 
 // 0x06005520
-ROM_ASSET_LOAD_VTX(moneybag_seg6_vertex_06005520, 0x001e51f0, 11160, 0x00005520, 112);
+ROM_ASSET_LOAD_VTX(moneybag_seg6_vertex_06005520, 0x001e3520, 11168, 0x00005520, 112);
 
 // 0x06005590 - 0x06005618
 const Gfx moneybag_seg6_dl_06005590[] = {
@@ -124,7 +124,7 @@ const Gfx moneybag_seg6_dl_06005688[] = {
 };
 
 // 0x060056A8
-ROM_ASSET_LOAD_VTX(moneybag_seg6_vertex_060056A8, 0x001e51f0, 11160, 0x000056a8, 96);
+ROM_ASSET_LOAD_VTX(moneybag_seg6_vertex_060056A8, 0x001e3520, 11168, 0x000056a8, 96);
 
 // 0x06005708 - 0x06005750
 const Gfx moneybag_seg6_dl_06005708[] = {
@@ -180,10 +180,10 @@ UNUSED static const Lights1 moneybag_lights_unused3 = gdSPDefLights1(
 );
 
 // 0x06005820
-ROM_ASSET_LOAD_VTX(moneybag_seg6_vertex_06005820, 0x001e51f0, 11160, 0x00005820, 176);
+ROM_ASSET_LOAD_VTX(moneybag_seg6_vertex_06005820, 0x001e3520, 11168, 0x00005820, 176);
 
 // 0x060058D0
-ROM_ASSET_LOAD_VTX(moneybag_seg6_vertex_060058D0, 0x001e51f0, 11160, 0x000058d0, 176);
+ROM_ASSET_LOAD_VTX(moneybag_seg6_vertex_060058D0, 0x001e3520, 11168, 0x000058d0, 176);
 
 // 0x06005980 - 0x060059F0
 const Gfx moneybag_seg6_dl_06005980[] = {

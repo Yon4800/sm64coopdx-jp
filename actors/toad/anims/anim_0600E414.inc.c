@@ -1,9 +1,9 @@
 #include "pc/rom_assets.h"
 // 0x0600CE90
-ROM_ASSET_LOAD_ANIM(toad_seg6_animvalue_0600CE90, 0x001d8310, 51422, 0x0000cf80, 5256);
+ROM_ASSET_LOAD_ANIM(toad_seg6_animvalue_0600CE90, 0x001d6660, 51392, 0x0000ce90, 5256);
 
 // 0x0600E318
-ROM_ASSET_LOAD_ANIM(toad_seg6_animindex_0600E318, 0x001d8310, 51422, 0x0000b660, 252);
+ROM_ASSET_LOAD_ANIM(toad_seg6_animindex_0600E318, 0x001d6660, 51392, 0x0000b570, 252);
 
 // 0x0600E414
 static const struct Animation toad_seg6_anim_0600E414 = {

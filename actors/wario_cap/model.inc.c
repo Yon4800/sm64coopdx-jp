@@ -21,19 +21,19 @@ static const Lights1 wario_cap_black_lights_group = gdSPDefLights1(
 #define wario_cap_texture_metal_wings_half_2_light mario_texture_metal_wings_half_2_light
 
 // 0x03022750
-ROM_ASSET_LOAD_VTX(wario_cap_seg3_vertex_03022750, 0x00114750, 78432, 0x0001bf50, 112);
+ROM_ASSET_LOAD_VTX(wario_cap_seg3_vertex_03022750, 0x00112b50, 78432, 0x0001bf50, 112);
 
 // 0x030227C0
-ROM_ASSET_LOAD_VTX(wario_cap_seg3_vertex_030227C0, 0x00114750, 78432, 0x0001bfc0, 256);
+ROM_ASSET_LOAD_VTX(wario_cap_seg3_vertex_030227C0, 0x00112b50, 78432, 0x0001bfc0, 256);
 
 // 0x030228C0
-ROM_ASSET_LOAD_VTX(wario_cap_seg3_vertex_030228C0, 0x00114750, 78432, 0x0001c0c0, 240);
+ROM_ASSET_LOAD_VTX(wario_cap_seg3_vertex_030228C0, 0x00112b50, 78432, 0x0001c0c0, 240);
 
 // 0x030229B0
-ROM_ASSET_LOAD_VTX(wario_cap_seg3_vertex_030229B0, 0x00114750, 78432, 0x0001c1b0, 240);
+ROM_ASSET_LOAD_VTX(wario_cap_seg3_vertex_030229B0, 0x00112b50, 78432, 0x0001c1b0, 240);
 
 // 0x03022AA0
-ROM_ASSET_LOAD_VTX(wario_cap_seg3_vertex_03022AA0, 0x00114750, 78432, 0x0001c2a0, 144);
+ROM_ASSET_LOAD_VTX(wario_cap_seg3_vertex_03022AA0, 0x00112b50, 78432, 0x0001c2a0, 144);
 
 // 0x03022B30 - 0x03022B68
 const Gfx wario_cap_seg3_dl_03022B30[] = {

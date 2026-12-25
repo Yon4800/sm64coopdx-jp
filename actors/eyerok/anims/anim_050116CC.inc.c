@@ -1,9 +1,9 @@
 #include "pc/rom_assets.h"
 // 0x0500FCE4
-ROM_ASSET_LOAD_ANIM(eyerok_seg5_animvalue_0500FCE4, 0x00145e90, 48337, 0x0000fce4, 6116);
+ROM_ASSET_LOAD_ANIM(eyerok_seg5_animvalue_0500FCE4, 0x00144290, 48352, 0x0000fce4, 6116);
 
 // 0x050114C8
-ROM_ASSET_LOAD_ANIM(eyerok_seg5_animindex_050114C8, 0x00145e90, 48337, 0x000114c8, 516);
+ROM_ASSET_LOAD_ANIM(eyerok_seg5_animindex_050114C8, 0x00144290, 48352, 0x000114c8, 516);
 
 // 0x050116CC
 static const struct Animation eyerok_seg5_anim_050116CC = {

@@ -38,19 +38,19 @@ UNUSED static const Lights1 monty_mole_lights_unused6 = gdSPDefLights1(
 );
 
 // 0x05000970
-ROM_ASSET_LOAD_TEXTURE(monty_mole_seg5_texture_05000970, "actors/monty_mole/monty_mole_cheek.rgba16.inc.c", 0x001521d0, 57608, 0x00000970, 2048);
+ROM_ASSET_LOAD_TEXTURE(monty_mole_seg5_texture_05000970, "actors/monty_mole/monty_mole_cheek.rgba16.inc.c", 0x001505d0, 57616, 0x00000970, 2048);
 
 // 0x05001170
-ROM_ASSET_LOAD_TEXTURE(monty_mole_seg5_texture_05001170, "actors/monty_mole/monty_mole_eye.rgba16.inc.c", 0x001521d0, 57608, 0x00001170, 2048);
+ROM_ASSET_LOAD_TEXTURE(monty_mole_seg5_texture_05001170, "actors/monty_mole/monty_mole_eye.rgba16.inc.c", 0x001505d0, 57616, 0x00001170, 2048);
 
 // 0x05001970
-ROM_ASSET_LOAD_TEXTURE(monty_mole_seg5_texture_05001970, "actors/monty_mole/monty_mole_nose.rgba16.inc.c", 0x001521d0, 57608, 0x00001970, 2048);
+ROM_ASSET_LOAD_TEXTURE(monty_mole_seg5_texture_05001970, "actors/monty_mole/monty_mole_nose.rgba16.inc.c", 0x001505d0, 57616, 0x00001970, 2048);
 
 // 0x05002170
-ROM_ASSET_LOAD_TEXTURE(monty_mole_seg5_texture_05002170, "actors/monty_mole/monty_mole_tooth.rgba16.inc.c", 0x001521d0, 57608, 0x00002170, 2048);
+ROM_ASSET_LOAD_TEXTURE(monty_mole_seg5_texture_05002170, "actors/monty_mole/monty_mole_tooth.rgba16.inc.c", 0x001505d0, 57616, 0x00002170, 2048);
 
 // 0x05002970
-ROM_ASSET_LOAD_TEXTURE(monty_mole_seg5_texture_05002970, "actors/monty_mole/monty_mole_claw.rgba16.inc.c", 0x001521d0, 57608, 0x00002970, 2048);
+ROM_ASSET_LOAD_TEXTURE(monty_mole_seg5_texture_05002970, "actors/monty_mole/monty_mole_claw.rgba16.inc.c", 0x001505d0, 57616, 0x00002970, 2048);
 
 // 0x05003170
 static const Lights1 monty_mole_seg5_lights_05003170 = gdSPDefLights1(
@@ -59,7 +59,7 @@ static const Lights1 monty_mole_seg5_lights_05003170 = gdSPDefLights1(
 );
 
 // 0x05003188
-ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_05003188, 0x001521d0, 57608, 0x00003188, 128);
+ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_05003188, 0x001505d0, 57616, 0x00003188, 128);
 
 // 0x05003208 - 0x050032A0
 const Gfx monty_mole_seg5_dl_05003208[] = {
@@ -101,10 +101,10 @@ static const Lights1 monty_mole_seg5_lights_05003300 = gdSPDefLights1(
 );
 
 // 0x05003318
-ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_05003318, 0x001521d0, 57608, 0x00003318, 160);
+ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_05003318, 0x001505d0, 57616, 0x00003318, 160);
 
 // 0x050033B8
-ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_050033B8, 0x001521d0, 57608, 0x000033b8, 128);
+ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_050033B8, 0x001505d0, 57616, 0x000033b8, 128);
 
 // 0x05003438 - 0x050034A0
 const Gfx monty_mole_seg5_dl_05003438[] = {
@@ -161,10 +161,10 @@ static const Lights1 monty_mole_seg5_lights_05003598 = gdSPDefLights1(
 );
 
 // 0x050035B0
-ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_050035B0, 0x001521d0, 57608, 0x000035b0, 192);
+ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_050035B0, 0x001505d0, 57616, 0x000035b0, 192);
 
 // 0x05003670
-ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_05003670, 0x001521d0, 57608, 0x00003670, 192);
+ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_05003670, 0x001505d0, 57616, 0x00003670, 192);
 
 // 0x05003730 - 0x050037A8
 const Gfx monty_mole_seg5_dl_05003730[] = {
@@ -222,7 +222,7 @@ static const Lights1 monty_mole_seg5_lights_050038A0 = gdSPDefLights1(
 );
 
 // 0x050038B8
-ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_050038B8, 0x001521d0, 57608, 0x000038b8, 128);
+ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_050038B8, 0x001505d0, 57616, 0x000038b8, 128);
 
 // 0x05003938 - 0x050039D0
 const Gfx monty_mole_seg5_dl_05003938[] = {
@@ -264,10 +264,10 @@ static const Lights1 monty_mole_seg5_lights_05003A30 = gdSPDefLights1(
 );
 
 // 0x05003A48
-ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_05003A48, 0x001521d0, 57608, 0x00003a48, 160);
+ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_05003A48, 0x001505d0, 57616, 0x00003a48, 160);
 
 // 0x05003AE8
-ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_05003AE8, 0x001521d0, 57608, 0x00003ae8, 128);
+ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_05003AE8, 0x001505d0, 57616, 0x00003ae8, 128);
 
 // 0x05003B68 - 0x05003BD0
 const Gfx monty_mole_seg5_dl_05003B68[] = {
@@ -324,10 +324,10 @@ static const Lights1 monty_mole_seg5_lights_05003CC8 = gdSPDefLights1(
 );
 
 // 0x05003CE0
-ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_05003CE0, 0x001521d0, 57608, 0x00003ce0, 192);
+ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_05003CE0, 0x001505d0, 57616, 0x00003ce0, 192);
 
 // 0x05003DA0
-ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_05003DA0, 0x001521d0, 57608, 0x00003da0, 192);
+ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_05003DA0, 0x001505d0, 57616, 0x00003da0, 192);
 
 // 0x05003E60 - 0x05003ED8
 const Gfx monty_mole_seg5_dl_05003E60[] = {
@@ -385,13 +385,13 @@ static const Lights1 monty_mole_seg5_lights_05003FD0 = gdSPDefLights1(
 );
 
 // 0x05003FE8
-ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_05003FE8, 0x001521d0, 57608, 0x00003fe8, 208);
+ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_05003FE8, 0x001505d0, 57616, 0x00003fe8, 208);
 
 // 0x050040B8
-ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_050040B8, 0x001521d0, 57608, 0x000040b8, 256);
+ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_050040B8, 0x001505d0, 57616, 0x000040b8, 256);
 
 // 0x050041B8
-ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_050041B8, 0x001521d0, 57608, 0x000041b8, 256);
+ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_050041B8, 0x001505d0, 57616, 0x000041b8, 256);
 
 // 0x050042B8 - 0x05004368
 const Gfx monty_mole_seg5_dl_050042B8[] = {
@@ -464,25 +464,25 @@ static const Lights1 monty_mole_seg5_lights_05004518 = gdSPDefLights1(
 );
 
 // 0x05004530
-ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_05004530, 0x001521d0, 57608, 0x00004530, 96);
+ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_05004530, 0x001505d0, 57616, 0x00004530, 96);
 
 // 0x05004590
-ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_05004590, 0x001521d0, 57608, 0x00004590, 256);
+ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_05004590, 0x001505d0, 57616, 0x00004590, 256);
 
 // 0x05004690
-ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_05004690, 0x001521d0, 57608, 0x00004690, 256);
+ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_05004690, 0x001505d0, 57616, 0x00004690, 256);
 
 // 0x05004790
-ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_05004790, 0x001521d0, 57608, 0x00004790, 160);
+ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_05004790, 0x001505d0, 57616, 0x00004790, 160);
 
 // 0x05004830
-ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_05004830, 0x001521d0, 57608, 0x00004830, 256);
+ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_05004830, 0x001505d0, 57616, 0x00004830, 256);
 
 // 0x05004930
-ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_05004930, 0x001521d0, 57608, 0x00004930, 64);
+ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_05004930, 0x001505d0, 57616, 0x00004930, 64);
 
 // 0x05004970
-ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_05004970, 0x001521d0, 57608, 0x00004970, 64);
+ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_05004970, 0x001505d0, 57616, 0x00004970, 64);
 
 // 0x050049B0 - 0x05004A10
 const Gfx monty_mole_seg5_dl_050049B0[] = {
@@ -578,7 +578,7 @@ static const Lights1 monty_mole_seg5_lights_05004C90 = gdSPDefLights1(
 );
 
 // 0x05004CA8
-ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_05004CA8, 0x001521d0, 57608, 0x00004ca8, 64);
+ROM_ASSET_LOAD_VTX(monty_mole_seg5_vertex_05004CA8, 0x001505d0, 57616, 0x00004ca8, 64);
 
 // 0x05004CE8 - 0x05004D30
 const Gfx monty_mole_seg5_dl_05004CE8[] = {

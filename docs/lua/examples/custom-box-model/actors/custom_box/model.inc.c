@@ -13,10 +13,10 @@ ALIGNED8 static const Texture custom_box_texture[] = {
 };
 
 // 0x08012A90
-ROM_ASSET_LOAD_VTX(custom_box_seg8_vertex_08012A90, 0x001f2200, 59076, 0x00012a90, 240);
+ROM_ASSET_LOAD_VTX(custom_box_seg8_vertex_08012A90, 0x001f0530, 59088, 0x00012a90, 240);
 
 // 0x08012B80
-ROM_ASSET_LOAD_VTX(custom_box_seg8_vertex_08012B80, 0x001f2200, 59076, 0x00012b80, 176);
+ROM_ASSET_LOAD_VTX(custom_box_seg8_vertex_08012B80, 0x001f0530, 59088, 0x00012b80, 176);
 
 // 0x08012C30 - 0x08012CD8
 const Gfx custom_box_seg8_dl_08012C30[] = {

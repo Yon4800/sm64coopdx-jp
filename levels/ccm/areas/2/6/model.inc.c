@@ -1,6 +1,6 @@
 #include "pc/rom_assets.h"
 // 0x0701FDE8 - 0x0701FE28
-ROM_ASSET_LOAD_VTX(ccm_seg7_vertex_0701FDE8, 0x00383950, 74560, 0x0001fde8, 64);
+ROM_ASSET_LOAD_VTX(ccm_seg7_vertex_0701FDE8, 0x00381ef0, 74560, 0x0001fde8, 64);
 
 // 0x0701FE28 - 0x0701FE60
 static const Gfx ccm_seg7_dl_0701FE28[] = {

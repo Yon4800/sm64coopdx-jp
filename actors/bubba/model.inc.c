@@ -9,20 +9,20 @@ UNUSED static const u64 bubba_unused_1 = 0;
 // Bubba
 
 // 0x05000008
-ROM_ASSET_LOAD_TEXTURE(bubba_seg5_texture_05000008, "actors/bubba/bubba_sunglasses.rgba16.inc.c", 0x00180bb0, 29674, 0x00000008, 1024);
+ROM_ASSET_LOAD_TEXTURE(bubba_seg5_texture_05000008, "actors/bubba/bubba_sunglasses.rgba16.inc.c", 0x0017ef80, 29680, 0x00000008, 1024);
 
 // unused eye texture, assumed leftover from when actor file was copied from bub
 // 0x05000408
-ROM_ASSET_LOAD_TEXTURE(bubba_seg5_texture_05000408, "actors/bubba/bubba_eyes_unused.rgba16.inc.c", 0x00180bb0, 29674, 0x00000408, 4096);
+ROM_ASSET_LOAD_TEXTURE(bubba_seg5_texture_05000408, "actors/bubba/bubba_eyes_unused.rgba16.inc.c", 0x0017ef80, 29680, 0x00000408, 4096);
 
 // 0x05001408
-ROM_ASSET_LOAD_TEXTURE(bubba_seg5_texture_05001408, "actors/bubba/bubba_eye_border.rgba16.inc.c", 0x00180bb0, 29674, 0x00001408, 2048);
+ROM_ASSET_LOAD_TEXTURE(bubba_seg5_texture_05001408, "actors/bubba/bubba_eye_border.rgba16.inc.c", 0x0017ef80, 29680, 0x00001408, 2048);
 
 // 0x05001C08
-ROM_ASSET_LOAD_TEXTURE(bubba_seg5_texture_05001C08, "actors/bubba/bubba_fins.rgba16.inc.c", 0x00180bb0, 29674, 0x00001c08, 2048);
+ROM_ASSET_LOAD_TEXTURE(bubba_seg5_texture_05001C08, "actors/bubba/bubba_fins.rgba16.inc.c", 0x0017ef80, 29680, 0x00001c08, 2048);
 
 // 0x05002408
-ROM_ASSET_LOAD_TEXTURE(bubba_seg5_texture_05002408, "actors/bubba/bubba_scales.rgba16.inc.c", 0x00180bb0, 29674, 0x00002408, 8192);
+ROM_ASSET_LOAD_TEXTURE(bubba_seg5_texture_05002408, "actors/bubba/bubba_scales.rgba16.inc.c", 0x0017ef80, 29680, 0x00002408, 8192);
 
 // 0x05004408
 static const Lights1 bubba_seg5_lights_05004408 = gdSPDefLights1(
@@ -43,31 +43,31 @@ static const Lights1 bubba_seg5_lights_05004438 = gdSPDefLights1(
 );
 
 // 0x05004450
-ROM_ASSET_LOAD_VTX(bubba_seg5_vertex_05004450, 0x00180bb0, 29674, 0x00004450, 112);
+ROM_ASSET_LOAD_VTX(bubba_seg5_vertex_05004450, 0x0017ef80, 29680, 0x00004450, 112);
 
 // 0x050044C0
-ROM_ASSET_LOAD_VTX(bubba_seg5_vertex_050044C0, 0x00180bb0, 29674, 0x000044c0, 240);
+ROM_ASSET_LOAD_VTX(bubba_seg5_vertex_050044C0, 0x0017ef80, 29680, 0x000044c0, 240);
 
 // 0x050045B0
-ROM_ASSET_LOAD_VTX(bubba_seg5_vertex_050045B0, 0x00180bb0, 29674, 0x000045b0, 112);
+ROM_ASSET_LOAD_VTX(bubba_seg5_vertex_050045B0, 0x0017ef80, 29680, 0x000045b0, 112);
 
 // 0x05004620
-ROM_ASSET_LOAD_VTX(bubba_seg5_vertex_05004620, 0x00180bb0, 29674, 0x00004620, 96);
+ROM_ASSET_LOAD_VTX(bubba_seg5_vertex_05004620, 0x0017ef80, 29680, 0x00004620, 96);
 
 // 0x05004680
-ROM_ASSET_LOAD_VTX(bubba_seg5_vertex_05004680, 0x00180bb0, 29674, 0x00004680, 256);
+ROM_ASSET_LOAD_VTX(bubba_seg5_vertex_05004680, 0x0017ef80, 29680, 0x00004680, 256);
 
 // 0x05004780
-ROM_ASSET_LOAD_VTX(bubba_seg5_vertex_05004780, 0x00180bb0, 29674, 0x00004780, 240);
+ROM_ASSET_LOAD_VTX(bubba_seg5_vertex_05004780, 0x0017ef80, 29680, 0x00004780, 240);
 
 // 0x05004870
-ROM_ASSET_LOAD_VTX(bubba_seg5_vertex_05004870, 0x00180bb0, 29674, 0x00004870, 208);
+ROM_ASSET_LOAD_VTX(bubba_seg5_vertex_05004870, 0x0017ef80, 29680, 0x00004870, 208);
 
 // 0x05004940
-ROM_ASSET_LOAD_VTX(bubba_seg5_vertex_05004940, 0x00180bb0, 29674, 0x00004940, 144);
+ROM_ASSET_LOAD_VTX(bubba_seg5_vertex_05004940, 0x0017ef80, 29680, 0x00004940, 144);
 
 // 0x050049D0
-ROM_ASSET_LOAD_VTX(bubba_seg5_vertex_050049D0, 0x00180bb0, 29674, 0x000049d0, 112);
+ROM_ASSET_LOAD_VTX(bubba_seg5_vertex_050049D0, 0x0017ef80, 29680, 0x000049d0, 112);
 
 // 0x05004A40 - 0x05004AA8
 const Gfx bubba_seg5_dl_05004A40[] = {
@@ -221,31 +221,31 @@ static const Lights1 bubba_seg5_lights_05004F60 = gdSPDefLights1(
 );
 
 // 0x05004F78
-ROM_ASSET_LOAD_VTX(bubba_seg5_vertex_05004F78, 0x00180bb0, 29674, 0x00004f78, 112);
+ROM_ASSET_LOAD_VTX(bubba_seg5_vertex_05004F78, 0x0017ef80, 29680, 0x00004f78, 112);
 
 // 0x05004FE8
-ROM_ASSET_LOAD_VTX(bubba_seg5_vertex_05004FE8, 0x00180bb0, 29674, 0x00004fe8, 240);
+ROM_ASSET_LOAD_VTX(bubba_seg5_vertex_05004FE8, 0x0017ef80, 29680, 0x00004fe8, 240);
 
 // 0x050050D8
-ROM_ASSET_LOAD_VTX(bubba_seg5_vertex_050050D8, 0x00180bb0, 29674, 0x000050d8, 112);
+ROM_ASSET_LOAD_VTX(bubba_seg5_vertex_050050D8, 0x0017ef80, 29680, 0x000050d8, 112);
 
 // 0x05005148
-ROM_ASSET_LOAD_VTX(bubba_seg5_vertex_05005148, 0x00180bb0, 29674, 0x00005148, 96);
+ROM_ASSET_LOAD_VTX(bubba_seg5_vertex_05005148, 0x0017ef80, 29680, 0x00005148, 96);
 
 // 0x050051A8
-ROM_ASSET_LOAD_VTX(bubba_seg5_vertex_050051A8, 0x00180bb0, 29674, 0x000051a8, 256);
+ROM_ASSET_LOAD_VTX(bubba_seg5_vertex_050051A8, 0x0017ef80, 29680, 0x000051a8, 256);
 
 // 0x050052A8
-ROM_ASSET_LOAD_VTX(bubba_seg5_vertex_050052A8, 0x00180bb0, 29674, 0x000052a8, 192);
+ROM_ASSET_LOAD_VTX(bubba_seg5_vertex_050052A8, 0x0017ef80, 29680, 0x000052a8, 192);
 
 // 0x05005368
-ROM_ASSET_LOAD_VTX(bubba_seg5_vertex_05005368, 0x00180bb0, 29674, 0x00005368, 208);
+ROM_ASSET_LOAD_VTX(bubba_seg5_vertex_05005368, 0x0017ef80, 29680, 0x00005368, 208);
 
 // 0x05005438
-ROM_ASSET_LOAD_VTX(bubba_seg5_vertex_05005438, 0x00180bb0, 29674, 0x00005438, 144);
+ROM_ASSET_LOAD_VTX(bubba_seg5_vertex_05005438, 0x0017ef80, 29680, 0x00005438, 144);
 
 // 0x050054C8
-ROM_ASSET_LOAD_VTX(bubba_seg5_vertex_050054C8, 0x00180bb0, 29674, 0x000054c8, 112);
+ROM_ASSET_LOAD_VTX(bubba_seg5_vertex_050054C8, 0x0017ef80, 29680, 0x000054c8, 112);
 
 // 0x05005538 - 0x050055A0
 const Gfx bubba_seg5_dl_05005538[] = {

@@ -14,7 +14,7 @@ static const struct Animation anim_38[] = {
 };
 
 
-ROM_ASSET_LOAD_ANIM(anim_38_indices, 0x0051c32c, 252, 0x00000000, 252);
+ROM_ASSET_LOAD_ANIM(anim_38_indices, 0x0051a2cc, 252, 0x00000000, 252);
 
-ROM_ASSET_LOAD_ANIM(anim_38_values, 0x0051c428, 844, 0x00000000, 844);
+ROM_ASSET_LOAD_ANIM(anim_38_values, 0x0051a3c8, 844, 0x00000000, 844);
 

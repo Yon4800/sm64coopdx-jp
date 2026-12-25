@@ -1,9 +1,9 @@
 #include "pc/rom_assets.h"
 // 0x070516E8 - 0x070517E8
-ROM_ASSET_LOAD_VTX(inside_castle_seg7_vertex_070516E8, 0x00396340, 232834, 0x000516e8, 256);
+ROM_ASSET_LOAD_VTX(inside_castle_seg7_vertex_070516E8, 0x003948d0, 231536, 0x000516e8, 256);
 
 // 0x070517E8 - 0x070518D8
-ROM_ASSET_LOAD_VTX(inside_castle_seg7_vertex_070517E8, 0x00396340, 232834, 0x000517e8, 240);
+ROM_ASSET_LOAD_VTX(inside_castle_seg7_vertex_070517E8, 0x003948d0, 231536, 0x000517e8, 240);
 
 // 0x070518D8 - 0x070519C8
 static const Gfx inside_castle_seg7_dl_070518D8[] = {

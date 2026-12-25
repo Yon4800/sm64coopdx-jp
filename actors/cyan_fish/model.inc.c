@@ -5,7 +5,7 @@
 UNUSED static const u64 cyan_fish_unused_1 = 0;
 
 // 0x0600D468
-ROM_ASSET_LOAD_TEXTURE(cyan_fish_seg6_texture_0600D468, "actors/cyan_fish/cyan_fish.rgba16.inc.c", 0x001b9cc0, 41188, 0x0000d468, 2048);
+ROM_ASSET_LOAD_TEXTURE(cyan_fish_seg6_texture_0600D468, "actors/cyan_fish/cyan_fish.rgba16.inc.c", 0x001b8010, 41200, 0x0000d468, 2048);
 
 static const Lights1 cyan_fish_seg6_lights_0600DC68 = gdSPDefLights1(
     0x7f, 0x7f, 0x7f,
@@ -13,7 +13,7 @@ static const Lights1 cyan_fish_seg6_lights_0600DC68 = gdSPDefLights1(
 );
 
 // 0x0600DC80
-ROM_ASSET_LOAD_VTX(cyan_fish_seg6_vertex_0600DC80, 0x001b9cc0, 41188, 0x0000dc80, 160);
+ROM_ASSET_LOAD_VTX(cyan_fish_seg6_vertex_0600DC80, 0x001b8010, 41200, 0x0000dc80, 160);
 
 // 0x0600DD20 - 0x0600DDD8
 const Gfx cyan_fish_seg6_dl_0600DD20[] = {
@@ -57,7 +57,7 @@ static const Lights1 cyan_fish_seg6_lights_0600DE38 = gdSPDefLights1(
 );
 
 // 0x0600DE50
-ROM_ASSET_LOAD_VTX(cyan_fish_seg6_vertex_0600DE50, 0x001b9cc0, 41188, 0x0000de50, 64);
+ROM_ASSET_LOAD_VTX(cyan_fish_seg6_vertex_0600DE50, 0x001b8010, 41200, 0x0000de50, 64);
 
 // 0x0600DE90 - 0x0600DED8
 const Gfx cyan_fish_seg6_dl_0600DE90[] = {
@@ -96,7 +96,7 @@ static const Lights1 cyan_fish_seg6_lights_0600DF48 = gdSPDefLights1(
 );
 
 // 0x0600DF60
-ROM_ASSET_LOAD_VTX(cyan_fish_seg6_vertex_0600DF60, 0x001b9cc0, 41188, 0x0000df60, 96);
+ROM_ASSET_LOAD_VTX(cyan_fish_seg6_vertex_0600DF60, 0x001b8010, 41200, 0x0000df60, 96);
 
 // 0x0600DFC0 - 0x0600E038
 const Gfx cyan_fish_seg6_dl_0600DFC0[] = {

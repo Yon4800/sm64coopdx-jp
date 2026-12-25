@@ -8,16 +8,16 @@ static const Lights1 tree_seg3_lights_0302DE10 = gdSPDefLights1(
 );
 
 // 0x0302DE28
-ROM_ASSET_LOAD_TEXTURE(tree_seg3_texture_0302DE28, "actors/tree/tree_left_side.rgba16.inc.c", 0x00201410, 96653, 0x0002de28, 4096);
+ROM_ASSET_LOAD_TEXTURE(tree_seg3_texture_0302DE28, "actors/tree/tree_left_side.rgba16.inc.c", 0x001ff740, 96656, 0x0002de28, 4096);
 
 // 0x0302EE28
-ROM_ASSET_LOAD_TEXTURE(tree_seg3_texture_0302EE28, "actors/tree/tree_right_side.rgba16.inc.c", 0x00201410, 96653, 0x0002ee28, 4096);
+ROM_ASSET_LOAD_TEXTURE(tree_seg3_texture_0302EE28, "actors/tree/tree_right_side.rgba16.inc.c", 0x001ff740, 96656, 0x0002ee28, 4096);
 
 // 0x0302FE28
-ROM_ASSET_LOAD_VTX(tree_seg3_vertex_0302FE28, 0x00201410, 96653, 0x0002fe28, 48);
+ROM_ASSET_LOAD_VTX(tree_seg3_vertex_0302FE28, 0x001ff740, 96656, 0x0002fe28, 48);
 
 // 0x0302FE58
-ROM_ASSET_LOAD_VTX(tree_seg3_vertex_0302FE58, 0x00201410, 96653, 0x0002fe58, 48);
+ROM_ASSET_LOAD_VTX(tree_seg3_vertex_0302FE58, 0x001ff740, 96656, 0x0002fe58, 48);
 
 // 0x0302FE88 - 0x0302FEB8
 const Gfx tree_seg3_dl_0302FE88[] = {
@@ -59,10 +59,10 @@ const Gfx tree_seg3_dl_0302FEE8[] = {
 };
 
 // 0x0302FF60
-ROM_ASSET_LOAD_TEXTURE(tree_seg3_texture_0302FF60, "actors/tree/pine_tree.rgba16.inc.c", 0x00201410, 96653, 0x0002ff60, 4096);
+ROM_ASSET_LOAD_TEXTURE(tree_seg3_texture_0302FF60, "actors/tree/pine_tree.rgba16.inc.c", 0x001ff740, 96656, 0x0002ff60, 4096);
 
 // 0x03030F60
-ROM_ASSET_LOAD_VTX(tree_seg3_vertex_03030F60, 0x00201410, 96653, 0x00030f60, 64);
+ROM_ASSET_LOAD_VTX(tree_seg3_vertex_03030F60, 0x001ff740, 96656, 0x00030f60, 64);
 
 // 0x03030FA0 - 0x03031048
 const Gfx tree_seg3_dl_03030FA0[] = {
@@ -89,10 +89,10 @@ const Gfx tree_seg3_dl_03030FA0[] = {
 };
 
 // 0x03031048
-ROM_ASSET_LOAD_TEXTURE(tree_seg3_texture_03031048, "actors/tree/snowy_pine_tree.rgba16.inc.c", 0x00201410, 96653, 0x00031048, 4096);
+ROM_ASSET_LOAD_TEXTURE(tree_seg3_texture_03031048, "actors/tree/snowy_pine_tree.rgba16.inc.c", 0x001ff740, 96656, 0x00031048, 4096);
 
 // 0x03032048
-ROM_ASSET_LOAD_VTX(tree_seg3_vertex_03032048, 0x00201410, 96653, 0x00030f60, 64);
+ROM_ASSET_LOAD_VTX(tree_seg3_vertex_03032048, 0x001ff740, 96656, 0x00030f60, 64);
 
 // 0x03032088 - 0x03032130
 const Gfx tree_seg3_dl_03032088[] = {
@@ -119,7 +119,7 @@ const Gfx tree_seg3_dl_03032088[] = {
 };
 
 // 0x03032130
-ROM_ASSET_LOAD_VTX(tree_seg3_vertex_03032130, 0x00201410, 96653, 0x00030f60, 64);
+ROM_ASSET_LOAD_VTX(tree_seg3_vertex_03032130, 0x001ff740, 96656, 0x00030f60, 64);
 
 // 0x03032170 - 0x03032218
 const Gfx tree_seg3_dl_03032170[] = {
@@ -146,10 +146,10 @@ const Gfx tree_seg3_dl_03032170[] = {
 };
 
 // 0x03032218
-ROM_ASSET_LOAD_TEXTURE(tree_seg3_texture_03032218, "actors/tree/palm_tree.rgba16.inc.c", 0x00201410, 96653, 0x00032218, 4096);
+ROM_ASSET_LOAD_TEXTURE(tree_seg3_texture_03032218, "actors/tree/palm_tree.rgba16.inc.c", 0x001ff740, 96656, 0x00032218, 4096);
 
 // 0x03033218
-ROM_ASSET_LOAD_VTX(tree_seg3_vertex_03033218, 0x00201410, 96653, 0x00033218, 64);
+ROM_ASSET_LOAD_VTX(tree_seg3_vertex_03033218, 0x001ff740, 96656, 0x00033218, 64);
 
 // 0x03033258 - 0x03033300
 const Gfx tree_seg3_dl_03033258[] = {

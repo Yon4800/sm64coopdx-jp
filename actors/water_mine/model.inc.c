@@ -8,34 +8,34 @@ static const Lights1 water_mine_seg6_lights_0600A4E0 = gdSPDefLights1(
 );
 
 // 0x0600A4F8
-ROM_ASSET_LOAD_TEXTURE(water_mine_seg6_texture_0600A4F8, "actors/water_mine/water_mine_left_side_unused.rgba16.inc.c", 0x00188440, 199722, 0x00057c10, 4096);
+ROM_ASSET_LOAD_TEXTURE(water_mine_seg6_texture_0600A4F8, "actors/water_mine/water_mine_left_side_unused.rgba16.inc.c", 0x00186810, 199664, 0x00057ac0, 4096);
 
 // 0x0600B4F8
-ROM_ASSET_LOAD_TEXTURE(water_mine_seg6_texture_0600B4F8, "actors/water_mine/water_mine_right_side_unused.rgba16.inc.c", 0x00188440, 199722, 0x00058c10, 4096);
+ROM_ASSET_LOAD_TEXTURE(water_mine_seg6_texture_0600B4F8, "actors/water_mine/water_mine_right_side_unused.rgba16.inc.c", 0x00186810, 199664, 0x00058ac0, 4096);
 
 // 0x0600C4F8
-ROM_ASSET_LOAD_TEXTURE(water_mine_seg6_texture_0600C4F8, "actors/water_mine/water_mine_spike_unused.rgba16.inc.c", 0x00188440, 199722, 0x00059c10, 2048);
+ROM_ASSET_LOAD_TEXTURE(water_mine_seg6_texture_0600C4F8, "actors/water_mine/water_mine_spike_unused.rgba16.inc.c", 0x00186810, 199664, 0x00059ac0, 2048);
 
 // 0x0600CCF8
-ROM_ASSET_LOAD_VTX(water_mine_seg6_vertex_0600CCF8, 0x001b9cc0, 41188, 0x0000ccf8, 64);
+ROM_ASSET_LOAD_VTX(water_mine_seg6_vertex_0600CCF8, 0x001b8010, 41200, 0x0000ccf8, 64);
 
 // 0x0600CD38
-ROM_ASSET_LOAD_VTX(water_mine_seg6_vertex_0600CD38, 0x001b9cc0, 41188, 0x0000cd38, 64);
+ROM_ASSET_LOAD_VTX(water_mine_seg6_vertex_0600CD38, 0x001b8010, 41200, 0x0000cd38, 64);
 
 // 0x0600CD78
-ROM_ASSET_LOAD_VTX(water_mine_seg6_vertex_0600CD78, 0x00188440, 199722, 0x0005a490, 240);
+ROM_ASSET_LOAD_VTX(water_mine_seg6_vertex_0600CD78, 0x00186810, 199664, 0x0005a340, 240);
 
 // 0x0600CE68
-ROM_ASSET_LOAD_VTX(water_mine_seg6_vertex_0600CE68, 0x00188440, 199722, 0x0005a580, 240);
+ROM_ASSET_LOAD_VTX(water_mine_seg6_vertex_0600CE68, 0x00186810, 199664, 0x0005a430, 240);
 
 // 0x0600CF58
-ROM_ASSET_LOAD_VTX(water_mine_seg6_vertex_0600CF58, 0x00188440, 199722, 0x0005a670, 240);
+ROM_ASSET_LOAD_VTX(water_mine_seg6_vertex_0600CF58, 0x00186810, 199664, 0x0005a520, 240);
 
 // 0x0600D048
-ROM_ASSET_LOAD_VTX(water_mine_seg6_vertex_0600D048, 0x00188440, 199722, 0x0005a760, 240);
+ROM_ASSET_LOAD_VTX(water_mine_seg6_vertex_0600D048, 0x00186810, 199664, 0x0005a610, 240);
 
 // 0x0600D138
-ROM_ASSET_LOAD_VTX(water_mine_seg6_vertex_0600D138, 0x00188440, 199722, 0x0005a850, 192);
+ROM_ASSET_LOAD_VTX(water_mine_seg6_vertex_0600D138, 0x00186810, 199664, 0x0005a700, 192);
 
 // 0x0600D1F8 - 0x0600D230
 const Gfx water_mine_seg6_dl_0600D1F8[] = {

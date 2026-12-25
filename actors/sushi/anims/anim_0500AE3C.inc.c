@@ -1,9 +1,9 @@
 #include "pc/rom_assets.h"
 // 0x0500AA00
-ROM_ASSET_LOAD_ANIM(sushi_seg5_animvalue_0500AA00, 0x0013b910, 41727, 0x0000aa00, 988);
+ROM_ASSET_LOAD_ANIM(sushi_seg5_animvalue_0500AA00, 0x00139d10, 41728, 0x0000aa00, 988);
 
 // 0x0500ADDC
-ROM_ASSET_LOAD_ANIM(sushi_seg5_animindex_0500ADDC, 0x0013b910, 41727, 0x0000addc, 96);
+ROM_ASSET_LOAD_ANIM(sushi_seg5_animindex_0500ADDC, 0x00139d10, 41728, 0x0000addc, 96);
 
 // 0x0500AE3C
 static const struct Animation sushi_seg5_anim_0500AE3C = {

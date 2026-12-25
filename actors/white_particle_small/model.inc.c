@@ -2,13 +2,13 @@
 // White Particle Small
 
 // 0x04032700
-ROM_ASSET_LOAD_VTX(white_particle_small_vertex, 0x00114750, 78432, 0x00032700, 64);
+ROM_ASSET_LOAD_VTX(white_particle_small_vertex, 0x00112b50, 78432, 0x00032700, 64);
 
 // 0x04032740
-ROM_ASSET_LOAD_VTX(white_particle_small_unused_vertex, 0x00114750, 78432, 0x00032740, 64);
+ROM_ASSET_LOAD_VTX(white_particle_small_unused_vertex, 0x00112b50, 78432, 0x00032740, 64);
 
 // 0x04032780
-ROM_ASSET_LOAD_TEXTURE(white_particle_small_texture, "actors/white_particle_small/small_snow_particle.rgba16.inc.c", 0x00114750, 78432, 0x00032780, 512);
+ROM_ASSET_LOAD_TEXTURE(white_particle_small_texture, "actors/white_particle_small/small_snow_particle.rgba16.inc.c", 0x00112b50, 78432, 0x00032780, 512);
 
 // 0x04032980 - 0x040329E0
 const Gfx white_particle_small_dl_begin[] = {

@@ -8,31 +8,31 @@ static const Lights1 water_ring_seg6_lights_06012368 = gdSPDefLights1(
 );
 
 // 0x06012380
-ROM_ASSET_LOAD_TEXTURE(water_ring_seg6_texture_06012380, "actors/water_ring/water_ring.rgba16.inc.c", 0x001b9cc0, 41188, 0x00012380, 4096);
+ROM_ASSET_LOAD_TEXTURE(water_ring_seg6_texture_06012380, "actors/water_ring/water_ring.rgba16.inc.c", 0x001b8010, 41200, 0x00012380, 4096);
 
 // 0x06013380
-ROM_ASSET_LOAD_VTX(water_ring_seg6_vertex_06013380, 0x001b9cc0, 41188, 0x00013380, 256);
+ROM_ASSET_LOAD_VTX(water_ring_seg6_vertex_06013380, 0x001b8010, 41200, 0x00013380, 256);
 
 // 0x06013480
-ROM_ASSET_LOAD_VTX(water_ring_seg6_vertex_06013480, 0x001b9cc0, 41188, 0x00013480, 256);
+ROM_ASSET_LOAD_VTX(water_ring_seg6_vertex_06013480, 0x001b8010, 41200, 0x00013480, 256);
 
 // 0x06013580
-ROM_ASSET_LOAD_VTX(water_ring_seg6_vertex_06013580, 0x001b9cc0, 41188, 0x00013580, 256);
+ROM_ASSET_LOAD_VTX(water_ring_seg6_vertex_06013580, 0x001b8010, 41200, 0x00013580, 256);
 
 // 0x06013680
-ROM_ASSET_LOAD_VTX(water_ring_seg6_vertex_06013680, 0x001b9cc0, 41188, 0x00013680, 256);
+ROM_ASSET_LOAD_VTX(water_ring_seg6_vertex_06013680, 0x001b8010, 41200, 0x00013680, 256);
 
 // 0x06013780
-ROM_ASSET_LOAD_VTX(water_ring_seg6_vertex_06013780, 0x001b9cc0, 41188, 0x00013780, 256);
+ROM_ASSET_LOAD_VTX(water_ring_seg6_vertex_06013780, 0x001b8010, 41200, 0x00013780, 256);
 
 // 0x06013880
-ROM_ASSET_LOAD_VTX(water_ring_seg6_vertex_06013880, 0x001b9cc0, 41188, 0x00013880, 256);
+ROM_ASSET_LOAD_VTX(water_ring_seg6_vertex_06013880, 0x001b8010, 41200, 0x00013880, 256);
 
 // 0x06013980
-ROM_ASSET_LOAD_VTX(water_ring_seg6_vertex_06013980, 0x001b9cc0, 41188, 0x00013980, 256);
+ROM_ASSET_LOAD_VTX(water_ring_seg6_vertex_06013980, 0x001b8010, 41200, 0x00013980, 256);
 
 // 0x06013A80
-ROM_ASSET_LOAD_VTX(water_ring_seg6_vertex_06013A80, 0x001b9cc0, 41188, 0x00013a80, 64);
+ROM_ASSET_LOAD_VTX(water_ring_seg6_vertex_06013A80, 0x001b8010, 41200, 0x00013a80, 64);
 
 // 0x06013AC0 - 0x06013DD8
 const Gfx water_ring_seg6_dl_06013AC0[] = {

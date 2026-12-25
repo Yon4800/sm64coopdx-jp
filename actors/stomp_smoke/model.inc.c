@@ -2,28 +2,28 @@
 // Stomp Smoke
 
 // 0x040220C8
-ROM_ASSET_LOAD_VTX(stomp_smoke_seg4_vertex_040220C8, 0x00114750, 78432, 0x000220c8, 64);
+ROM_ASSET_LOAD_VTX(stomp_smoke_seg4_vertex_040220C8, 0x00112b50, 78432, 0x000220c8, 64);
 
 // 0x04022108
-ROM_ASSET_LOAD_VTX(stomp_smoke_seg4_vertex_04022108, 0x00114750, 78432, 0x00022108, 64);
+ROM_ASSET_LOAD_VTX(stomp_smoke_seg4_vertex_04022108, 0x00112b50, 78432, 0x00022108, 64);
 
 // 0x04022148
-ROM_ASSET_LOAD_TEXTURE(stomp_smoke_seg4_texture_04022148, "actors/stomp_smoke/stomp_smoke_0.ia16.inc.c", 0x00114750, 78432, 0x00022148, 2048);
+ROM_ASSET_LOAD_TEXTURE(stomp_smoke_seg4_texture_04022148, "actors/stomp_smoke/stomp_smoke_0.ia16.inc.c", 0x00112b50, 78432, 0x00022148, 2048);
 
 // 0x04022948
-ROM_ASSET_LOAD_TEXTURE(stomp_smoke_seg4_texture_04022948, "actors/stomp_smoke/stomp_smoke_1.ia16.inc.c", 0x00114750, 78432, 0x00022948, 2048);
+ROM_ASSET_LOAD_TEXTURE(stomp_smoke_seg4_texture_04022948, "actors/stomp_smoke/stomp_smoke_1.ia16.inc.c", 0x00112b50, 78432, 0x00022948, 2048);
 
 // 0x04023148
-ROM_ASSET_LOAD_TEXTURE(stomp_smoke_seg4_texture_04023148, "actors/stomp_smoke/stomp_smoke_2.ia16.inc.c", 0x00114750, 78432, 0x00023148, 2048);
+ROM_ASSET_LOAD_TEXTURE(stomp_smoke_seg4_texture_04023148, "actors/stomp_smoke/stomp_smoke_2.ia16.inc.c", 0x00112b50, 78432, 0x00023148, 2048);
 
 // 0x04023948
-ROM_ASSET_LOAD_TEXTURE(stomp_smoke_seg4_texture_04023948, "actors/stomp_smoke/stomp_smoke_3.ia16.inc.c", 0x00114750, 78432, 0x00023948, 2048);
+ROM_ASSET_LOAD_TEXTURE(stomp_smoke_seg4_texture_04023948, "actors/stomp_smoke/stomp_smoke_3.ia16.inc.c", 0x00112b50, 78432, 0x00023948, 2048);
 
 // 0x04024148
-ROM_ASSET_LOAD_TEXTURE(stomp_smoke_seg4_texture_04024148, "actors/stomp_smoke/stomp_smoke_4.ia16.inc.c", 0x00114750, 78432, 0x00024148, 2048);
+ROM_ASSET_LOAD_TEXTURE(stomp_smoke_seg4_texture_04024148, "actors/stomp_smoke/stomp_smoke_4.ia16.inc.c", 0x00112b50, 78432, 0x00024148, 2048);
 
 // 0x04024948
-ROM_ASSET_LOAD_TEXTURE(stomp_smoke_seg4_texture_04024948, "actors/stomp_smoke/stomp_smoke_5.ia16.inc.c", 0x00114750, 78432, 0x00024948, 2048);
+ROM_ASSET_LOAD_TEXTURE(stomp_smoke_seg4_texture_04024948, "actors/stomp_smoke/stomp_smoke_5.ia16.inc.c", 0x00112b50, 78432, 0x00024948, 2048);
 
 // 0x04025148 - 0x04025190
 const Gfx stomp_smoke_seg4_dl_04025148[] = {

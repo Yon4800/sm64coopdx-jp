@@ -1,6 +1,6 @@
 #include "pc/rom_assets.h"
 // 0x0701EF58 - 0x0701F018
-ROM_ASSET_LOAD_VTX(bbh_seg7_vertex_0701EF58, 0x00371c40, 68724, 0x0001ef58, 192);
+ROM_ASSET_LOAD_VTX(bbh_seg7_vertex_0701EF58, 0x003701e0, 68736, 0x0001ef58, 192);
 
 // 0x0701F018 - 0x0701F070
 static const Gfx bbh_seg7_dl_0701F018[] = {

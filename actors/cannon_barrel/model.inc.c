@@ -14,19 +14,19 @@ static const Lights1 cannon_barrel_seg8_lights_08005890 = gdSPDefLights1(
 );
 
 // 0x080058A8
-ROM_ASSET_LOAD_TEXTURE(cannon_barrel_seg8_texture_080058A8, "actors/cannon_barrel/cannon_barrel.rgba16.inc.c", 0x001f2200, 59076, 0x000058a8, 2048);
+ROM_ASSET_LOAD_TEXTURE(cannon_barrel_seg8_texture_080058A8, "actors/cannon_barrel/cannon_barrel.rgba16.inc.c", 0x001f0530, 59088, 0x000058a8, 2048);
 
 // 0x080060A8
-ROM_ASSET_LOAD_VTX(cannon_barrel_seg8_vertex_080060A8, 0x001f2200, 59076, 0x000060a8, 256);
+ROM_ASSET_LOAD_VTX(cannon_barrel_seg8_vertex_080060A8, 0x001f0530, 59088, 0x000060a8, 256);
 
 // 0x080061A8
-ROM_ASSET_LOAD_VTX(cannon_barrel_seg8_vertex_080061A8, 0x001f2200, 59076, 0x000061a8, 256);
+ROM_ASSET_LOAD_VTX(cannon_barrel_seg8_vertex_080061A8, 0x001f0530, 59088, 0x000061a8, 256);
 
 // 0x080062A8
-ROM_ASSET_LOAD_VTX(cannon_barrel_seg8_vertex_080062A8, 0x001f2200, 59076, 0x000062a8, 256);
+ROM_ASSET_LOAD_VTX(cannon_barrel_seg8_vertex_080062A8, 0x001f0530, 59088, 0x000062a8, 256);
 
 // 0x080063A8
-ROM_ASSET_LOAD_VTX(cannon_barrel_seg8_vertex_080063A8, 0x001f2200, 59076, 0x000063a8, 96);
+ROM_ASSET_LOAD_VTX(cannon_barrel_seg8_vertex_080063A8, 0x001f0530, 59088, 0x000063a8, 96);
 
 // 0x08006408 - 0x080064C0
 const Gfx cannon_barrel_seg8_dl_08006408[] = {

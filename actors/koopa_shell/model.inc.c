@@ -26,49 +26,49 @@ static const Lights1 koopa_shell_seg8_lights_080263D0 = gdSPDefLights1(
 );
 
 // 0x080263E8
-ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_080263E8, 0x001f2200, 59076, 0x000263e8, 240);
+ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_080263E8, 0x001f0530, 59088, 0x000263e8, 240);
 
 // 0x080264D8
-ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_080264D8, 0x001f2200, 59076, 0x000264d8, 240);
+ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_080264D8, 0x001f0530, 59088, 0x000264d8, 240);
 
 // 0x080265C8
-ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_080265C8, 0x001f2200, 59076, 0x000265c8, 240);
+ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_080265C8, 0x001f0530, 59088, 0x000265c8, 240);
 
 // 0x080266B8
-ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_080266B8, 0x001f2200, 59076, 0x000266b8, 240);
+ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_080266B8, 0x001f0530, 59088, 0x000266b8, 240);
 
 // 0x080267A8
-ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_080267A8, 0x001f2200, 59076, 0x000267a8, 240);
+ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_080267A8, 0x001f0530, 59088, 0x000267a8, 240);
 
 // 0x08026898
-ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_08026898, 0x001f2200, 59076, 0x00026898, 240);
+ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_08026898, 0x001f0530, 59088, 0x00026898, 240);
 
 // 0x08026988
-ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_08026988, 0x001f2200, 59076, 0x00026988, 144);
+ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_08026988, 0x001f0530, 59088, 0x00026988, 144);
 
 // 0x08026A18
-ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_08026A18, 0x001f2200, 59076, 0x00026a18, 240);
+ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_08026A18, 0x001f0530, 59088, 0x00026a18, 240);
 
 // 0x08026B08
-ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_08026B08, 0x001f2200, 59076, 0x00026b08, 240);
+ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_08026B08, 0x001f0530, 59088, 0x00026b08, 240);
 
 // 0x08026BF8
-ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_08026BF8, 0x001f2200, 59076, 0x00026bf8, 240);
+ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_08026BF8, 0x001f0530, 59088, 0x00026bf8, 240);
 
 // 0x08026CE8
-ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_08026CE8, 0x001f2200, 59076, 0x00026ce8, 240);
+ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_08026CE8, 0x001f0530, 59088, 0x00026ce8, 240);
 
 // 0x08026DD8
-ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_08026DD8, 0x001f2200, 59076, 0x00026dd8, 240);
+ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_08026DD8, 0x001f0530, 59088, 0x00026dd8, 240);
 
 // 0x08026EC8
-ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_08026EC8, 0x001f2200, 59076, 0x00026ec8, 240);
+ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_08026EC8, 0x001f0530, 59088, 0x00026ec8, 240);
 
 // 0x08026FB8
-ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_08026FB8, 0x001f2200, 59076, 0x00026fb8, 240);
+ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_08026FB8, 0x001f0530, 59088, 0x00026fb8, 240);
 
 // 0x080270A8
-ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_080270A8, 0x001f2200, 59076, 0x000270a8, 96);
+ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_080270A8, 0x001f0530, 59088, 0x000270a8, 96);
 
 // 0x08027108 - 0x08027170
 const Gfx koopa_shell_seg8_dl_08027108[] = {
@@ -184,28 +184,28 @@ static const Lights1 koopa_shell_seg8_lights_08027488 = gdSPDefLights1(
 );
 
 // 0x080274A0
-ROM_ASSET_LOAD_TEXTURE(koopa_shell_seg8_texture_080274A0, "actors/koopa_shell/koopa_shell_front.rgba16.inc.c", 0x001c4230, 80474, 0x00002648, 2048);
+ROM_ASSET_LOAD_TEXTURE(koopa_shell_seg8_texture_080274A0, "actors/koopa_shell/koopa_shell_front.rgba16.inc.c", 0x001c2580, 80480, 0x00002648, 2048);
 
 // 0x08027CA0
-ROM_ASSET_LOAD_TEXTURE(koopa_shell_seg8_texture_08027CA0, "actors/koopa_shell/koopa_shell_back.rgba16.inc.c", 0x001c4230, 80474, 0x00002e48, 2048);
+ROM_ASSET_LOAD_TEXTURE(koopa_shell_seg8_texture_08027CA0, "actors/koopa_shell/koopa_shell_back.rgba16.inc.c", 0x001c2580, 80480, 0x00002e48, 2048);
 
 // 0x080284A0
-ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_080284A0, 0x001f2200, 59076, 0x000284a0, 160);
+ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_080284A0, 0x001f0530, 59088, 0x000284a0, 160);
 
 // 0x08028540
-ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_08028540, 0x001f2200, 59076, 0x00028540, 224);
+ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_08028540, 0x001f0530, 59088, 0x00028540, 224);
 
 // 0x08028620
-ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_08028620, 0x001f2200, 59076, 0x00028620, 80);
+ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_08028620, 0x001f0530, 59088, 0x00028620, 80);
 
 // 0x08028670
-ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_08028670, 0x001f2200, 59076, 0x00028670, 240);
+ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_08028670, 0x001f0530, 59088, 0x00028670, 240);
 
 // 0x08028760
-ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_08028760, 0x001f2200, 59076, 0x00028760, 240);
+ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_08028760, 0x001f0530, 59088, 0x00028760, 240);
 
 // 0x08028850
-ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_08028850, 0x001f2200, 59076, 0x00028850, 144);
+ROM_ASSET_LOAD_VTX(koopa_shell_seg8_vertex_08028850, 0x001f0530, 59088, 0x00028850, 144);
 
 // 0x080288E0 - 0x08028978
 const Gfx koopa_shell_seg8_dl_080288E0[] = {

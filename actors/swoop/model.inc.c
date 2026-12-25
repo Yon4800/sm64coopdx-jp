@@ -14,16 +14,16 @@ UNUSED static const Lights1 swoop_lights_unused2 = gdSPDefLights1(
 );
 
 // 0x06004270
-ROM_ASSET_LOAD_TEXTURE(swoop_seg6_texture_06004270, "actors/swoop/swoop_body.rgba16.inc.c", 0x001e7ee0, 40011, 0x00004270, 2048);
+ROM_ASSET_LOAD_TEXTURE(swoop_seg6_texture_06004270, "actors/swoop/swoop_body.rgba16.inc.c", 0x001e6210, 40016, 0x00004270, 2048);
 
 // 0x06004A70
-ROM_ASSET_LOAD_TEXTURE(swoop_seg6_texture_06004A70, "actors/swoop/swoop_eye.rgba16.inc.c", 0x001e7ee0, 40011, 0x00004a70, 2048);
+ROM_ASSET_LOAD_TEXTURE(swoop_seg6_texture_06004A70, "actors/swoop/swoop_eye.rgba16.inc.c", 0x001e6210, 40016, 0x00004a70, 2048);
 
 // 0x06005270
-ROM_ASSET_LOAD_TEXTURE(swoop_seg6_texture_06005270, "actors/swoop/swoop_nose.rgba16.inc.c", 0x001e7ee0, 40011, 0x00005270, 2048);
+ROM_ASSET_LOAD_TEXTURE(swoop_seg6_texture_06005270, "actors/swoop/swoop_nose.rgba16.inc.c", 0x001e6210, 40016, 0x00005270, 2048);
 
 // 0x06005A70
-ROM_ASSET_LOAD_TEXTURE(swoop_seg6_texture_06005A70, "actors/swoop/swoop_wing.rgba16.inc.c", 0x001e7ee0, 40011, 0x00005a70, 2048);
+ROM_ASSET_LOAD_TEXTURE(swoop_seg6_texture_06005A70, "actors/swoop/swoop_wing.rgba16.inc.c", 0x001e6210, 40016, 0x00005a70, 2048);
 
 // 0x06006270
 static const Lights1 swoop_seg6_lights_06006270 = gdSPDefLights1(
@@ -32,16 +32,16 @@ static const Lights1 swoop_seg6_lights_06006270 = gdSPDefLights1(
 );
 
 // 0x06006288
-ROM_ASSET_LOAD_VTX(swoop_seg6_vertex_06006288, 0x001e7ee0, 40011, 0x00006288, 224);
+ROM_ASSET_LOAD_VTX(swoop_seg6_vertex_06006288, 0x001e6210, 40016, 0x00006288, 224);
 
 // 0x06006368
-ROM_ASSET_LOAD_VTX(swoop_seg6_vertex_06006368, 0x001e7ee0, 40011, 0x00006368, 256);
+ROM_ASSET_LOAD_VTX(swoop_seg6_vertex_06006368, 0x001e6210, 40016, 0x00006368, 256);
 
 // 0x06006468
-ROM_ASSET_LOAD_VTX(swoop_seg6_vertex_06006468, 0x001e7ee0, 40011, 0x00006468, 176);
+ROM_ASSET_LOAD_VTX(swoop_seg6_vertex_06006468, 0x001e6210, 40016, 0x00006468, 176);
 
 // 0x06006518
-ROM_ASSET_LOAD_VTX(swoop_seg6_vertex_06006518, 0x001e7ee0, 40011, 0x00006518, 160);
+ROM_ASSET_LOAD_VTX(swoop_seg6_vertex_06006518, 0x001e6210, 40016, 0x00006518, 160);
 
 // 0x060065B8 - 0x060066F8
 const Gfx swoop_seg6_dl_060065B8[] = {
@@ -112,7 +112,7 @@ const Gfx swoop_seg6_dl_06006758[] = {
 };
 
 // 0x06006808
-ROM_ASSET_LOAD_VTX(swoop_seg6_vertex_06006808, 0x001e7ee0, 40011, 0x00006808, 64);
+ROM_ASSET_LOAD_VTX(swoop_seg6_vertex_06006808, 0x001e6210, 40016, 0x00006808, 64);
 
 // 0x06006848 - 0x06006880
 const Gfx swoop_seg6_dl_06006848[] = {
@@ -158,10 +158,10 @@ static const Lights1 swoop_seg6_lights_06006938 = gdSPDefLights1(
 );
 
 // 0x06006950
-ROM_ASSET_LOAD_VTX(swoop_seg6_vertex_06006950, 0x001e7ee0, 40011, 0x00006950, 128);
+ROM_ASSET_LOAD_VTX(swoop_seg6_vertex_06006950, 0x001e6210, 40016, 0x00006950, 128);
 
 // 0x060069D0
-ROM_ASSET_LOAD_VTX(swoop_seg6_vertex_060069D0, 0x001e7ee0, 40011, 0x000069d0, 64);
+ROM_ASSET_LOAD_VTX(swoop_seg6_vertex_060069D0, 0x001e6210, 40016, 0x000069d0, 64);
 
 // 0x06006A10 - 0x06006A68
 const Gfx swoop_seg6_dl_06006A10[] = {
@@ -214,7 +214,7 @@ const Gfx swoop_seg6_dl_06006A88[] = {
 };
 
 // 0x06006B58
-ROM_ASSET_LOAD_VTX(swoop_seg6_vertex_06006B58, 0x001e7ee0, 40011, 0x00006b58, 64);
+ROM_ASSET_LOAD_VTX(swoop_seg6_vertex_06006B58, 0x001e6210, 40016, 0x00006b58, 64);
 
 // 0x06006B98 - 0x06006BD0
 const Gfx swoop_seg6_dl_06006B98[] = {
@@ -254,7 +254,7 @@ const Gfx swoop_seg6_dl_06006BD0[] = {
 };
 
 // 0x06006C88
-ROM_ASSET_LOAD_VTX(swoop_seg6_vertex_06006C88, 0x001e7ee0, 40011, 0x00006c88, 64);
+ROM_ASSET_LOAD_VTX(swoop_seg6_vertex_06006C88, 0x001e6210, 40016, 0x00006c88, 64);
 
 // 0x06006CC8 - 0x06006D00
 const Gfx swoop_seg6_dl_06006CC8[] = {

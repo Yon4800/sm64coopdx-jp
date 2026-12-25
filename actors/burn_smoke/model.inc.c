@@ -2,7 +2,7 @@
 // Burn Smoke
 
 // 0x040217C0
-ROM_ASSET_LOAD_VTX(burn_smoke_seg4_vertex_040217C0, 0x00114750, 78432, 0x000217c0, 64);
+ROM_ASSET_LOAD_VTX(burn_smoke_seg4_vertex_040217C0, 0x00112b50, 78432, 0x000217c0, 64);
 
 // //! Wrong texture format. Called as rgba16, which makes the burn smoke appear
 //     as a transparent black burn smoke. Probably meant to show up as white-ish
@@ -11,7 +11,7 @@ ROM_ASSET_LOAD_VTX(burn_smoke_seg4_vertex_040217C0, 0x00114750, 78432, 0x000217c
 //     said fix is on a compile-time variable. Use TEXTURE_FIX=1 at compile time
 //     to fix this.
 // 0x04021800
-ROM_ASSET_LOAD_TEXTURE(burn_smoke_seg4_texture_04021800, "actors/burn_smoke/burn_smoke.ia16.inc.c", 0x00114750, 78432, 0x00021800, 2048);
+ROM_ASSET_LOAD_TEXTURE(burn_smoke_seg4_texture_04021800, "actors/burn_smoke/burn_smoke.ia16.inc.c", 0x00112b50, 78432, 0x00021800, 2048);
 
 // 0x04022000 - 0x04022028
 const Gfx burn_smoke_seg4_dl_04022000[] = {

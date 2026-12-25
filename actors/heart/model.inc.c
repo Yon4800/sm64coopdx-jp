@@ -2,10 +2,10 @@
 // Heart
 
 // 0x0800D7A0
-ROM_ASSET_LOAD_VTX(heart_seg8_vertex_0800D7A0, 0x001f2200, 59076, 0x0000d7a0, 64);
+ROM_ASSET_LOAD_VTX(heart_seg8_vertex_0800D7A0, 0x001f0530, 59088, 0x0000d7a0, 64);
 
 // 0x0800D7E0
-ROM_ASSET_LOAD_TEXTURE(heart_seg8_texture_0800D7E0, "actors/heart/spinning_heart.rgba16.inc.c", 0x001f2200, 59076, 0x0000d7e0, 2048);
+ROM_ASSET_LOAD_TEXTURE(heart_seg8_texture_0800D7E0, "actors/heart/spinning_heart.rgba16.inc.c", 0x001f0530, 59088, 0x0000d7e0, 2048);
 
 // 0x0800DFE0 - 0x0800E078
 const Gfx heart_seg8_dl_0800DFE0[] = {

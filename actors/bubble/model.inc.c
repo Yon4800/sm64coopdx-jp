@@ -2,13 +2,13 @@
 // Bubble
 
 // 0x0401CD20
-ROM_ASSET_LOAD_VTX(bubble_seg4_vertex_0401CD20, 0x00114750, 78432, 0x0001cd20, 64);
+ROM_ASSET_LOAD_VTX(bubble_seg4_vertex_0401CD20, 0x00112b50, 78432, 0x0001cd20, 64);
 
 // 0x0401CD60
-ROM_ASSET_LOAD_TEXTURE(bubble_seg4_texture_0401CD60, "actors/bubble/bubble.rgba16.inc.c", 0x00114750, 78432, 0x0001cd60, 2048);
+ROM_ASSET_LOAD_TEXTURE(bubble_seg4_texture_0401CD60, "actors/bubble/bubble.rgba16.inc.c", 0x00112b50, 78432, 0x0001cd60, 2048);
 
 // 0x0401D560
-ROM_ASSET_LOAD_TEXTURE(bubble_seg4_texture_0401D560, "actors/bubble/mr_i_bubble.rgba16.inc.c", 0x00114750, 78432, 0x0001d560, 2048);
+ROM_ASSET_LOAD_TEXTURE(bubble_seg4_texture_0401D560, "actors/bubble/mr_i_bubble.rgba16.inc.c", 0x00112b50, 78432, 0x0001d560, 2048);
 
 // 0x0401DD60 - 0x0401DDE0
 const Gfx bubble_seg4_dl_0401DD60[] = {

@@ -14,85 +14,85 @@ static const Lights1 peach_seg5_lights_05000A10 = gdSPDefLights1(
 );
 
 // 0x05000A28
-ROM_ASSET_LOAD_TEXTURE(peach_seg5_texture_05000A28, "actors/peach/peach_eye_open.rgba16.inc.c", 0x0016d870, 76997, 0x00000a28, 2048);
+ROM_ASSET_LOAD_TEXTURE(peach_seg5_texture_05000A28, "actors/peach/peach_eye_open.rgba16.inc.c", 0x0016bc70, 76960, 0x00000a28, 2048);
 
 // 0x05001228
-ROM_ASSET_LOAD_TEXTURE(peach_seg5_texture_05001228, "actors/peach/peach_eye_mostly_open.rgba16.inc.c", 0x0016d870, 76997, 0x00001228, 2048);
+ROM_ASSET_LOAD_TEXTURE(peach_seg5_texture_05001228, "actors/peach/peach_eye_mostly_open.rgba16.inc.c", 0x0016bc70, 76960, 0x00001228, 2048);
 
 // 0x05001A28
-ROM_ASSET_LOAD_TEXTURE(peach_seg5_texture_05001A28, "actors/peach/peach_eye_mostly_closed.rgba16.inc.c", 0x0016d870, 76997, 0x00001a28, 2048);
+ROM_ASSET_LOAD_TEXTURE(peach_seg5_texture_05001A28, "actors/peach/peach_eye_mostly_closed.rgba16.inc.c", 0x0016bc70, 76960, 0x00001a28, 2048);
 
 // 0x05002228
-ROM_ASSET_LOAD_TEXTURE(peach_seg5_texture_05002228, "actors/peach/peach_eye_closed.rgba16.inc.c", 0x0016d870, 76997, 0x00002228, 2048);
+ROM_ASSET_LOAD_TEXTURE(peach_seg5_texture_05002228, "actors/peach/peach_eye_closed.rgba16.inc.c", 0x0016bc70, 76960, 0x00002228, 2048);
 
 // 0x05002A28
-ROM_ASSET_LOAD_TEXTURE(peach_seg5_texture_05002A28, "actors/peach/peach_crown_jewel.rgba16.inc.c", 0x0016d870, 76997, 0x00002a28, 512);
+ROM_ASSET_LOAD_TEXTURE(peach_seg5_texture_05002A28, "actors/peach/peach_crown_jewel.rgba16.inc.c", 0x0016bc70, 76960, 0x00002a28, 512);
 
 // 0x05002C28
-ROM_ASSET_LOAD_TEXTURE(peach_seg5_texture_05002C28, "actors/peach/peach_chest_jewel.rgba16.inc.c", 0x0016d870, 76997, 0x00002c28, 512);
+ROM_ASSET_LOAD_TEXTURE(peach_seg5_texture_05002C28, "actors/peach/peach_chest_jewel.rgba16.inc.c", 0x0016bc70, 76960, 0x00002c28, 512);
 
 // 0x05002E28
-ROM_ASSET_LOAD_TEXTURE(peach_seg5_texture_05002E28, "actors/peach/peach_lips_scrunched.rgba16.inc.c", 0x0016d870, 76997, 0x00002e28, 2048);
+ROM_ASSET_LOAD_TEXTURE(peach_seg5_texture_05002E28, "actors/peach/peach_lips_scrunched.rgba16.inc.c", 0x0016bc70, 76960, 0x00002e28, 2048);
 
 // 0x05003628
-ROM_ASSET_LOAD_TEXTURE(peach_seg5_texture_05003628, "actors/peach/peach_lips.rgba16.inc.c", 0x0016d870, 76997, 0x00003628, 2048);
+ROM_ASSET_LOAD_TEXTURE(peach_seg5_texture_05003628, "actors/peach/peach_lips.rgba16.inc.c", 0x0016bc70, 76960, 0x00003628, 2048);
 
 // 0x05003E28
-ROM_ASSET_LOAD_TEXTURE(peach_seg5_texture_05003E28, "actors/peach/peach_nostril.rgba16.inc.c", 0x0016d870, 76997, 0x00003e28, 512);
+ROM_ASSET_LOAD_TEXTURE(peach_seg5_texture_05003E28, "actors/peach/peach_nostril.rgba16.inc.c", 0x0016bc70, 76960, 0x00003e28, 512);
 
 // 0x05004028
-ROM_ASSET_LOAD_TEXTURE(peach_seg5_texture_05004028, "actors/peach/peach_dress.rgba16.inc.c", 0x0016d870, 76997, 0x00004028, 2048);
+ROM_ASSET_LOAD_TEXTURE(peach_seg5_texture_05004028, "actors/peach/peach_dress.rgba16.inc.c", 0x0016bc70, 76960, 0x00004028, 2048);
 
 // 0x05004828
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05004828, 0x0016d870, 76997, 0x00004828, 256);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05004828, 0x0016bc70, 76960, 0x00004828, 256);
 
 // 0x05004928
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05004928, 0x0016d870, 76997, 0x00004928, 240);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05004928, 0x0016bc70, 76960, 0x00004928, 240);
 
 // 0x05004A18
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05004A18, 0x0016d870, 76997, 0x00004a18, 144);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05004A18, 0x0016bc70, 76960, 0x00004a18, 144);
 
 // 0x05004AA8
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05004AA8, 0x0016d870, 76997, 0x00004aa8, 48);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05004AA8, 0x0016bc70, 76960, 0x00004aa8, 48);
 
 // 0x05004AD8
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05004AD8, 0x0016d870, 76997, 0x00004ad8, 256);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05004AD8, 0x0016bc70, 76960, 0x00004ad8, 256);
 
 // 0x05004BD8
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05004BD8, 0x0016d870, 76997, 0x00004bd8, 240);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05004BD8, 0x0016bc70, 76960, 0x00004bd8, 240);
 
 // 0x05004CC8
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05004CC8, 0x0016d870, 76997, 0x00004cc8, 240);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05004CC8, 0x0016bc70, 76960, 0x00004cc8, 240);
 
 // 0x05004DB8
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05004DB8, 0x0016d870, 76997, 0x00004db8, 128);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05004DB8, 0x0016bc70, 76960, 0x00004db8, 128);
 
 // 0x05004E38
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05004E38, 0x0016d870, 76997, 0x00004e38, 80);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05004E38, 0x0016bc70, 76960, 0x00004e38, 80);
 
 // 0x05004E88
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05004E88, 0x0016d870, 76997, 0x00004e88, 240);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05004E88, 0x0016bc70, 76960, 0x00004e88, 240);
 
 // 0x05004F78
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05004F78, 0x0016d870, 76997, 0x00004f78, 256);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05004F78, 0x0016bc70, 76960, 0x00004f78, 256);
 
 // 0x05005078
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05005078, 0x0016d870, 76997, 0x00005078, 240);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05005078, 0x0016bc70, 76960, 0x00005078, 240);
 
 // 0x05005168
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05005168, 0x0016d870, 76997, 0x00005168, 256);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05005168, 0x0016bc70, 76960, 0x00005168, 256);
 
 // 0x05005268
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05005268, 0x0016d870, 76997, 0x00005268, 256);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05005268, 0x0016bc70, 76960, 0x00005268, 256);
 
 // 0x05005368
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05005368, 0x0016d870, 76997, 0x00005368, 256);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05005368, 0x0016bc70, 76960, 0x00005368, 256);
 
 // 0x05005468
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05005468, 0x0016d870, 76997, 0x00005468, 256);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05005468, 0x0016bc70, 76960, 0x00005468, 256);
 
 // 0x05005568
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05005568, 0x0016d870, 76997, 0x00005568, 224);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05005568, 0x0016bc70, 76960, 0x00005568, 224);
 
 // 0x05005648 - 0x05005750
 const Gfx peach_seg5_dl_05005648[] = {
@@ -385,7 +385,7 @@ static const Lights1 peach_seg5_lights_05005FA0 = gdSPDefLights1(
 );
 
 // 0x05005FB8
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05005FB8, 0x0016d870, 76997, 0x00005fb8, 160);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05005FB8, 0x0016bc70, 76960, 0x00005fb8, 160);
 
 // 0x05006058 - 0x050060E0
 const Gfx peach_seg5_dl_05006058[] = {
@@ -431,28 +431,28 @@ static const Lights1 peach_seg5_lights_05006150 = gdSPDefLights1(
 );
 
 // 0x05006168
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05006168, 0x0016d870, 76997, 0x00006168, 128);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05006168, 0x0016bc70, 76960, 0x00006168, 128);
 
 // 0x050061E8
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_050061E8, 0x0016d870, 76997, 0x000061e8, 80);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_050061E8, 0x0016bc70, 76960, 0x000061e8, 80);
 
 // 0x05006238
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05006238, 0x0016d870, 76997, 0x00006238, 224);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05006238, 0x0016bc70, 76960, 0x00006238, 224);
 
 // 0x05006318
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05006318, 0x0016d870, 76997, 0x00006318, 240);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05006318, 0x0016bc70, 76960, 0x00006318, 240);
 
 // 0x05006408
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05006408, 0x0016d870, 76997, 0x00006408, 224);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05006408, 0x0016bc70, 76960, 0x00006408, 224);
 
 // 0x050064E8
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_050064E8, 0x0016d870, 76997, 0x000064e8, 256);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_050064E8, 0x0016bc70, 76960, 0x000064e8, 256);
 
 // 0x050065E8
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_050065E8, 0x0016d870, 76997, 0x000065e8, 256);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_050065E8, 0x0016bc70, 76960, 0x000065e8, 256);
 
 // 0x050066E8
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_050066E8, 0x0016d870, 76997, 0x000066e8, 64);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_050066E8, 0x0016bc70, 76960, 0x000066e8, 64);
 
 // 0x05006728 - 0x05006798
 const Gfx peach_seg5_dl_05006728[] = {
@@ -549,19 +549,19 @@ static const Lights1 peach_seg5_lights_05006A90 = gdSPDefLights1(
 );
 
 // 0x05006AA8
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05006AA8, 0x0016d870, 76997, 0x00006aa8, 256);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05006AA8, 0x0016bc70, 76960, 0x00006aa8, 256);
 
 // 0x05006BA8
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05006BA8, 0x0016d870, 76997, 0x00006ba8, 256);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05006BA8, 0x0016bc70, 76960, 0x00006ba8, 256);
 
 // 0x05006CA8
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05006CA8, 0x0016d870, 76997, 0x00006ca8, 256);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05006CA8, 0x0016bc70, 76960, 0x00006ca8, 256);
 
 // 0x05006DA8
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05006DA8, 0x0016d870, 76997, 0x00006da8, 256);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05006DA8, 0x0016bc70, 76960, 0x00006da8, 256);
 
 // 0x05006EA8
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05006EA8, 0x0016d870, 76997, 0x00006ea8, 256);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05006EA8, 0x0016bc70, 76960, 0x00006ea8, 256);
 
 // 0x05006FA8 - 0x05007230
 const Gfx peach_seg5_dl_05006FA8[] = {
@@ -654,22 +654,22 @@ static const Lights1 peach_seg5_lights_05007288 = gdSPDefLights1(
 );
 
 // 0x050072A0
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_050072A0, 0x0016d870, 76997, 0x00007300, 224);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_050072A0, 0x0016bc70, 76960, 0x000072a0, 224);
 
 // 0x05007380
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05007380, 0x0016d870, 76997, 0x000073e0, 256);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05007380, 0x0016bc70, 76960, 0x00007380, 256);
 
 // 0x05007480
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05007480, 0x0016d870, 76997, 0x000074e0, 256);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05007480, 0x0016bc70, 76960, 0x00007480, 256);
 
 // 0x05007580
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05007580, 0x0016d870, 76997, 0x000075e0, 256);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05007580, 0x0016bc70, 76960, 0x00007580, 256);
 
 // 0x05007680
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05007680, 0x0016d870, 76997, 0x000076e0, 256);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05007680, 0x0016bc70, 76960, 0x00007680, 256);
 
 // 0x05007780
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05007780, 0x0016d870, 76997, 0x000077e0, 144);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05007780, 0x0016bc70, 76960, 0x00007780, 144);
 
 // 0x05007810 - 0x05007AB8
 const Gfx peach_seg5_dl_05007810[] = {
@@ -739,10 +739,10 @@ static const Lights1 peach_seg5_lights_05007AE0 = gdSPDefLights1(
 );
 
 // 0x05007AF8
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05007AF8, 0x0016d870, 76997, 0x00007b58, 240);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05007AF8, 0x0016bc70, 76960, 0x00007af8, 240);
 
 // 0x05007BE8
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05007BE8, 0x0016d870, 76997, 0x00007c48, 256);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05007BE8, 0x0016bc70, 76960, 0x00007be8, 256);
 
 // 0x05007CE8 - 0x05007E58
 const Gfx peach_seg5_dl_05007CE8[] = {
@@ -797,10 +797,10 @@ static const Lights1 peach_seg5_lights_05007EB0 = gdSPDefLights1(
 );
 
 // 0x05007EC8
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05007EC8, 0x0016d870, 76997, 0x00007f28, 240);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05007EC8, 0x0016bc70, 76960, 0x00007ec8, 240);
 
 // 0x05007FB8
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05007FB8, 0x0016d870, 76997, 0x00008018, 256);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05007FB8, 0x0016bc70, 76960, 0x00007fb8, 256);
 
 // 0x050080B8 - 0x05008228
 const Gfx peach_seg5_dl_050080B8[] = {
@@ -856,10 +856,10 @@ static const Lights1 peach_seg5_lights_05008280 = gdSPDefLights1(
 );
 
 // 0x05008298
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05008298, 0x0016d870, 76997, 0x000082f8, 192);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05008298, 0x0016bc70, 76960, 0x00008298, 192);
 
 // 0x05008358
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05008358, 0x0016d870, 76997, 0x000083b8, 208);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05008358, 0x0016bc70, 76960, 0x00008358, 208);
 
 // 0x05008428 - 0x050084C0
 const Gfx peach_seg5_dl_05008428[] = {
@@ -918,7 +918,7 @@ static const Lights1 peach_seg5_lights_050085D0 = gdSPDefLights1(
 );
 
 // 0x050085E8
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_050085E8, 0x0016d870, 76997, 0x00008648, 224);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_050085E8, 0x0016bc70, 76960, 0x000085e8, 224);
 
 // 0x050086C8 - 0x050087A8
 const Gfx peach_seg5_dl_050086C8[] = {
@@ -957,10 +957,10 @@ static const Lights1 peach_seg5_lights_050087D0 = gdSPDefLights1(
 );
 
 // 0x050087E8
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_050087E8, 0x0016d870, 76997, 0x00008848, 192);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_050087E8, 0x0016bc70, 76960, 0x000087e8, 192);
 
 // 0x050088A8
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_050088A8, 0x0016d870, 76997, 0x00008908, 208);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_050088A8, 0x0016bc70, 76960, 0x000088a8, 208);
 
 // 0x05008978 - 0x05008A10
 const Gfx peach_seg5_dl_05008978[] = {
@@ -1019,7 +1019,7 @@ static const Lights1 peach_seg5_lights_05008B20 = gdSPDefLights1(
 );
 
 // 0x05008B38
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05008B38, 0x0016d870, 76997, 0x00008b98, 224);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05008B38, 0x0016bc70, 76960, 0x00008b38, 224);
 
 // 0x05008C18 - 0x05008CF8
 const Gfx peach_seg5_dl_05008C18[] = {
@@ -1057,7 +1057,7 @@ static const Lights1 peach_seg5_lights_05008D20 = gdSPDefLights1(
 );
 
 // 0x05008D38
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05008D38, 0x0016d870, 76997, 0x00008d98, 256);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05008D38, 0x0016bc70, 76960, 0x00008d38, 256);
 
 // 0x05008E38 - 0x05008F20
 const Gfx peach_seg5_dl_05008E38[] = {
@@ -1096,7 +1096,7 @@ static const Lights1 peach_seg5_lights_05008F48 = gdSPDefLights1(
 );
 
 // 0x05008F60
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05008F60, 0x0016d870, 76997, 0x00008fc0, 256);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05008F60, 0x0016bc70, 76960, 0x00008f60, 256);
 
 // 0x05009060 - 0x05009148
 const Gfx peach_seg5_dl_05009060[] = {
@@ -1135,10 +1135,10 @@ static const Lights1 peach_seg5_lights_05009170 = gdSPDefLights1(
 );
 
 // 0x05009188
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05009188, 0x0016d870, 76997, 0x000091e8, 256);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05009188, 0x0016bc70, 76960, 0x00009188, 256);
 
 // 0x05009288
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05009288, 0x0016d870, 76997, 0x000092e8, 256);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05009288, 0x0016bc70, 76960, 0x00009288, 256);
 
 // 0x05009388 - 0x05009500
 const Gfx peach_seg5_dl_05009388[] = {
@@ -1187,13 +1187,13 @@ static const Lights1 peach_seg5_lights_05009528 = gdSPDefLights1(
 );
 
 // 0x05009540
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05009540, 0x0016d870, 76997, 0x000095a0, 256);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05009540, 0x0016bc70, 76960, 0x00009540, 256);
 
 // 0x05009640
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05009640, 0x0016d870, 76997, 0x000096a0, 256);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05009640, 0x0016bc70, 76960, 0x00009640, 256);
 
 // 0x05009740
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05009740, 0x0016d870, 76997, 0x000097a0, 128);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05009740, 0x0016bc70, 76960, 0x00009740, 128);
 
 // 0x050097C0 - 0x05009940
 const Gfx peach_seg5_dl_050097C0[] = {
@@ -1243,19 +1243,19 @@ static const Lights1 peach_seg5_lights_05009968 = gdSPDefLights1(
 );
 
 // 0x05009980
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05009980, 0x0016d870, 76997, 0x000099e0, 240);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05009980, 0x0016bc70, 76960, 0x00009980, 240);
 
 // 0x05009A70
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05009A70, 0x0016d870, 76997, 0x00009ad0, 240);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05009A70, 0x0016bc70, 76960, 0x00009a70, 240);
 
 // 0x05009B60
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05009B60, 0x0016d870, 76997, 0x00009bc0, 256);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05009B60, 0x0016bc70, 76960, 0x00009b60, 256);
 
 // 0x05009C60
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05009C60, 0x0016d870, 76997, 0x00009cc0, 240);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05009C60, 0x0016bc70, 76960, 0x00009c60, 240);
 
 // 0x05009D50
-ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05009D50, 0x0016d870, 76997, 0x00009db0, 208);
+ROM_ASSET_LOAD_VTX(peach_seg5_vertex_05009D50, 0x0016bc70, 76960, 0x00009d50, 208);
 
 // 0x05009E20 - 0x0500A0A8
 const Gfx peach_seg5_dl_05009E20[] = {

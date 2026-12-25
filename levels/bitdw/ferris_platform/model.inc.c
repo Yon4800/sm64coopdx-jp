@@ -1,9 +1,9 @@
 #include "pc/rom_assets.h"
 // 0x0700B948 - 0x0700BA48
-ROM_ASSET_LOAD_VTX(bitdw_seg7_vertex_0700B948, 0x00454e00, 29021, 0x0000b948, 256);
+ROM_ASSET_LOAD_VTX(bitdw_seg7_vertex_0700B948, 0x00452d40, 29024, 0x0000b948, 256);
 
 // 0x0700BA48 - 0x0700BAC8
-ROM_ASSET_LOAD_VTX(bitdw_seg7_vertex_0700BA48, 0x00454e00, 29021, 0x0000ba48, 128);
+ROM_ASSET_LOAD_VTX(bitdw_seg7_vertex_0700BA48, 0x00452d40, 29024, 0x0000ba48, 128);
 
 // 0x0700BAC8 - 0x0700BB58
 static const Gfx bitdw_seg7_dl_0700BAC8[] = {

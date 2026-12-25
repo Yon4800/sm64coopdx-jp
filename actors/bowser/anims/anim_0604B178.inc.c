@@ -1,9 +1,9 @@
 #include "pc/rom_assets.h"
 // 0x0604A8FC
-ROM_ASSET_LOAD_ANIM(bowser_seg6_animvalue_0604A8FC, 0x00188440, 199722, 0x0004aa4c, 1632);
+ROM_ASSET_LOAD_ANIM(bowser_seg6_animvalue_0604A8FC, 0x00186810, 199664, 0x0004a8fc, 1632);
 
 // 0x0604AF5C
-ROM_ASSET_LOAD_ANIM(bowser_seg6_animindex_0604AF5C, 0x00188440, 199722, 0x0004b0ac, 540);
+ROM_ASSET_LOAD_ANIM(bowser_seg6_animindex_0604AF5C, 0x00186810, 199664, 0x0004af5c, 540);
 
 // 0x0604B178
 static const struct Animation bowser_seg6_anim_0604B178 = {

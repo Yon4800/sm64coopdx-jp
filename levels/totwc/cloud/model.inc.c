@@ -1,6 +1,6 @@
 #include "pc/rom_assets.h"
 // 0x07007930 - 0x07007970
-ROM_ASSET_LOAD_VTX(totwc_seg7_vertex_07007930, 0x004bec30, 15051, 0x00007930, 64);
+ROM_ASSET_LOAD_VTX(totwc_seg7_vertex_07007930, 0x004bcbd0, 15056, 0x00007930, 64);
 
 // 0x07007970 - 0x070079A8
 static const Gfx totwc_seg7_dl_07007970[] = {

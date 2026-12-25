@@ -23,16 +23,16 @@ static const Lights1 ukiki_seg5_lights_05007BA0 = gdSPDefLights1(
 UNUSED static const u64 ukiki_unused_1 = 1;
 
 // 0x05007BC0
-ROM_ASSET_LOAD_TEXTURE(ukiki_seg5_texture_05007BC0, "actors/ukiki/ukiki_face.rgba16.inc.c", 0x001521d0, 57608, 0x00007bc0, 4096);
+ROM_ASSET_LOAD_TEXTURE(ukiki_seg5_texture_05007BC0, "actors/ukiki/ukiki_face.rgba16.inc.c", 0x001505d0, 57616, 0x00007bc0, 4096);
 
 // 0x05008BC0
-ROM_ASSET_LOAD_TEXTURE(ukiki_seg5_texture_05008BC0, "actors/ukiki/ukiki_face_blink.rgba16.inc.c", 0x001521d0, 57608, 0x00008bc0, 4096);
+ROM_ASSET_LOAD_TEXTURE(ukiki_seg5_texture_05008BC0, "actors/ukiki/ukiki_face_blink.rgba16.inc.c", 0x001505d0, 57616, 0x00008bc0, 4096);
 
 // 0x05009BC0
-ROM_ASSET_LOAD_TEXTURE(ukiki_seg5_texture_05009BC0, "actors/ukiki/ukiki_butt.rgba16.inc.c", 0x001521d0, 57608, 0x00009bc0, 2048);
+ROM_ASSET_LOAD_TEXTURE(ukiki_seg5_texture_05009BC0, "actors/ukiki/ukiki_butt.rgba16.inc.c", 0x001505d0, 57616, 0x00009bc0, 2048);
 
 // 0x0500A3C0
-ROM_ASSET_LOAD_TEXTURE(ukiki_seg5_texture_0500A3C0, "actors/ukiki/ukiki_fur.rgba16.inc.c", 0x001521d0, 57608, 0x0000a3c0, 2048);
+ROM_ASSET_LOAD_TEXTURE(ukiki_seg5_texture_0500A3C0, "actors/ukiki/ukiki_fur.rgba16.inc.c", 0x001505d0, 57616, 0x0000a3c0, 2048);
 
 // 0x0500ABC0
 static const Lights1 ukiki_seg5_lights_0500ABC0 = gdSPDefLights1(
@@ -47,19 +47,19 @@ static const Lights1 ukiki_seg5_lights_0500ABD8 = gdSPDefLights1(
 );
 
 // 0x0500ABF0
-ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500ABF0, 0x001521d0, 57608, 0x0000abf0, 256);
+ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500ABF0, 0x001505d0, 57616, 0x0000abf0, 256);
 
 // 0x0500ACF0
-ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500ACF0, 0x001521d0, 57608, 0x0000acf0, 256);
+ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500ACF0, 0x001505d0, 57616, 0x0000acf0, 256);
 
 // 0x0500ADF0
-ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500ADF0, 0x001521d0, 57608, 0x0000adf0, 256);
+ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500ADF0, 0x001505d0, 57616, 0x0000adf0, 256);
 
 // 0x0500AEF0
-ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500AEF0, 0x001521d0, 57608, 0x0000aef0, 112);
+ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500AEF0, 0x001505d0, 57616, 0x0000aef0, 112);
 
 // 0x0500AF60
-ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500AF60, 0x001521d0, 57608, 0x0000af60, 224);
+ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500AF60, 0x001505d0, 57616, 0x0000af60, 224);
 
 // 0x0500B040 - 0x0500B1D8
 const Gfx ukiki_seg5_dl_0500B040[] = {
@@ -158,16 +158,16 @@ static const Lights1 ukiki_seg5_lights_0500B338 = gdSPDefLights1(
 );
 
 // 0x0500B350
-ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500B350, 0x001521d0, 57608, 0x0000b350, 240);
+ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500B350, 0x001505d0, 57616, 0x0000b350, 240);
 
 // 0x0500B440
-ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500B440, 0x001521d0, 57608, 0x0000b440, 256);
+ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500B440, 0x001505d0, 57616, 0x0000b440, 256);
 
 // 0x0500B540
-ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500B540, 0x001521d0, 57608, 0x0000b540, 224);
+ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500B540, 0x001505d0, 57616, 0x0000b540, 224);
 
 // 0x0500B620
-ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500B620, 0x001521d0, 57608, 0x0000b620, 64);
+ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500B620, 0x001505d0, 57616, 0x0000b620, 64);
 
 // 0x0500B660 - 0x0500B7E8
 const Gfx ukiki_seg5_dl_0500B660[] = {
@@ -237,7 +237,7 @@ static const Lights1 ukiki_seg5_lights_0500B888 = gdSPDefLights1(
 );
 
 // 0x0500B8A0
-ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500B8A0, 0x001521d0, 57608, 0x0000b8a0, 128);
+ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500B8A0, 0x001505d0, 57616, 0x0000b8a0, 128);
 
 // 0x0500B920 - 0x0500B988
 const Gfx ukiki_seg5_dl_0500B920[] = {
@@ -276,7 +276,7 @@ static const Lights1 ukiki_seg5_lights_0500B9E8 = gdSPDefLights1(
 );
 
 // 0x0500BA00
-ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500BA00, 0x001521d0, 57608, 0x0000ba00, 144);
+ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500BA00, 0x001505d0, 57616, 0x0000ba00, 144);
 
 // 0x0500BA90 - 0x0500BB28
 const Gfx ukiki_seg5_dl_0500BA90[] = {
@@ -318,7 +318,7 @@ static const Lights1 ukiki_seg5_lights_0500BB88 = gdSPDefLights1(
 );
 
 // 0x0500BBA0
-ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500BBA0, 0x001521d0, 57608, 0x0000bba0, 112);
+ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500BBA0, 0x001505d0, 57616, 0x0000bba0, 112);
 
 // 0x0500BC10 - 0x0500BC78
 const Gfx ukiki_seg5_dl_0500BC10[] = {
@@ -357,7 +357,7 @@ static const Lights1 ukiki_seg5_lights_0500BCD8 = gdSPDefLights1(
 );
 
 // 0x0500BCF0
-ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500BCF0, 0x001521d0, 57608, 0x0000bcf0, 176);
+ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500BCF0, 0x001505d0, 57616, 0x0000bcf0, 176);
 
 // 0x0500BDA0 - 0x0500BE38
 const Gfx ukiki_seg5_dl_0500BDA0[] = {
@@ -399,7 +399,7 @@ static const Lights1 ukiki_seg5_lights_0500BE98 = gdSPDefLights1(
 );
 
 // 0x0500BEB0
-ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500BEB0, 0x001521d0, 57608, 0x0000beb0, 176);
+ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500BEB0, 0x001505d0, 57616, 0x0000beb0, 176);
 
 // 0x0500BF60 - 0x0500BFF8
 const Gfx ukiki_seg5_dl_0500BF60[] = {
@@ -441,7 +441,7 @@ static const Lights1 ukiki_seg5_lights_0500C058 = gdSPDefLights1(
 );
 
 // 0x0500C070
-ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500C070, 0x001521d0, 57608, 0x0000c070, 176);
+ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500C070, 0x001505d0, 57616, 0x0000c070, 176);
 
 // 0x0500C120 - 0x0500C1B8
 const Gfx ukiki_seg5_dl_0500C120[] = {
@@ -483,7 +483,7 @@ static const Lights1 ukiki_seg5_lights_0500C218 = gdSPDefLights1(
 );
 
 // 0x0500C230
-ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500C230, 0x001521d0, 57608, 0x0000c230, 160);
+ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500C230, 0x001505d0, 57616, 0x0000c230, 160);
 
 // 0x0500C2D0 - 0x0500C368
 const Gfx ukiki_seg5_dl_0500C2D0[] = {
@@ -525,7 +525,7 @@ static const Lights1 ukiki_seg5_lights_0500C3C8 = gdSPDefLights1(
 );
 
 // 0x0500C3E0
-ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500C3E0, 0x001521d0, 57608, 0x0000c3e0, 176);
+ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500C3E0, 0x001505d0, 57616, 0x0000c3e0, 176);
 
 // 0x0500C490 - 0x0500C528
 const Gfx ukiki_seg5_dl_0500C490[] = {
@@ -567,7 +567,7 @@ static const Lights1 ukiki_seg5_lights_0500C588 = gdSPDefLights1(
 );
 
 // 0x0500C5A0
-ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500C5A0, 0x001521d0, 57608, 0x0000c5a0, 176);
+ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500C5A0, 0x001505d0, 57616, 0x0000c5a0, 176);
 
 // 0x0500C650 - 0x0500C6E8
 const Gfx ukiki_seg5_dl_0500C650[] = {
@@ -609,7 +609,7 @@ static const Lights1 ukiki_seg5_lights_0500C748 = gdSPDefLights1(
 );
 
 // 0x0500C760
-ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500C760, 0x001521d0, 57608, 0x0000c760, 160);
+ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500C760, 0x001505d0, 57616, 0x0000c760, 160);
 
 // 0x0500C800 - 0x0500C898
 const Gfx ukiki_seg5_dl_0500C800[] = {
@@ -651,7 +651,7 @@ static const Lights1 ukiki_seg5_lights_0500C8F8 = gdSPDefLights1(
 );
 
 // 0x0500C910
-ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500C910, 0x001521d0, 57608, 0x0000c910, 160);
+ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500C910, 0x001505d0, 57616, 0x0000c910, 160);
 
 // 0x0500C9B0 - 0x0500CA48
 const Gfx ukiki_seg5_dl_0500C9B0[] = {
@@ -687,22 +687,22 @@ const Gfx ukiki_seg5_dl_0500CA48[] = {
 };
 
 // 0x0500CAA8
-ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500CAA8, 0x001521d0, 57608, 0x0000caa8, 256);
+ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500CAA8, 0x001505d0, 57616, 0x0000caa8, 256);
 
 // 0x0500CBA8
-ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500CBA8, 0x001521d0, 57608, 0x0000cba8, 128);
+ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500CBA8, 0x001505d0, 57616, 0x0000cba8, 128);
 
 // 0x0500CC28
-ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500CC28, 0x001521d0, 57608, 0x0000cc28, 256);
+ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500CC28, 0x001505d0, 57616, 0x0000cc28, 256);
 
 // 0x0500CD28
-ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500CD28, 0x001521d0, 57608, 0x0000cd28, 128);
+ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500CD28, 0x001505d0, 57616, 0x0000cd28, 128);
 
 // 0x0500CDA8
-ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500CDA8, 0x001521d0, 57608, 0x0000cda8, 240);
+ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500CDA8, 0x001505d0, 57616, 0x0000cda8, 240);
 
 // 0x0500CE98
-ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500CE98, 0x001521d0, 57608, 0x0000ce98, 208);
+ROM_ASSET_LOAD_VTX(ukiki_seg5_vertex_0500CE98, 0x001505d0, 57616, 0x0000ce98, 208);
 
 // 0x0500CF68 - 0x0500CFF0
 const Gfx ukiki_seg5_dl_0500CF68[] = {

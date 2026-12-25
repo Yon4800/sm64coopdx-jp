@@ -2,7 +2,7 @@
 // Tornado
 
 // 0x05013128
-ROM_ASSET_LOAD_TEXTURE(tornado_seg5_texture_05013128, "actors/tornado/tornado.ia16.inc.c", 0x0013b910, 41727, 0x00012848, 4096);
+ROM_ASSET_LOAD_TEXTURE(tornado_seg5_texture_05013128, "actors/tornado/tornado.ia16.inc.c", 0x00139d10, 41728, 0x00012848, 4096);
 
 // 0x05014128
 static const Lights1 tornado_seg5_lights_05014128 = gdSPDefLights1(
@@ -11,16 +11,16 @@ static const Lights1 tornado_seg5_lights_05014128 = gdSPDefLights1(
 );
 
 // 0x05014140
-ROM_ASSET_LOAD_VTX(tornado_seg5_vertex_05014140, 0x00145e90, 48337, 0x00014140, 224);
+ROM_ASSET_LOAD_VTX(tornado_seg5_vertex_05014140, 0x00144290, 48352, 0x00014140, 224);
 
 // 0x05014220
-ROM_ASSET_LOAD_VTX(tornado_seg5_vertex_05014220, 0x00145e90, 48337, 0x00014220, 256);
+ROM_ASSET_LOAD_VTX(tornado_seg5_vertex_05014220, 0x00144290, 48352, 0x00014220, 256);
 
 // 0x05014320
-ROM_ASSET_LOAD_VTX(tornado_seg5_vertex_05014320, 0x00145e90, 48337, 0x00014320, 224);
+ROM_ASSET_LOAD_VTX(tornado_seg5_vertex_05014320, 0x00144290, 48352, 0x00014320, 224);
 
 // 0x05014400
-ROM_ASSET_LOAD_VTX(tornado_seg5_vertex_05014400, 0x00145e90, 48337, 0x00014400, 80);
+ROM_ASSET_LOAD_VTX(tornado_seg5_vertex_05014400, 0x00144290, 48352, 0x00014400, 80);
 
 // 0x05014450 - 0x050145C0
 const Gfx tornado_seg5_dl_05014450[] = {

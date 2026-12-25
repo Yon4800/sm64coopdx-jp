@@ -8,16 +8,16 @@ static const Lights1 purple_switch_seg8_lights_0800C090 = gdSPDefLights1(
 );
 
 // 0x0800C0A8
-ROM_ASSET_LOAD_TEXTURE(purple_switch_seg8_texture_0800C0A8, "actors/purple_switch/purple_switch_base.rgba16.inc.c", 0x001f2200, 59076, 0x0000c0a8, 128);
+ROM_ASSET_LOAD_TEXTURE(purple_switch_seg8_texture_0800C0A8, "actors/purple_switch/purple_switch_base.rgba16.inc.c", 0x001f0530, 59088, 0x0000c0a8, 128);
 
 // 0x0800C128
-ROM_ASSET_LOAD_TEXTURE(purple_switch_seg8_texture_0800C128, "actors/purple_switch/purple_switch_exclamation_point.rgba16.inc.c", 0x001f2200, 59076, 0x0000c128, 1024);
+ROM_ASSET_LOAD_TEXTURE(purple_switch_seg8_texture_0800C128, "actors/purple_switch/purple_switch_exclamation_point.rgba16.inc.c", 0x001f0530, 59088, 0x0000c128, 1024);
 
 // 0x0800C528
-ROM_ASSET_LOAD_VTX(purple_switch_seg8_vertex_0800C528, 0x001f2200, 59076, 0x0000c528, 256);
+ROM_ASSET_LOAD_VTX(purple_switch_seg8_vertex_0800C528, 0x001f0530, 59088, 0x0000c528, 256);
 
 // 0x0800C628
-ROM_ASSET_LOAD_VTX(purple_switch_seg8_vertex_0800C628, 0x001f2200, 59076, 0x0000c628, 64);
+ROM_ASSET_LOAD_VTX(purple_switch_seg8_vertex_0800C628, 0x001f0530, 59088, 0x0000c628, 64);
 
 // 0x0800C668 - 0x0800C6E0
 const Gfx purple_switch_seg8_dl_0800C668[] = {

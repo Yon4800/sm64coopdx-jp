@@ -74,40 +74,40 @@ static const Lights1 hoot_seg5_lights_05000A08 = gdSPDefLights1(
 );
 
 // 0x05000A20
-ROM_ASSET_LOAD_TEXTURE(hoot_seg5_texture_05000A20, "actors/hoot/hoot_eyes.rgba16.inc.c", 0x0012a7e0, 32879, 0x00000a20, 2048);
+ROM_ASSET_LOAD_TEXTURE(hoot_seg5_texture_05000A20, "actors/hoot/hoot_eyes.rgba16.inc.c", 0x00128be0, 32880, 0x00000a20, 2048);
 
 // 0x05001220
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05001220, 0x0012a7e0, 32879, 0x00001220, 240);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05001220, 0x00128be0, 32880, 0x00001220, 240);
 
 // 0x05001310
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05001310, 0x0012a7e0, 32879, 0x00001310, 192);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05001310, 0x00128be0, 32880, 0x00001310, 192);
 
 // 0x050013D0
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_050013D0, 0x0012a7e0, 32879, 0x000013d0, 48);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_050013D0, 0x00128be0, 32880, 0x000013d0, 48);
 
 // 0x05001400
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05001400, 0x0012a7e0, 32879, 0x00001400, 240);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05001400, 0x00128be0, 32880, 0x00001400, 240);
 
 // 0x050014F0
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_050014F0, 0x0012a7e0, 32879, 0x000014f0, 240);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_050014F0, 0x00128be0, 32880, 0x000014f0, 240);
 
 // 0x050015E0
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_050015E0, 0x0012a7e0, 32879, 0x000015e0, 240);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_050015E0, 0x00128be0, 32880, 0x000015e0, 240);
 
 // 0x050016D0
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_050016D0, 0x0012a7e0, 32879, 0x000016d0, 240);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_050016D0, 0x00128be0, 32880, 0x000016d0, 240);
 
 // 0x050017C0
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_050017C0, 0x0012a7e0, 32879, 0x000017c0, 240);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_050017C0, 0x00128be0, 32880, 0x000017c0, 240);
 
 // 0x050018B0
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_050018B0, 0x0012a7e0, 32879, 0x000018b0, 240);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_050018B0, 0x00128be0, 32880, 0x000018b0, 240);
 
 // 0x050019A0
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_050019A0, 0x0012a7e0, 32879, 0x000019a0, 240);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_050019A0, 0x00128be0, 32880, 0x000019a0, 240);
 
 // 0x05001A90
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05001A90, 0x0012a7e0, 32879, 0x00001a90, 240);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05001A90, 0x00128be0, 32880, 0x00001a90, 240);
 
 // 0x05001B80 - 0x05001C00
 const Gfx hoot_seg5_dl_05001B80[] = {
@@ -189,14 +189,14 @@ static const Lights1 hoot_seg5_lights_05001E38 = gdSPDefLights1(
 );
 
 // 0x05001E50
-ROM_ASSET_LOAD_TEXTURE(hoot_seg5_texture_05001E50, "actors/hoot/hoot_wing.rgba16.inc.c", 0x0012a7e0, 32879, 0x00001e50, 2048);
+ROM_ASSET_LOAD_TEXTURE(hoot_seg5_texture_05001E50, "actors/hoot/hoot_wing.rgba16.inc.c", 0x00128be0, 32880, 0x00001e50, 2048);
 
 // 0x05002650
-ROM_ASSET_LOAD_TEXTURE(hoot_seg5_texture_05002650, "actors/hoot/hoot_wing_tip.rgba16.inc.c", 0x0012a7e0, 32879, 0x00002650, 2048);
+ROM_ASSET_LOAD_TEXTURE(hoot_seg5_texture_05002650, "actors/hoot/hoot_wing_tip.rgba16.inc.c", 0x00128be0, 32880, 0x00002650, 2048);
 
 // //! The vertex macro which calls this has too large of a size.
 // 0x05002E50
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05002E50, 0x0012a7e0, 32879, 0x00002e50, 96);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05002E50, 0x00128be0, 32880, 0x00002e50, 96);
 
 // vertex   -752,      0,   1280,  -2800,      0,  0x07, 0x00, 0x00, 0x00
 // vertex  -6656,      0,      0,  -3328,      0,  0x07, 0x3F, 0xF1, 0x00
@@ -242,7 +242,7 @@ static const Lights1 hoot_seg5_lights_05002F60 = gdSPDefLights1(
 
 // //! The vertex macro which calls this has too large of a size.
 // 0x05002F78
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05002F78, 0x0012a7e0, 32879, 0x00002f78, 96);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05002F78, 0x00128be0, 32880, 0x00002f78, 96);
 
 // vertex   -752,      0,   1280,  -2800,      0,  0x07, 0x00, 0x00, 0x00
 // vertex  -6656,      0,      0,  -3328,      0,  0x07, 0x3F, 0xF1, 0x00
@@ -288,7 +288,7 @@ static const Lights1 hoot_seg5_lights_05003088 = gdSPDefLights1(
 
 // //! The vertex macro which calls this has too large of a size.
 // 0x050030A0
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_050030A0, 0x0012a7e0, 32879, 0x000030a0, 96);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_050030A0, 0x00128be0, 32880, 0x000030a0, 96);
 
 // vertex   -752,      0,   1280,  -2800,      0,  0x07, 0x00, 0x00, 0x00
 // vertex  -6656,      0,      0,  -3328,      0,  0x07, 0x3F, 0xF1, 0x00
@@ -334,7 +334,7 @@ static const Lights1 hoot_seg5_lights_050031B0 = gdSPDefLights1(
 
 // //! The vertex macro which calls this has too large of a size.
 // 0x050031C8
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_050031C8, 0x0012a7e0, 32879, 0x000031c8, 96);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_050031C8, 0x00128be0, 32880, 0x000031c8, 96);
 
 // vertex   -752,      0,   1280,  -2800,      0,  0x07, 0x00, 0x00, 0x00
 // vertex  -6656,      0,      0,  -3328,      0,  0x07, 0x3F, 0xF1, 0x00
@@ -380,7 +380,7 @@ static const Lights1 hoot_seg5_lights_050032D8 = gdSPDefLights1(
 
 // //! The vertex macro which calls this has too large of a size.
 // 0x050032F0
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_050032F0, 0x0012a7e0, 32879, 0x000032f0, 96);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_050032F0, 0x00128be0, 32880, 0x000032f0, 96);
 
 // vertex   -752,      0,   1280,  -2800,      0,  0x07, 0x00, 0x00, 0x00
 // vertex  -6656,      0,      0,  -3328,      0,  0x07, 0x3F, 0xF1, 0x00
@@ -426,7 +426,7 @@ static const Lights1 hoot_seg5_lights_05003400 = gdSPDefLights1(
 
 // //! The vertex macro which calls this has too large of a size.
 // 0x05003418
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05003418, 0x0012a7e0, 32879, 0x00003418, 96);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05003418, 0x00128be0, 32880, 0x00003418, 96);
 
 // vertex   -752,      0,   1280,  -2800,      0,  0x07, 0x00, 0x00, 0x00
 // vertex  -6656,      0,      0,  -3328,      0,  0x07, 0x3F, 0xF1, 0x00
@@ -472,7 +472,7 @@ static const Lights1 hoot_seg5_lights_05003528 = gdSPDefLights1(
 
 // //! The vertex macro which calls this has too large of a size.
 // 0x05003540
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05003540, 0x0012a7e0, 32879, 0x00003540, 96);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05003540, 0x00128be0, 32880, 0x00003540, 96);
 
 // vertex   -752,      0,   1280,  -2800,      0,  0x07, 0x00, 0x00, 0x00
 // vertex  -6656,      0,      0,  -3328,      0,  0x07, 0x3F, 0xF1, 0x00
@@ -518,7 +518,7 @@ static const Lights1 hoot_seg5_lights_05003650 = gdSPDefLights1(
 
 // //! The vertex macro which calls this has too large of a size.
 // 0x05003668
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05003668, 0x0012a7e0, 32879, 0x00003668, 96);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05003668, 0x00128be0, 32880, 0x00003668, 96);
 
 // vertex   -752,      0,   1280,  -2800,      0,  0x07, 0x00, 0x00, 0x00
 // vertex  -6656,      0,      0,  -3328,      0,  0x07, 0x3F, 0xF1, 0x00
@@ -557,70 +557,70 @@ const Gfx hoot_seg5_dl_05003728[] = {
 };
 
 // 0x05003778
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05003778, 0x0012a7e0, 32879, 0x00003778, 240);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05003778, 0x00128be0, 32880, 0x00003778, 240);
 
 // 0x05003868
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05003868, 0x0012a7e0, 32879, 0x00003868, 240);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05003868, 0x00128be0, 32880, 0x00003868, 240);
 
 // 0x05003958
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05003958, 0x0012a7e0, 32879, 0x00003958, 256);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05003958, 0x00128be0, 32880, 0x00003958, 256);
 
 // 0x05003A58
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05003A58, 0x0012a7e0, 32879, 0x00003a58, 240);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05003A58, 0x00128be0, 32880, 0x00003a58, 240);
 
 // 0x05003B48
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05003B48, 0x0012a7e0, 32879, 0x00003b48, 96);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05003B48, 0x00128be0, 32880, 0x00003b48, 96);
 
 // 0x05003BA8
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05003BA8, 0x0012a7e0, 32879, 0x00003ba8, 240);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05003BA8, 0x00128be0, 32880, 0x00003ba8, 240);
 
 // 0x05003C98
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05003C98, 0x0012a7e0, 32879, 0x00003c98, 192);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05003C98, 0x00128be0, 32880, 0x00003c98, 192);
 
 // 0x05003D58
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05003D58, 0x0012a7e0, 32879, 0x00003d58, 256);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05003D58, 0x00128be0, 32880, 0x00003d58, 256);
 
 // 0x05003E58
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05003E58, 0x0012a7e0, 32879, 0x00003e58, 192);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05003E58, 0x00128be0, 32880, 0x00003e58, 192);
 
 // 0x05003F18
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05003F18, 0x0012a7e0, 32879, 0x00003f18, 64);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05003F18, 0x00128be0, 32880, 0x00003f18, 64);
 
 // 0x05003F58
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05003F58, 0x0012a7e0, 32879, 0x00003f58, 240);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05003F58, 0x00128be0, 32880, 0x00003f58, 240);
 
 // 0x05004048
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05004048, 0x0012a7e0, 32879, 0x00004048, 192);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05004048, 0x00128be0, 32880, 0x00004048, 192);
 
 // 0x05004108
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05004108, 0x0012a7e0, 32879, 0x00004108, 240);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05004108, 0x00128be0, 32880, 0x00004108, 240);
 
 // 0x050041F8
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_050041F8, 0x0012a7e0, 32879, 0x000041f8, 224);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_050041F8, 0x00128be0, 32880, 0x000041f8, 224);
 
 // 0x050042D8
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_050042D8, 0x0012a7e0, 32879, 0x000042d8, 224);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_050042D8, 0x00128be0, 32880, 0x000042d8, 224);
 
 // 0x050043B8
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_050043B8, 0x0012a7e0, 32879, 0x000043b8, 240);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_050043B8, 0x00128be0, 32880, 0x000043b8, 240);
 
 // 0x050044A8
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_050044A8, 0x0012a7e0, 32879, 0x000044a8, 160);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_050044A8, 0x00128be0, 32880, 0x000044a8, 160);
 
 // 0x05004548
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05004548, 0x0012a7e0, 32879, 0x00004548, 256);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05004548, 0x00128be0, 32880, 0x00004548, 256);
 
 // 0x05004648
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05004648, 0x0012a7e0, 32879, 0x00004648, 192);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05004648, 0x00128be0, 32880, 0x00004648, 192);
 
 // 0x05004708
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05004708, 0x0012a7e0, 32879, 0x00004708, 64);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05004708, 0x00128be0, 32880, 0x00004708, 64);
 
 // 0x05004748
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05004748, 0x0012a7e0, 32879, 0x00004748, 224);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05004748, 0x00128be0, 32880, 0x00004748, 224);
 
 // 0x05004828
-ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05004828, 0x0012a7e0, 32879, 0x00004828, 256);
+ROM_ASSET_LOAD_VTX(hoot_seg5_vertex_05004828, 0x00128be0, 32880, 0x00004828, 256);
 
 // 0x05004928 - 0x05004A98
 const Gfx hoot_seg5_dl_05004928[] = {

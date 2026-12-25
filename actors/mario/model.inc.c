@@ -50,7 +50,7 @@ ALIGNED8 const Texture mario_texture_metal_light[] = {
 #include "actors/mario/custom_mario_metal_light.rgba16.inc.c"
 };
 
-ROM_ASSET_LOAD_TEXTURE(mario_texture_yellow_button, "actors/mario/mario_overalls_button.rgba16.inc.c", 0x00114750, 78432, 0x00001090, 2048);
+ROM_ASSET_LOAD_TEXTURE(mario_texture_yellow_button, "actors/mario/mario_overalls_button.rgba16.inc.c", 0x00112b50, 78432, 0x00001090, 2048);
 
 ALIGNED8 const Texture mario_texture_m_logo[] = {
 #include "actors/mario/custom_mario_logo.rgba16.inc.c"
@@ -76,27 +76,27 @@ ALIGNED8 const Texture mario_texture_skin_sideburn[] = {
 #include "actors/mario/custom_mario_skin.rgba16.inc.c"
 };
 
-ROM_ASSET_LOAD_TEXTURE(mario_texture_mustache, "actors/mario/mario_mustache.rgba16.inc.c", 0x00114750, 78432, 0x00002890, 2048);
+ROM_ASSET_LOAD_TEXTURE(mario_texture_mustache, "actors/mario/mario_mustache.rgba16.inc.c", 0x00112b50, 78432, 0x00002890, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(mario_texture_eyes_front, "actors/mario/mario_eyes_center.rgba16.inc.c", 0x00114750, 78432, 0x00003090, 2048);
+ROM_ASSET_LOAD_TEXTURE(mario_texture_eyes_front, "actors/mario/mario_eyes_center.rgba16.inc.c", 0x00112b50, 78432, 0x00003090, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(mario_texture_eyes_half_closed, "actors/mario/mario_eyes_half_closed.rgba16.inc.c", 0x00114750, 78432, 0x00003890, 2048);
+ROM_ASSET_LOAD_TEXTURE(mario_texture_eyes_half_closed, "actors/mario/mario_eyes_half_closed.rgba16.inc.c", 0x00112b50, 78432, 0x00003890, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(mario_texture_eyes_closed, "actors/mario/mario_eyes_closed.rgba16.inc.c", 0x00114750, 78432, 0x00004090, 2048);
+ROM_ASSET_LOAD_TEXTURE(mario_texture_eyes_closed, "actors/mario/mario_eyes_closed.rgba16.inc.c", 0x00112b50, 78432, 0x00004090, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(mario_texture_eyes_right, "actors/mario/mario_eyes_left_unused.rgba16.inc.c", 0x00114750, 78432, 0x00005890, 2048);
+ROM_ASSET_LOAD_TEXTURE(mario_texture_eyes_right, "actors/mario/mario_eyes_left_unused.rgba16.inc.c", 0x00112b50, 78432, 0x00005890, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(mario_texture_eyes_left, "actors/mario/mario_eyes_right_unused.rgba16.inc.c", 0x00114750, 78432, 0x00006090, 2048);
+ROM_ASSET_LOAD_TEXTURE(mario_texture_eyes_left, "actors/mario/mario_eyes_right_unused.rgba16.inc.c", 0x00112b50, 78432, 0x00006090, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(mario_texture_eyes_up, "actors/mario/mario_eyes_up_unused.rgba16.inc.c", 0x00114750, 78432, 0x00006890, 2048);
+ROM_ASSET_LOAD_TEXTURE(mario_texture_eyes_up, "actors/mario/mario_eyes_up_unused.rgba16.inc.c", 0x00112b50, 78432, 0x00006890, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(mario_texture_eyes_down, "actors/mario/mario_eyes_down_unused.rgba16.inc.c", 0x00114750, 78432, 0x00007090, 2048);
+ROM_ASSET_LOAD_TEXTURE(mario_texture_eyes_down, "actors/mario/mario_eyes_down_unused.rgba16.inc.c", 0x00112b50, 78432, 0x00007090, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(mario_texture_eyes_dead, "actors/mario/mario_eyes_dead.rgba16.inc.c", 0x00114750, 78432, 0x00007890, 2048);
+ROM_ASSET_LOAD_TEXTURE(mario_texture_eyes_dead, "actors/mario/mario_eyes_dead.rgba16.inc.c", 0x00112b50, 78432, 0x00007890, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(mario_texture_wings_half_1, "actors/mario/mario_wing.rgba16.inc.c", 0x00114750, 78432, 0x00008090, 4096);
+ROM_ASSET_LOAD_TEXTURE(mario_texture_wings_half_1, "actors/mario/mario_wing.rgba16.inc.c", 0x00112b50, 78432, 0x00008090, 4096);
 
-ROM_ASSET_LOAD_TEXTURE(mario_texture_wings_half_2, "actors/mario/mario_wing_tip.rgba16.inc.c", 0x00114750, 78432, 0x00009090, 4096);
+ROM_ASSET_LOAD_TEXTURE(mario_texture_wings_half_2, "actors/mario/mario_wing_tip.rgba16.inc.c", 0x00112b50, 78432, 0x00009090, 4096);
 
 ALIGNED8 const Texture mario_texture_metal_wings_half_1_shade[] = {
 #include "actors/mario/custom_mario_metal_wing_shade.rgba16.inc.c"
@@ -115,34 +115,34 @@ ALIGNED8 const Texture mario_texture_metal_wings_half_2_light[] = {
 };
 
 // 0x0400C090
-ROM_ASSET_LOAD_VTX(mario_butt_dl_vertex_group1, 0x00114750, 78432, 0x0000c090, 240);
+ROM_ASSET_LOAD_VTX(mario_butt_dl_vertex_group1, 0x00112b50, 78432, 0x0000c090, 240);
 
 // 0x0400C180
-ROM_ASSET_LOAD_VTX(mario_butt_dl_vertex_group2, 0x00114750, 78432, 0x0000c180, 224);
+ROM_ASSET_LOAD_VTX(mario_butt_dl_vertex_group2, 0x00112b50, 78432, 0x0000c180, 224);
 
 // 0x0400C260
-ROM_ASSET_LOAD_VTX(mario_butt_dl_vertex_group3, 0x00114750, 78432, 0x0000c260, 256);
+ROM_ASSET_LOAD_VTX(mario_butt_dl_vertex_group3, 0x00112b50, 78432, 0x0000c260, 256);
 
 // 0x0400C360
-ROM_ASSET_LOAD_VTX(mario_butt_dl_vertex_group4, 0x00114750, 78432, 0x0000c360, 240);
+ROM_ASSET_LOAD_VTX(mario_butt_dl_vertex_group4, 0x00112b50, 78432, 0x0000c360, 240);
 
 // 0x0400C450
-ROM_ASSET_LOAD_VTX(mario_butt_dl_vertex_group5, 0x00114750, 78432, 0x0000c450, 240);
+ROM_ASSET_LOAD_VTX(mario_butt_dl_vertex_group5, 0x00112b50, 78432, 0x0000c450, 240);
 
 // 0x0400C540
-ROM_ASSET_LOAD_VTX(mario_butt_dl_vertex_group6, 0x00114750, 78432, 0x0000c540, 240);
+ROM_ASSET_LOAD_VTX(mario_butt_dl_vertex_group6, 0x00112b50, 78432, 0x0000c540, 240);
 
 // 0x0400C630
-ROM_ASSET_LOAD_VTX(mario_butt_dl_vertex_group7, 0x00114750, 78432, 0x0000c630, 240);
+ROM_ASSET_LOAD_VTX(mario_butt_dl_vertex_group7, 0x00112b50, 78432, 0x0000c630, 240);
 
 // 0x0400C720
-ROM_ASSET_LOAD_VTX(mario_butt_dl_vertex_group8, 0x00114750, 78432, 0x0000c720, 256);
+ROM_ASSET_LOAD_VTX(mario_butt_dl_vertex_group8, 0x00112b50, 78432, 0x0000c720, 256);
 
 // 0x0400C820
-ROM_ASSET_LOAD_VTX(mario_butt_dl_vertex_group9, 0x00114750, 78432, 0x0000c820, 256);
+ROM_ASSET_LOAD_VTX(mario_butt_dl_vertex_group9, 0x00112b50, 78432, 0x0000c820, 256);
 
 // 0x0400C920
-ROM_ASSET_LOAD_VTX(mario_butt_dl_vertex_group10, 0x00114750, 78432, 0x0000c920, 224);
+ROM_ASSET_LOAD_VTX(mario_butt_dl_vertex_group10, 0x00112b50, 78432, 0x0000c920, 224);
 
 // 0x0400CA00 - 0x0400CC98
 const Gfx mario_butt_dl[] = {
@@ -229,16 +229,16 @@ const Gfx mario_metal_butt[] = {
 };
 
 // 0x0400CD40
-ROM_ASSET_LOAD_VTX(mario_left_arm_shared_dl_vertex_group1, 0x00114750, 78432, 0x0000cd40, 240);
+ROM_ASSET_LOAD_VTX(mario_left_arm_shared_dl_vertex_group1, 0x00112b50, 78432, 0x0000cd40, 240);
 
 // 0x0400CE30
-ROM_ASSET_LOAD_VTX(mario_left_arm_shared_dl_vertex_group2, 0x00114750, 78432, 0x0000ce30, 240);
+ROM_ASSET_LOAD_VTX(mario_left_arm_shared_dl_vertex_group2, 0x00112b50, 78432, 0x0000ce30, 240);
 
 // 0x0400CF20
-ROM_ASSET_LOAD_VTX(mario_left_arm_shared_dl_vertex_group3, 0x00114750, 78432, 0x0000cf20, 224);
+ROM_ASSET_LOAD_VTX(mario_left_arm_shared_dl_vertex_group3, 0x00112b50, 78432, 0x0000cf20, 224);
 
 // 0x0400D000
-ROM_ASSET_LOAD_VTX(mario_left_arm_shared_dl_vertex_group4, 0x00114750, 78432, 0x0000d000, 144);
+ROM_ASSET_LOAD_VTX(mario_left_arm_shared_dl_vertex_group4, 0x00112b50, 78432, 0x0000d000, 144);
 
 // 0x0400D090 - 0x0400D1D8
 const Gfx mario_left_arm_shared_dl[] = {
@@ -278,7 +278,7 @@ const Gfx mario_left_arm[] = {
 };
 
 // 0x0400D1F8
-ROM_ASSET_LOAD_VTX(mario_left_forearm_shared_dl_vertex, 0x00114750, 78432, 0x0000d1f8, 256);
+ROM_ASSET_LOAD_VTX(mario_left_forearm_shared_dl_vertex, 0x00112b50, 78432, 0x0000d1f8, 256);
 
 // 0x0400D2F8 - 0x0400D3E8
 const Gfx mario_left_forearm_shared_dl[] = {
@@ -301,16 +301,16 @@ const Gfx mario_left_forearm_shared_dl[] = {
 };
 
 // 0x0400D3E8
-ROM_ASSET_LOAD_VTX(mario_left_hand_closed_shared_dl_vertex_group1, 0x00114750, 78432, 0x0000d3e8, 256);
+ROM_ASSET_LOAD_VTX(mario_left_hand_closed_shared_dl_vertex_group1, 0x00112b50, 78432, 0x0000d3e8, 256);
 
 // 0x0400D4E8
-ROM_ASSET_LOAD_VTX(mario_left_hand_closed_shared_dl_vertex_group2, 0x00114750, 78432, 0x0000d4e8, 224);
+ROM_ASSET_LOAD_VTX(mario_left_hand_closed_shared_dl_vertex_group2, 0x00112b50, 78432, 0x0000d4e8, 224);
 
 // 0x0400D5C8
-ROM_ASSET_LOAD_VTX(mario_left_hand_closed_shared_dl_vertex_group3, 0x00114750, 78432, 0x0000d5c8, 240);
+ROM_ASSET_LOAD_VTX(mario_left_hand_closed_shared_dl_vertex_group3, 0x00112b50, 78432, 0x0000d5c8, 240);
 
 // 0x0400D6B8
-ROM_ASSET_LOAD_VTX(mario_left_hand_closed_shared_dl_vertex_group4, 0x00114750, 78432, 0x0000d6b8, 160);
+ROM_ASSET_LOAD_VTX(mario_left_hand_closed_shared_dl_vertex_group4, 0x00112b50, 78432, 0x0000d6b8, 160);
 
 // 0x0400D758 - 0x0400D8F0
 const Gfx mario_left_hand_closed_shared_dl[] = {
@@ -355,16 +355,16 @@ const Gfx mario_left_hand_closed[] = {
 };
 
 // 0x0400D910
-ROM_ASSET_LOAD_VTX(mario_right_arm_shared_dl_vertex_group1, 0x00114750, 78432, 0x0000d910, 256);
+ROM_ASSET_LOAD_VTX(mario_right_arm_shared_dl_vertex_group1, 0x00112b50, 78432, 0x0000d910, 256);
 
 // 0x0400DA10
-ROM_ASSET_LOAD_VTX(mario_right_arm_shared_dl_vertex_group2, 0x00114750, 78432, 0x0000da10, 256);
+ROM_ASSET_LOAD_VTX(mario_right_arm_shared_dl_vertex_group2, 0x00112b50, 78432, 0x0000da10, 256);
 
 // 0x0400DB10
-ROM_ASSET_LOAD_VTX(mario_right_arm_shared_dl_vertex_group3, 0x00114750, 78432, 0x0000db10, 256);
+ROM_ASSET_LOAD_VTX(mario_right_arm_shared_dl_vertex_group3, 0x00112b50, 78432, 0x0000db10, 256);
 
 // 0x0400DC10
-ROM_ASSET_LOAD_VTX(mario_right_arm_shared_dl_vertex_group4, 0x00114750, 78432, 0x0000dc10, 144);
+ROM_ASSET_LOAD_VTX(mario_right_arm_shared_dl_vertex_group4, 0x00112b50, 78432, 0x0000dc10, 144);
 
 // 0x0400DCA0 - 0x0400DDE8
 const Gfx mario_right_arm_shared_dl[] = {
@@ -404,7 +404,7 @@ const Gfx mario_right_arm[] = {
 };
 
 // 0x0400DE08
-ROM_ASSET_LOAD_VTX(mario_right_forearm_shared_dl_vertex, 0x00114750, 78432, 0x0000de08, 256);
+ROM_ASSET_LOAD_VTX(mario_right_forearm_shared_dl_vertex, 0x00112b50, 78432, 0x0000de08, 256);
 
 // 0x0400DF08 - 0x0400DFF8
 const Gfx mario_right_forearm_shared_dl[] = {
@@ -427,13 +427,13 @@ const Gfx mario_right_forearm_shared_dl[] = {
 };
 
 // 0x0400DFF8
-ROM_ASSET_LOAD_VTX(mario_right_hand_closed_dl_vertex_group1, 0x00114750, 78432, 0x0000dff8, 256);
+ROM_ASSET_LOAD_VTX(mario_right_hand_closed_dl_vertex_group1, 0x00112b50, 78432, 0x0000dff8, 256);
 
 // 0x0400E0F8
-ROM_ASSET_LOAD_VTX(mario_right_hand_closed_dl_vertex_group2, 0x00114750, 78432, 0x0000e0f8, 224);
+ROM_ASSET_LOAD_VTX(mario_right_hand_closed_dl_vertex_group2, 0x00112b50, 78432, 0x0000e0f8, 224);
 
 // 0x0400E1D8
-ROM_ASSET_LOAD_VTX(mario_right_hand_closed_dl_vertex_group3, 0x00114750, 78432, 0x0000e1d8, 240);
+ROM_ASSET_LOAD_VTX(mario_right_hand_closed_dl_vertex_group3, 0x00112b50, 78432, 0x0000e1d8, 240);
 
 // 0x0400E2C8 - 0x0400E458
 const Gfx mario_right_hand_closed_dl[] = {
@@ -487,10 +487,10 @@ const Gfx mario_metal_right_hand_closed[] = {
 };
 
 // 0x0400E4A8
-ROM_ASSET_LOAD_VTX(mario_left_thigh_dl_vertex_group1, 0x00114750, 78432, 0x0000e4a8, 256);
+ROM_ASSET_LOAD_VTX(mario_left_thigh_dl_vertex_group1, 0x00112b50, 78432, 0x0000e4a8, 256);
 
 // 0x0400E5A8
-ROM_ASSET_LOAD_VTX(mario_left_thigh_dl_vertex_group2, 0x00114750, 78432, 0x0000e5a8, 256);
+ROM_ASSET_LOAD_VTX(mario_left_thigh_dl_vertex_group2, 0x00112b50, 78432, 0x0000e5a8, 256);
 
 // 0x0400E6A8 - 0x0400E7B0
 const Gfx mario_left_thigh_dl[] = {
@@ -546,7 +546,7 @@ const Gfx mario_metal_left_thigh[] = {
 };
 
 // 0x0400E858
-ROM_ASSET_LOAD_VTX(mario_left_leg_shared_dl_vertex, 0x00114750, 78432, 0x0000e858, 192);
+ROM_ASSET_LOAD_VTX(mario_left_leg_shared_dl_vertex, 0x00112b50, 78432, 0x0000e858, 192);
 
 // 0x0400E918 - 0x0400E9C8
 const Gfx mario_left_leg_shared_dl[] = {
@@ -565,10 +565,10 @@ const Gfx mario_left_leg_shared_dl[] = {
 };
 
 // 0x0400E9C8
-ROM_ASSET_LOAD_VTX(mario_left_foot_shared_dl_vertex_group1, 0x00114750, 78432, 0x0000e9c8, 256);
+ROM_ASSET_LOAD_VTX(mario_left_foot_shared_dl_vertex_group1, 0x00112b50, 78432, 0x0000e9c8, 256);
 
 // 0x0400EAC8
-ROM_ASSET_LOAD_VTX(mario_left_foot_shared_dl_vertex_group2, 0x00114750, 78432, 0x0000eac8, 240);
+ROM_ASSET_LOAD_VTX(mario_left_foot_shared_dl_vertex_group2, 0x00112b50, 78432, 0x0000eac8, 240);
 
 // 0x0400EBB8 - 0x0400ECA0
 const Gfx mario_left_foot_shared_dl[] = {
@@ -600,10 +600,10 @@ const Gfx mario_left_foot[] = {
 };
 
 // 0x0400ECC0
-ROM_ASSET_LOAD_VTX(mario_right_thigh_shared_dl_vertex_group1, 0x00114750, 78432, 0x0000ecc0, 256);
+ROM_ASSET_LOAD_VTX(mario_right_thigh_shared_dl_vertex_group1, 0x00112b50, 78432, 0x0000ecc0, 256);
 
 // 0x0400EDC0
-ROM_ASSET_LOAD_VTX(mario_right_thigh_shared_dl_vertex_group2, 0x00114750, 78432, 0x0000edc0, 240);
+ROM_ASSET_LOAD_VTX(mario_right_thigh_shared_dl_vertex_group2, 0x00112b50, 78432, 0x0000edc0, 240);
 
 // 0x0400EEB0 - 0x0400EFB8
 const Gfx mario_right_thigh_shared_dl[] = {
@@ -637,10 +637,10 @@ const Gfx mario_right_thigh[] = {
 };
 
 // 0x0400EFD8
-ROM_ASSET_LOAD_VTX(mario_right_leg_shared_dl_vertex_group1, 0x00114750, 78432, 0x0000efd8, 256);
+ROM_ASSET_LOAD_VTX(mario_right_leg_shared_dl_vertex_group1, 0x00112b50, 78432, 0x0000efd8, 256);
 
 // 0x0400F0D8
-ROM_ASSET_LOAD_VTX(mario_right_leg_shared_dl_vertex_group2, 0x00114750, 78432, 0x0000f0d8, 256);
+ROM_ASSET_LOAD_VTX(mario_right_leg_shared_dl_vertex_group2, 0x00112b50, 78432, 0x0000f0d8, 256);
 
 // 0x0400F1D8 - 0x0400F290
 const Gfx mario_right_leg_shared_dl[] = {
@@ -660,10 +660,10 @@ const Gfx mario_right_leg_shared_dl[] = {
 };
 
 // 0x0400F290
-ROM_ASSET_LOAD_VTX(mario_right_foot_dl_vertex_group1, 0x00114750, 78432, 0x0000f290, 240);
+ROM_ASSET_LOAD_VTX(mario_right_foot_dl_vertex_group1, 0x00112b50, 78432, 0x0000f290, 240);
 
 // 0x0400F380
-ROM_ASSET_LOAD_VTX(mario_right_foot_dl_vertex_group2, 0x00114750, 78432, 0x0000f380, 128);
+ROM_ASSET_LOAD_VTX(mario_right_foot_dl_vertex_group2, 0x00112b50, 78432, 0x0000f380, 128);
 
 // 0x0400F400 - 0x0400F4E8
 const Gfx mario_right_foot_dl[] = {
@@ -711,37 +711,37 @@ const Gfx mario_metal_right_foot[] = {
 };
 
 // 0x0400F568
-ROM_ASSET_LOAD_VTX(mario_yellow_button_dl_vertex, 0x00114750, 78432, 0x0000f568, 224);
+ROM_ASSET_LOAD_VTX(mario_yellow_button_dl_vertex, 0x00112b50, 78432, 0x0000f568, 224);
 
 // 0x0400F648
-ROM_ASSET_LOAD_VTX(mario_tshirt_shared_dl_vertex_group1, 0x00114750, 78432, 0x0000f648, 256);
+ROM_ASSET_LOAD_VTX(mario_tshirt_shared_dl_vertex_group1, 0x00112b50, 78432, 0x0000f648, 256);
 
 // 0x0400F748
-ROM_ASSET_LOAD_VTX(mario_tshirt_shared_dl_vertex_group2, 0x00114750, 78432, 0x0000f748, 224);
+ROM_ASSET_LOAD_VTX(mario_tshirt_shared_dl_vertex_group2, 0x00112b50, 78432, 0x0000f748, 224);
 
 // 0x0400F828
-ROM_ASSET_LOAD_VTX(mario_tshirt_shared_dl_vertex_group3, 0x00114750, 78432, 0x0000f828, 80);
+ROM_ASSET_LOAD_VTX(mario_tshirt_shared_dl_vertex_group3, 0x00112b50, 78432, 0x0000f828, 80);
 
 // 0x0400F878
-ROM_ASSET_LOAD_VTX(mario_pants_overalls_shared_dl_vertex_group1, 0x00114750, 78432, 0x0000f878, 240);
+ROM_ASSET_LOAD_VTX(mario_pants_overalls_shared_dl_vertex_group1, 0x00112b50, 78432, 0x0000f878, 240);
 
 // 0x0400F968
-ROM_ASSET_LOAD_VTX(mario_pants_overalls_shared_dl_vertex_group2, 0x00114750, 78432, 0x0000f968, 256);
+ROM_ASSET_LOAD_VTX(mario_pants_overalls_shared_dl_vertex_group2, 0x00112b50, 78432, 0x0000f968, 256);
 
 // 0x0400FA68
-ROM_ASSET_LOAD_VTX(mario_pants_overalls_shared_dl_vertex_group3, 0x00114750, 78432, 0x0000fa68, 256);
+ROM_ASSET_LOAD_VTX(mario_pants_overalls_shared_dl_vertex_group3, 0x00112b50, 78432, 0x0000fa68, 256);
 
 // 0x0400FB68
-ROM_ASSET_LOAD_VTX(mario_pants_overalls_shared_dl_vertex_group4, 0x00114750, 78432, 0x0000fb68, 256);
+ROM_ASSET_LOAD_VTX(mario_pants_overalls_shared_dl_vertex_group4, 0x00112b50, 78432, 0x0000fb68, 256);
 
 // 0x0400FC68
-ROM_ASSET_LOAD_VTX(mario_pants_overalls_shared_dl_vertex_group5, 0x00114750, 78432, 0x0000fc68, 224);
+ROM_ASSET_LOAD_VTX(mario_pants_overalls_shared_dl_vertex_group5, 0x00112b50, 78432, 0x0000fc68, 224);
 
 // 0x0400FD48
-ROM_ASSET_LOAD_VTX(mario_pants_overalls_shared_dl_vertex_group6, 0x00114750, 78432, 0x0000fd48, 240);
+ROM_ASSET_LOAD_VTX(mario_pants_overalls_shared_dl_vertex_group6, 0x00112b50, 78432, 0x0000fd48, 240);
 
 // 0x0400FE38
-ROM_ASSET_LOAD_VTX(mario_pants_overalls_shared_dl_vertex_group7, 0x00114750, 78432, 0x0000fe38, 240);
+ROM_ASSET_LOAD_VTX(mario_pants_overalls_shared_dl_vertex_group7, 0x00112b50, 78432, 0x0000fe38, 240);
 
 // 0x0400FF28 - 0x0400FF88
 const Gfx mario_yellow_button_dl[] = {
@@ -868,55 +868,55 @@ const Gfx mario_metal_torso_shared_dl[] = {
 };
 
 // 0x04010410
-ROM_ASSET_LOAD_VTX(mario_m_logo_dl_vertex, 0x00114750, 78432, 0x00010410, 112);
+ROM_ASSET_LOAD_VTX(mario_m_logo_dl_vertex, 0x00112b50, 78432, 0x00010410, 112);
 
 // 0x04010480
-ROM_ASSET_LOAD_VTX(mario_eyes_cap_on_dl_vertex, 0x00114750, 78432, 0x00010480, 192);
+ROM_ASSET_LOAD_VTX(mario_eyes_cap_on_dl_vertex, 0x00112b50, 78432, 0x00010480, 192);
 
 // 0x04010540
-ROM_ASSET_LOAD_VTX(mario_hair_sideburn_cap_on_dl_vertex, 0x00114750, 78432, 0x00010540, 192);
+ROM_ASSET_LOAD_VTX(mario_hair_sideburn_cap_on_dl_vertex, 0x00112b50, 78432, 0x00010540, 192);
 
 // 0x04010600
-ROM_ASSET_LOAD_VTX(mario_mustache_cap_on_dl_vertex_group1, 0x00114750, 78432, 0x00010600, 256);
+ROM_ASSET_LOAD_VTX(mario_mustache_cap_on_dl_vertex_group1, 0x00112b50, 78432, 0x00010600, 256);
 
 // 0x04010700
-ROM_ASSET_LOAD_VTX(mario_mustache_cap_on_dl_vertex_group2, 0x00114750, 78432, 0x00010700, 80);
+ROM_ASSET_LOAD_VTX(mario_mustache_cap_on_dl_vertex_group2, 0x00112b50, 78432, 0x00010700, 80);
 
 // 0x04010750
-ROM_ASSET_LOAD_VTX(mario_face_cap_dl_vertex_group1, 0x00114750, 78432, 0x00010750, 256);
+ROM_ASSET_LOAD_VTX(mario_face_cap_dl_vertex_group1, 0x00112b50, 78432, 0x00010750, 256);
 
 // 0x04010850
-ROM_ASSET_LOAD_VTX(mario_face_cap_dl_vertex_group2, 0x00114750, 78432, 0x00010850, 240);
+ROM_ASSET_LOAD_VTX(mario_face_cap_dl_vertex_group2, 0x00112b50, 78432, 0x00010850, 240);
 
 // 0x04010940
-ROM_ASSET_LOAD_VTX(mario_face_cap_dl_vertex_group3, 0x00114750, 78432, 0x00010940, 240);
+ROM_ASSET_LOAD_VTX(mario_face_cap_dl_vertex_group3, 0x00112b50, 78432, 0x00010940, 240);
 
 // 0x04010A30
-ROM_ASSET_LOAD_VTX(mario_face_part_cap_on_dl_vertex_group1, 0x00114750, 78432, 0x00010a30, 240);
+ROM_ASSET_LOAD_VTX(mario_face_part_cap_on_dl_vertex_group1, 0x00112b50, 78432, 0x00010a30, 240);
 
 // 0x04010B20
-ROM_ASSET_LOAD_VTX(mario_face_part_cap_on_dl_vertex_group2, 0x00114750, 78432, 0x00010b20, 256);
+ROM_ASSET_LOAD_VTX(mario_face_part_cap_on_dl_vertex_group2, 0x00112b50, 78432, 0x00010b20, 256);
 
 // 0x04010C20
-ROM_ASSET_LOAD_VTX(mario_face_part_cap_on_dl_vertex_group3, 0x00114750, 78432, 0x00010c20, 240);
+ROM_ASSET_LOAD_VTX(mario_face_part_cap_on_dl_vertex_group3, 0x00112b50, 78432, 0x00010c20, 240);
 
 // 0x04010D10
-ROM_ASSET_LOAD_VTX(mario_face_part_cap_on_dl_vertex_group4, 0x00114750, 78432, 0x00010d10, 256);
+ROM_ASSET_LOAD_VTX(mario_face_part_cap_on_dl_vertex_group4, 0x00112b50, 78432, 0x00010d10, 256);
 
 // 0x04010E10
-ROM_ASSET_LOAD_VTX(mario_face_part_cap_on_dl_vertex_group5, 0x00114750, 78432, 0x00010e10, 240);
+ROM_ASSET_LOAD_VTX(mario_face_part_cap_on_dl_vertex_group5, 0x00112b50, 78432, 0x00010e10, 240);
 
 // 0x04010F00
-ROM_ASSET_LOAD_VTX(mario_face_part_cap_on_dl_vertex_group6, 0x00114750, 78432, 0x00010f00, 256);
+ROM_ASSET_LOAD_VTX(mario_face_part_cap_on_dl_vertex_group6, 0x00112b50, 78432, 0x00010f00, 256);
 
 // 0x04011000
-ROM_ASSET_LOAD_VTX(mario_face_part_cap_on_dl_vertex_group7, 0x00114750, 78432, 0x00011000, 208);
+ROM_ASSET_LOAD_VTX(mario_face_part_cap_on_dl_vertex_group7, 0x00112b50, 78432, 0x00011000, 208);
 
 // 0x040110D0
-ROM_ASSET_LOAD_VTX(mario_face_back_hair_cap_on_dl_vertex_group1, 0x00114750, 78432, 0x000110d0, 256);
+ROM_ASSET_LOAD_VTX(mario_face_back_hair_cap_on_dl_vertex_group1, 0x00112b50, 78432, 0x000110d0, 256);
 
 // 0x040111D0
-ROM_ASSET_LOAD_VTX(mario_face_back_hair_cap_on_dl_vertex_group2, 0x00114750, 78432, 0x000111d0, 224);
+ROM_ASSET_LOAD_VTX(mario_face_back_hair_cap_on_dl_vertex_group2, 0x00112b50, 78432, 0x000111d0, 224);
 
 // 0x040112B0 - 0x040112E8
 const Gfx mario_m_logo_dl[] = {
@@ -1368,64 +1368,64 @@ const Gfx mario_metal_cap_on_shared_dl[] = {
 };
 
 // 0x04012190
-ROM_ASSET_LOAD_VTX(mario_eyes_cap_off_dl_vertex, 0x00114750, 78432, 0x00012190, 192);
+ROM_ASSET_LOAD_VTX(mario_eyes_cap_off_dl_vertex, 0x00112b50, 78432, 0x00012190, 192);
 
 // 0x04012250
-ROM_ASSET_LOAD_VTX(mario_hair_sideburn_cap_off_dl_vertex, 0x00114750, 78432, 0x00012250, 192);
+ROM_ASSET_LOAD_VTX(mario_hair_sideburn_cap_off_dl_vertex, 0x00112b50, 78432, 0x00012250, 192);
 
 // 0x04012310
-ROM_ASSET_LOAD_VTX(mario_mustache_cap_off_dl_vertex_group1, 0x00114750, 78432, 0x00012310, 256);
+ROM_ASSET_LOAD_VTX(mario_mustache_cap_off_dl_vertex_group1, 0x00112b50, 78432, 0x00012310, 256);
 
 // 0x04012410
-ROM_ASSET_LOAD_VTX(mario_mustache_cap_off_dl_vertex_group2, 0x00114750, 78432, 0x00012410, 80);
+ROM_ASSET_LOAD_VTX(mario_mustache_cap_off_dl_vertex_group2, 0x00112b50, 78432, 0x00012410, 80);
 
 // 0x04012460
-ROM_ASSET_LOAD_VTX(mario_face_part_cap_off_dl_vertex_group1, 0x00114750, 78432, 0x00012460, 240);
+ROM_ASSET_LOAD_VTX(mario_face_part_cap_off_dl_vertex_group1, 0x00112b50, 78432, 0x00012460, 240);
 
 // 0x04012550
-ROM_ASSET_LOAD_VTX(mario_face_part_cap_off_dl_vertex_group2, 0x00114750, 78432, 0x00012550, 256);
+ROM_ASSET_LOAD_VTX(mario_face_part_cap_off_dl_vertex_group2, 0x00112b50, 78432, 0x00012550, 256);
 
 // 0x04012650
-ROM_ASSET_LOAD_VTX(mario_face_part_cap_off_dl_vertex_group3, 0x00114750, 78432, 0x00012650, 240);
+ROM_ASSET_LOAD_VTX(mario_face_part_cap_off_dl_vertex_group3, 0x00112b50, 78432, 0x00012650, 240);
 
 // 0x04012740
-ROM_ASSET_LOAD_VTX(mario_face_part_cap_off_dl_vertex_group4, 0x00114750, 78432, 0x00012740, 240);
+ROM_ASSET_LOAD_VTX(mario_face_part_cap_off_dl_vertex_group4, 0x00112b50, 78432, 0x00012740, 240);
 
 // 0x04012830
-ROM_ASSET_LOAD_VTX(mario_face_part_cap_off_dl_vertex_group5, 0x00114750, 78432, 0x00012830, 256);
+ROM_ASSET_LOAD_VTX(mario_face_part_cap_off_dl_vertex_group5, 0x00112b50, 78432, 0x00012830, 256);
 
 // 0x04012930
-ROM_ASSET_LOAD_VTX(mario_face_part_cap_off_dl_vertex_group6, 0x00114750, 78432, 0x00012930, 256);
+ROM_ASSET_LOAD_VTX(mario_face_part_cap_off_dl_vertex_group6, 0x00112b50, 78432, 0x00012930, 256);
 
 // 0x04012A30
-ROM_ASSET_LOAD_VTX(mario_face_part_cap_off_dl_vertex_group7, 0x00114750, 78432, 0x00012a30, 256);
+ROM_ASSET_LOAD_VTX(mario_face_part_cap_off_dl_vertex_group7, 0x00112b50, 78432, 0x00012a30, 256);
 
 // 0x04012B30
-ROM_ASSET_LOAD_VTX(mario_face_part_cap_off_dl_vertex_group8, 0x00114750, 78432, 0x00012b30, 144);
+ROM_ASSET_LOAD_VTX(mario_face_part_cap_off_dl_vertex_group8, 0x00112b50, 78432, 0x00012b30, 144);
 
 // 0x04012BC0
-ROM_ASSET_LOAD_VTX(mario_face_hair_cap_off_dl_vertex_group1, 0x00114750, 78432, 0x00012bc0, 256);
+ROM_ASSET_LOAD_VTX(mario_face_hair_cap_off_dl_vertex_group1, 0x00112b50, 78432, 0x00012bc0, 256);
 
 // 0x04012CC0
-ROM_ASSET_LOAD_VTX(mario_face_hair_cap_off_dl_vertex_group2, 0x00114750, 78432, 0x00012cc0, 240);
+ROM_ASSET_LOAD_VTX(mario_face_hair_cap_off_dl_vertex_group2, 0x00112b50, 78432, 0x00012cc0, 240);
 
 // 0x04012DB0
-ROM_ASSET_LOAD_VTX(mario_face_hair_cap_off_dl_vertex_group3, 0x00114750, 78432, 0x00012db0, 256);
+ROM_ASSET_LOAD_VTX(mario_face_hair_cap_off_dl_vertex_group3, 0x00112b50, 78432, 0x00012db0, 256);
 
 // 0x04012EB0
-ROM_ASSET_LOAD_VTX(mario_face_hair_cap_off_dl_vertex_group4, 0x00114750, 78432, 0x00012eb0, 256);
+ROM_ASSET_LOAD_VTX(mario_face_hair_cap_off_dl_vertex_group4, 0x00112b50, 78432, 0x00012eb0, 256);
 
 // 0x04012FB0
-ROM_ASSET_LOAD_VTX(mario_face_hair_cap_off_dl_vertex_group5, 0x00114750, 78432, 0x00012fb0, 256);
+ROM_ASSET_LOAD_VTX(mario_face_hair_cap_off_dl_vertex_group5, 0x00112b50, 78432, 0x00012fb0, 256);
 
 // 0x040130B0
-ROM_ASSET_LOAD_VTX(mario_face_hair_cap_off_dl_vertex_group6, 0x00114750, 78432, 0x000130b0, 256);
+ROM_ASSET_LOAD_VTX(mario_face_hair_cap_off_dl_vertex_group6, 0x00112b50, 78432, 0x000130b0, 256);
 
 // 0x040131B0
-ROM_ASSET_LOAD_VTX(mario_face_hair_cap_off_dl_vertex_group7, 0x00114750, 78432, 0x000131b0, 208);
+ROM_ASSET_LOAD_VTX(mario_face_hair_cap_off_dl_vertex_group7, 0x00112b50, 78432, 0x000131b0, 208);
 
 // 0x04013280
-ROM_ASSET_LOAD_VTX(mario_face_part_cap_off_dl_vertex_group9, 0x00114750, 78432, 0x00013280, 48);
+ROM_ASSET_LOAD_VTX(mario_face_part_cap_off_dl_vertex_group9, 0x00112b50, 78432, 0x00013280, 48);
 
 // 0x040132B0 - 0x04013318
 const Gfx mario_eyes_cap_off_dl[] = {
@@ -1832,22 +1832,22 @@ const Gfx mario_metal_cap_off_shared_dl[] = {
 };
 
 // 0x04019538
-ROM_ASSET_LOAD_VTX(mario_left_hand_open_shared_dl_vertex_group1, 0x00114750, 78432, 0x00019538, 224);
+ROM_ASSET_LOAD_VTX(mario_left_hand_open_shared_dl_vertex_group1, 0x00112b50, 78432, 0x00019538, 224);
 
 // 0x04019618
-ROM_ASSET_LOAD_VTX(mario_left_hand_open_shared_dl_vertex_group2, 0x00114750, 78432, 0x00019618, 256);
+ROM_ASSET_LOAD_VTX(mario_left_hand_open_shared_dl_vertex_group2, 0x00112b50, 78432, 0x00019618, 256);
 
 // 0x04019718
-ROM_ASSET_LOAD_VTX(mario_left_hand_open_shared_dl_vertex_group3, 0x00114750, 78432, 0x00019718, 256);
+ROM_ASSET_LOAD_VTX(mario_left_hand_open_shared_dl_vertex_group3, 0x00112b50, 78432, 0x00019718, 256);
 
 // 0x04019818
-ROM_ASSET_LOAD_VTX(mario_left_hand_open_shared_dl_vertex_group4, 0x00114750, 78432, 0x00019818, 256);
+ROM_ASSET_LOAD_VTX(mario_left_hand_open_shared_dl_vertex_group4, 0x00112b50, 78432, 0x00019818, 256);
 
 // 0x04019918
-ROM_ASSET_LOAD_VTX(mario_left_hand_open_shared_dl_vertex_group5, 0x00114750, 78432, 0x00019918, 256);
+ROM_ASSET_LOAD_VTX(mario_left_hand_open_shared_dl_vertex_group5, 0x00112b50, 78432, 0x00019918, 256);
 
 // 0x04019A18
-ROM_ASSET_LOAD_VTX(mario_left_hand_open_shared_dl_vertex_group6, 0x00114750, 78432, 0x00019a18, 80);
+ROM_ASSET_LOAD_VTX(mario_left_hand_open_shared_dl_vertex_group6, 0x00112b50, 78432, 0x00019a18, 80);
 
 // 0x04019A68 - 0x04019CA0
 const Gfx mario_left_hand_open_shared_dl[] = {
@@ -1903,22 +1903,22 @@ const Gfx mario_left_hand_open[] = {
 };
 
 // 0x04019CC0
-ROM_ASSET_LOAD_VTX(mario_right_hand_open_dl_vertex_group1, 0x00114750, 78432, 0x00019cc0, 224);
+ROM_ASSET_LOAD_VTX(mario_right_hand_open_dl_vertex_group1, 0x00112b50, 78432, 0x00019cc0, 224);
 
 // 0x04019DA0
-ROM_ASSET_LOAD_VTX(mario_right_hand_open_dl_vertex_group2, 0x00114750, 78432, 0x00019da0, 256);
+ROM_ASSET_LOAD_VTX(mario_right_hand_open_dl_vertex_group2, 0x00112b50, 78432, 0x00019da0, 256);
 
 // 0x04019EA0
-ROM_ASSET_LOAD_VTX(mario_right_hand_open_dl_vertex_group3, 0x00114750, 78432, 0x00019ea0, 256);
+ROM_ASSET_LOAD_VTX(mario_right_hand_open_dl_vertex_group3, 0x00112b50, 78432, 0x00019ea0, 256);
 
 // 0x04019FA0
-ROM_ASSET_LOAD_VTX(mario_right_hand_open_dl_vertex_group4, 0x00114750, 78432, 0x00019fa0, 256);
+ROM_ASSET_LOAD_VTX(mario_right_hand_open_dl_vertex_group4, 0x00112b50, 78432, 0x00019fa0, 256);
 
 // 0x0401A0A0
-ROM_ASSET_LOAD_VTX(mario_right_hand_open_dl_vertex_group5, 0x00114750, 78432, 0x0001a0a0, 256);
+ROM_ASSET_LOAD_VTX(mario_right_hand_open_dl_vertex_group5, 0x00112b50, 78432, 0x0001a0a0, 256);
 
 // 0x0401A1A0
-ROM_ASSET_LOAD_VTX(mario_right_hand_open_dl_vertex_group6, 0x00114750, 78432, 0x0001a1a0, 80);
+ROM_ASSET_LOAD_VTX(mario_right_hand_open_dl_vertex_group6, 0x00112b50, 78432, 0x0001a1a0, 80);
 
 // 0x0401A1F0 - 0x0401A428
 const Gfx mario_right_hand_open_dl[] = {
@@ -1984,31 +1984,31 @@ const Gfx mario_metal_right_hand_open[] = {
 };
 
 // 0x0401A478
-ROM_ASSET_LOAD_VTX(mario_right_hand_cap_m_logo_dl_vertex, 0x00114750, 78432, 0x0001a478, 80);
+ROM_ASSET_LOAD_VTX(mario_right_hand_cap_m_logo_dl_vertex, 0x00112b50, 78432, 0x0001a478, 80);
 
 // 0x0401A4C8
-ROM_ASSET_LOAD_VTX(mario_right_hand_cap_hand_position_dl_vertex_group1, 0x00114750, 78432, 0x0001a4c8, 240);
+ROM_ASSET_LOAD_VTX(mario_right_hand_cap_hand_position_dl_vertex_group1, 0x00112b50, 78432, 0x0001a4c8, 240);
 
 // 0x0401A5B8
-ROM_ASSET_LOAD_VTX(mario_right_hand_cap_hand_position_dl_vertex_group2, 0x00114750, 78432, 0x0001a5b8, 256);
+ROM_ASSET_LOAD_VTX(mario_right_hand_cap_hand_position_dl_vertex_group2, 0x00112b50, 78432, 0x0001a5b8, 256);
 
 // 0x0401A6B8
-ROM_ASSET_LOAD_VTX(mario_right_hand_cap_hand_position_dl_vertex_group3, 0x00114750, 78432, 0x0001a6b8, 224);
+ROM_ASSET_LOAD_VTX(mario_right_hand_cap_hand_position_dl_vertex_group3, 0x00112b50, 78432, 0x0001a6b8, 224);
 
 // 0x0401A798
-ROM_ASSET_LOAD_VTX(mario_right_hand_cap_top_dl_vertex_group1, 0x00114750, 78432, 0x0001a798, 240);
+ROM_ASSET_LOAD_VTX(mario_right_hand_cap_top_dl_vertex_group1, 0x00112b50, 78432, 0x0001a798, 240);
 
 // 0x0401A888
-ROM_ASSET_LOAD_VTX(mario_right_hand_cap_top_dl_vertex_group2, 0x00114750, 78432, 0x0001a888, 256);
+ROM_ASSET_LOAD_VTX(mario_right_hand_cap_top_dl_vertex_group2, 0x00112b50, 78432, 0x0001a888, 256);
 
 // 0x0401A988
-ROM_ASSET_LOAD_VTX(mario_right_hand_cap_top_dl_vertex_group3, 0x00114750, 78432, 0x0001a988, 256);
+ROM_ASSET_LOAD_VTX(mario_right_hand_cap_top_dl_vertex_group3, 0x00112b50, 78432, 0x0001a988, 256);
 
 // 0x0401AA88
-ROM_ASSET_LOAD_VTX(mario_right_hand_cap_top_dl_vertex_group4, 0x00114750, 78432, 0x0001aa88, 128);
+ROM_ASSET_LOAD_VTX(mario_right_hand_cap_top_dl_vertex_group4, 0x00112b50, 78432, 0x0001aa88, 128);
 
 // 0x0401AB08
-ROM_ASSET_LOAD_VTX(mario_right_hand_cap_bottom_dl_vertex, 0x00114750, 78432, 0x0001ab08, 160);
+ROM_ASSET_LOAD_VTX(mario_right_hand_cap_bottom_dl_vertex, 0x00112b50, 78432, 0x0001ab08, 160);
 
 // 0x0401ABA8 - 0x0401ABD0
 const Gfx mario_right_hand_cap_m_logo_dl[] = {
@@ -2344,37 +2344,37 @@ const Gfx mario_metal_right_hand_cap_shared_dl_wings_transparent[] = {
 };
 
 // 0x0401B2D0
-ROM_ASSET_LOAD_VTX(mario_right_hand_peace_shared_dl_vertex_group1, 0x00114750, 78432, 0x0001b2d0, 256);
+ROM_ASSET_LOAD_VTX(mario_right_hand_peace_shared_dl_vertex_group1, 0x00112b50, 78432, 0x0001b2d0, 256);
 
 // 0x0401B3D0
-ROM_ASSET_LOAD_VTX(mario_right_hand_peace_shared_dl_vertex_group2, 0x00114750, 78432, 0x0001b3d0, 224);
+ROM_ASSET_LOAD_VTX(mario_right_hand_peace_shared_dl_vertex_group2, 0x00112b50, 78432, 0x0001b3d0, 224);
 
 // 0x0401B4B0
-ROM_ASSET_LOAD_VTX(mario_right_hand_peace_shared_dl_vertex_group3, 0x00114750, 78432, 0x0001b4b0, 240);
+ROM_ASSET_LOAD_VTX(mario_right_hand_peace_shared_dl_vertex_group3, 0x00112b50, 78432, 0x0001b4b0, 240);
 
 // 0x0401B5A0
-ROM_ASSET_LOAD_VTX(mario_right_hand_peace_shared_dl_vertex_group4, 0x00114750, 78432, 0x0001b5a0, 256);
+ROM_ASSET_LOAD_VTX(mario_right_hand_peace_shared_dl_vertex_group4, 0x00112b50, 78432, 0x0001b5a0, 256);
 
 // 0x0401B6A0
-ROM_ASSET_LOAD_VTX(mario_right_hand_peace_shared_dl_vertex_group5, 0x00114750, 78432, 0x0001b6a0, 256);
+ROM_ASSET_LOAD_VTX(mario_right_hand_peace_shared_dl_vertex_group5, 0x00112b50, 78432, 0x0001b6a0, 256);
 
 // 0x0401B7A0
-ROM_ASSET_LOAD_VTX(mario_right_hand_peace_shared_dl_vertex_group6, 0x00114750, 78432, 0x0001b7a0, 240);
+ROM_ASSET_LOAD_VTX(mario_right_hand_peace_shared_dl_vertex_group6, 0x00112b50, 78432, 0x0001b7a0, 240);
 
 // 0x0401B890
-ROM_ASSET_LOAD_VTX(mario_right_hand_peace_shared_dl_vertex_group7, 0x00114750, 78432, 0x0001b890, 240);
+ROM_ASSET_LOAD_VTX(mario_right_hand_peace_shared_dl_vertex_group7, 0x00112b50, 78432, 0x0001b890, 240);
 
 // 0x0401B980
-ROM_ASSET_LOAD_VTX(mario_right_hand_peace_shared_dl_vertex_group8, 0x00114750, 78432, 0x0001b980, 240);
+ROM_ASSET_LOAD_VTX(mario_right_hand_peace_shared_dl_vertex_group8, 0x00112b50, 78432, 0x0001b980, 240);
 
 // 0x0401BA70
-ROM_ASSET_LOAD_VTX(mario_right_hand_peace_shared_dl_vertex_group9, 0x00114750, 78432, 0x0001ba70, 256);
+ROM_ASSET_LOAD_VTX(mario_right_hand_peace_shared_dl_vertex_group9, 0x00112b50, 78432, 0x0001ba70, 256);
 
 // 0x0401BB70
-ROM_ASSET_LOAD_VTX(mario_right_hand_peace_shared_dl_vertex_group10, 0x00114750, 78432, 0x0001bb70, 224);
+ROM_ASSET_LOAD_VTX(mario_right_hand_peace_shared_dl_vertex_group10, 0x00112b50, 78432, 0x0001bb70, 224);
 
 // 0x0401BC50
-ROM_ASSET_LOAD_VTX(mario_right_hand_peace_shared_dl_vertex_group11, 0x00114750, 78432, 0x0001bc50, 48);
+ROM_ASSET_LOAD_VTX(mario_right_hand_peace_shared_dl_vertex_group11, 0x00112b50, 78432, 0x0001bc50, 48);
 
 // 0x0401BC80 - 0x0401BF30
 const Gfx mario_right_hand_peace_shared_dl[] = {

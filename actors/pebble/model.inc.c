@@ -2,10 +2,10 @@
 // Pebble
 
 // 0x0301C2C0
-ROM_ASSET_LOAD_VTX(pebble_seg3_vertex_0301C2C0, 0x00201410, 96653, 0x0001c2c0, 64);
+ROM_ASSET_LOAD_VTX(pebble_seg3_vertex_0301C2C0, 0x001ff740, 96656, 0x0001c2c0, 64);
 
 // 0x0301C300
-ROM_ASSET_LOAD_TEXTURE(pebble_seg3_texture_0301C300, "actors/pebble/pebble.rgba16.inc.c", 0x00201410, 96653, 0x0001c300, 2048);
+ROM_ASSET_LOAD_TEXTURE(pebble_seg3_texture_0301C300, "actors/pebble/pebble.rgba16.inc.c", 0x001ff740, 96656, 0x0001c300, 2048);
 
 // 0x0301CB00 - 0x0301CB98
 const Gfx pebble_seg3_dl_0301CB00[] = {

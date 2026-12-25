@@ -1,9 +1,9 @@
 #include "pc/rom_assets.h"
 // 0x07005708 - 0x070057F8
-ROM_ASSET_LOAD_VTX(castle_courtyard_seg7_vertex_07005708, 0x004ac570, 12537, 0x00005708, 240);
+ROM_ASSET_LOAD_VTX(castle_courtyard_seg7_vertex_07005708, 0x004aa510, 12544, 0x00005708, 240);
 
 // 0x070057F8 - 0x070058A8
-ROM_ASSET_LOAD_VTX(castle_courtyard_seg7_vertex_070057F8, 0x004ac570, 12537, 0x000057f8, 176);
+ROM_ASSET_LOAD_VTX(castle_courtyard_seg7_vertex_070057F8, 0x004aa510, 12544, 0x000057f8, 176);
 
 // 0x070058A8 - 0x07005938
 static const Gfx castle_courtyard_seg7_dl_070058A8[] = {

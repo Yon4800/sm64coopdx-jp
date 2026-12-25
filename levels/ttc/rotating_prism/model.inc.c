@@ -6,10 +6,10 @@ static const Lights1 ttc_seg7_lights_0700ED68 = gdSPDefLights1(
 );
 
 // 0x0700ED80 - 0x0700EE60
-ROM_ASSET_LOAD_VTX(ttc_seg7_vertex_0700ED80, 0x0042cf20, 42199, 0x0000ed80, 224);
+ROM_ASSET_LOAD_VTX(ttc_seg7_vertex_0700ED80, 0x0042af80, 42208, 0x0000ed80, 224);
 
 // 0x0700EE60 - 0x0700EF20
-ROM_ASSET_LOAD_VTX(ttc_seg7_vertex_0700EE60, 0x0042cf20, 42199, 0x0000ee60, 192);
+ROM_ASSET_LOAD_VTX(ttc_seg7_vertex_0700EE60, 0x0042af80, 42208, 0x0000ee60, 192);
 
 // 0x0700EF20 - 0x0700EF88
 static const Gfx ttc_seg7_dl_0700EF20[] = {

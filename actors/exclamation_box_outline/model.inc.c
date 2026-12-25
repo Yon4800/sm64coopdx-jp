@@ -26,10 +26,10 @@ static const Lights1 exclamation_box_outline_seg8_lights_08024D00 = gdSPDefLight
 );
 
 // 0x08024D18
-ROM_ASSET_LOAD_VTX(exclamation_box_outline_seg8_vertex_08024D18, 0x001f2200, 59076, 0x00024d18, 240);
+ROM_ASSET_LOAD_VTX(exclamation_box_outline_seg8_vertex_08024D18, 0x001f0530, 59088, 0x00024d18, 240);
 
 // 0x08024E08
-ROM_ASSET_LOAD_VTX(exclamation_box_outline_seg8_vertex_08024E08, 0x001f2200, 59076, 0x00024e08, 176);
+ROM_ASSET_LOAD_VTX(exclamation_box_outline_seg8_vertex_08024E08, 0x001f0530, 59088, 0x00024e08, 176);
 
 // 0x08024EB8 - 0x08024F30
 const Gfx exclamation_box_outline_seg8_dl_08024EB8[] = {
@@ -97,13 +97,13 @@ const Gfx exclamation_box_outline_seg8_dl_08024FE8[] = {
 };
 
 // 0x08025008
-ROM_ASSET_LOAD_VTX(exclamation_box_outline_seg8_vertex_08025008, 0x001f2200, 59076, 0x00025008, 224);
+ROM_ASSET_LOAD_VTX(exclamation_box_outline_seg8_vertex_08025008, 0x001f0530, 59088, 0x00025008, 224);
 
 // 0x080250E8
-ROM_ASSET_LOAD_VTX(exclamation_box_outline_seg8_vertex_080250E8, 0x001f2200, 59076, 0x000250e8, 128);
+ROM_ASSET_LOAD_VTX(exclamation_box_outline_seg8_vertex_080250E8, 0x001f0530, 59088, 0x000250e8, 128);
 
 // 0x08025168
-ROM_ASSET_LOAD_TEXTURE(exclamation_box_outline_seg8_texture_08025168, "actors/exclamation_box_outline/exclamation_box_outline.rgba16.inc.c", 0x001f2200, 59076, 0x00025168, 2048);
+ROM_ASSET_LOAD_TEXTURE(exclamation_box_outline_seg8_texture_08025168, "actors/exclamation_box_outline/exclamation_box_outline.rgba16.inc.c", 0x001f0530, 59088, 0x00025168, 2048);
 
 // 0x08025968 - 0x080259F8
 const Gfx exclamation_box_outline_seg8_dl_08025968[] = {
@@ -146,10 +146,10 @@ static const Lights1 exclamation_box_outline_seg8_lights_08025A68 = gdSPDefLight
 );
 
 // 0x08025A80
-ROM_ASSET_LOAD_TEXTURE(exclamation_box_outline_seg8_texture_08025A80, "actors/exclamation_box_outline/exclamation_point.rgba16.inc.c", 0x001f2200, 59076, 0x00025a80, 1024);
+ROM_ASSET_LOAD_TEXTURE(exclamation_box_outline_seg8_texture_08025A80, "actors/exclamation_box_outline/exclamation_point.rgba16.inc.c", 0x001f0530, 59088, 0x00025a80, 1024);
 
 // 0x08025E80
-ROM_ASSET_LOAD_VTX(exclamation_box_outline_seg8_vertex_08025E80, 0x001f2200, 59076, 0x00025e80, 64);
+ROM_ASSET_LOAD_VTX(exclamation_box_outline_seg8_vertex_08025E80, 0x001f0530, 59088, 0x00025e80, 64);
 
 // 0x08025EC0 - 0x08025F08
 const Gfx exclamation_box_outline_seg8_dl_08025EC0[] = {

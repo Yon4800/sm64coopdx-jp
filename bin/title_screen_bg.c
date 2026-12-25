@@ -5,7 +5,7 @@
 #include "make_const_nonconst.h"
 
 // 0x0A000000 - 0x0A000100
-ROM_ASSET_LOAD_VTX(title_screen_bg_vertex_0A000000, 0x002708c0, 12510, 0x00000000, 256);
+ROM_ASSET_LOAD_VTX(title_screen_bg_vertex_0A000000, 0x0026ea40, 12512, 0x00000000, 256);
 
 // 0x0A000100 - 0x0A000118
 const Gfx title_screen_bg_dl_0A000100[] = {
@@ -56,28 +56,28 @@ const Gfx title_screen_bg_dl_0A000190[] = {
 };
 
 // 0x0A0001C0
-ROM_ASSET_LOAD_TEXTURE(title_texture_0A0001C0, "textures/title_screen_bg/title_screen_bg.001C0.rgba16.inc.c", 0x002708c0, 12510, 0x000001c0, 3200);
+ROM_ASSET_LOAD_TEXTURE(title_texture_0A0001C0, "textures/title_screen_bg/title_screen_bg.001C0.rgba16.inc.c", 0x0026ea40, 12512, 0x000001c0, 3200);
 
 // 0x0A000E40
-ROM_ASSET_LOAD_TEXTURE(title_texture_0A000E40, "textures/title_screen_bg/title_screen_bg.00E40.rgba16.inc.c", 0x002708c0, 12510, 0x00000e40, 3200);
+ROM_ASSET_LOAD_TEXTURE(title_texture_0A000E40, "textures/title_screen_bg/title_screen_bg.00E40.rgba16.inc.c", 0x0026ea40, 12512, 0x00000e40, 3200);
 
 // 0x0A001AC0
-ROM_ASSET_LOAD_TEXTURE(title_texture_0A001AC0, "textures/title_screen_bg/title_screen_bg.01AC0.rgba16.inc.c", 0x002708c0, 12510, 0x00001ac0, 3200);
+ROM_ASSET_LOAD_TEXTURE(title_texture_0A001AC0, "textures/title_screen_bg/title_screen_bg.01AC0.rgba16.inc.c", 0x0026ea40, 12512, 0x00001ac0, 3200);
 
 // 0x0A002740
-ROM_ASSET_LOAD_TEXTURE(title_texture_0A002740, "textures/title_screen_bg/title_screen_bg.02740.rgba16.inc.c", 0x002708c0, 12510, 0x00002740, 3200);
+ROM_ASSET_LOAD_TEXTURE(title_texture_0A002740, "textures/title_screen_bg/title_screen_bg.02740.rgba16.inc.c", 0x0026ea40, 12512, 0x00002740, 3200);
 
 // 0x0A0033C0
-ROM_ASSET_LOAD_TEXTURE(title_texture_0A0033C0, "textures/title_screen_bg/title_screen_bg.033C0.rgba16.inc.c", 0x002708c0, 12510, 0x000033c0, 3200);
+ROM_ASSET_LOAD_TEXTURE(title_texture_0A0033C0, "textures/title_screen_bg/title_screen_bg.033C0.rgba16.inc.c", 0x0026ea40, 12512, 0x000033c0, 3200);
 
 // 0x0A004040
-ROM_ASSET_LOAD_TEXTURE(title_texture_0A004040, "textures/title_screen_bg/title_screen_bg.04040.rgba16.inc.c", 0x002708c0, 12510, 0x00004040, 3200);
+ROM_ASSET_LOAD_TEXTURE(title_texture_0A004040, "textures/title_screen_bg/title_screen_bg.04040.rgba16.inc.c", 0x0026ea40, 12512, 0x00004040, 3200);
 
 // 0x0A004CC0
-ROM_ASSET_LOAD_TEXTURE(title_texture_0A004CC0, "textures/title_screen_bg/title_screen_bg.04CC0.rgba16.inc.c", 0x002708c0, 12510, 0x00004cc0, 3200);
+ROM_ASSET_LOAD_TEXTURE(title_texture_0A004CC0, "textures/title_screen_bg/title_screen_bg.04CC0.rgba16.inc.c", 0x0026ea40, 12512, 0x00004cc0, 3200);
 
 // 0x0A005940
-ROM_ASSET_LOAD_TEXTURE(title_texture_0A005940, "textures/title_screen_bg/title_screen_bg.05940.rgba16.inc.c", 0x002708c0, 12510, 0x00005940, 3200);
+ROM_ASSET_LOAD_TEXTURE(title_texture_0A005940, "textures/title_screen_bg/title_screen_bg.05940.rgba16.inc.c", 0x0026ea40, 12512, 0x00005940, 3200);
 
 // 0x0A0065C0
 const Texture *const mario_title_texture_table[] = {

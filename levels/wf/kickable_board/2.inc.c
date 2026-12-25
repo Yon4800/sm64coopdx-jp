@@ -1,6 +1,6 @@
 #include "pc/rom_assets.h"
 // 0x0700F680 - 0x0700F6C0
-ROM_ASSET_LOAD_VTX(wf_seg7_vertex_0700F680, 0x00496090, 31162, 0x0000f680, 64);
+ROM_ASSET_LOAD_VTX(wf_seg7_vertex_0700F680, 0x00494030, 31168, 0x0000f680, 64);
 
 // 0x0700F6C0 - 0x0700F758
 const Gfx wf_seg7_dl_0700F6C0[] = {

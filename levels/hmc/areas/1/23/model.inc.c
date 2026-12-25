@@ -1,9 +1,9 @@
 #include "pc/rom_assets.h"
 // 0x0701A150 - 0x0701A240
-ROM_ASSET_LOAD_VTX(hmc_seg7_vertex_0701A150, 0x003d0dc0, 89137, 0x0001a150, 240);
+ROM_ASSET_LOAD_VTX(hmc_seg7_vertex_0701A150, 0x003cee30, 89136, 0x0001a150, 240);
 
 // 0x0701A240 - 0x0701A340
-ROM_ASSET_LOAD_VTX(hmc_seg7_vertex_0701A240, 0x003d0dc0, 89137, 0x0001a240, 256);
+ROM_ASSET_LOAD_VTX(hmc_seg7_vertex_0701A240, 0x003cee30, 89136, 0x0001a240, 256);
 
 // 0x0701A340 - 0x0701A400
 static const Gfx hmc_seg7_dl_0701A340[] = {

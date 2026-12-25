@@ -1,9 +1,9 @@
 #include "pc/rom_assets.h"
 // 0x030055C8
-ROM_ASSET_LOAD_ANIM(butterfly_seg3_animvalue_030055C8, 0x00201410, 96653, 0x000055c8, 124);
+ROM_ASSET_LOAD_ANIM(butterfly_seg3_animvalue_030055C8, 0x001ff740, 96656, 0x000055c8, 124);
 
 // 0x03005644
-ROM_ASSET_LOAD_ANIM(butterfly_seg3_animindex_03005644, 0x00201410, 96653, 0x00005644, 84);
+ROM_ASSET_LOAD_ANIM(butterfly_seg3_animindex_03005644, 0x001ff740, 96656, 0x00005644, 84);
 
 // 0x03005698
 static const struct Animation butterfly_seg3_anim_03005698 = {

@@ -3,16 +3,16 @@
 UNUSED static const u64 castle_grounds_unused_2 = 0;
 
 // 0x0700C968 - 0x0700C9A8
-ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_0700C968, 0x0044abc0, 39442, 0x0000c968, 64);
+ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_0700C968, 0x00448c80, 39072, 0x0000c968, 64);
 
 // 0x0700C9A8 - 0x0700C9E8
-ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_0700C9A8, 0x0044abc0, 39442, 0x0000c9a8, 64);
+ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_0700C9A8, 0x00448c80, 39072, 0x0000c9a8, 64);
 
 // 0x0700C9E8 - 0x0700D9E8
-ROM_ASSET_LOAD_TEXTURE(castle_grounds_seg7_texture_0700C9E8, "levels/castle_grounds/3.rgba16.inc.c", 0x0044abc0, 39442, 0x0000c9e8, 4096);
+ROM_ASSET_LOAD_TEXTURE(castle_grounds_seg7_texture_0700C9E8, "levels/castle_grounds/3.rgba16.inc.c", 0x00448c80, 39072, 0x0000c9e8, 4096);
 
 // 0x0700D9E8 - 0x0700E9E8
-ROM_ASSET_LOAD_TEXTURE(castle_grounds_seg7_texture_0700D9E8, "levels/castle_grounds/4.rgba16.inc.c", 0x0044abc0, 39442, 0x0000d9e8, 4096);
+ROM_ASSET_LOAD_TEXTURE(castle_grounds_seg7_texture_0700D9E8, "levels/castle_grounds/4.rgba16.inc.c", 0x00448c80, 39072, 0x0000d9e8, 4096);
 
 // 0x0700E9E8 - 0x0700EA20
 static const Gfx castle_grounds_seg7_dl_0700E9E8[] = {

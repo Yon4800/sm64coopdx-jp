@@ -8,16 +8,16 @@ static const Lights1 checkerboard_platform_seg8_lights_0800C828 = gdSPDefLights1
 );
 
 // 0x0800C840
-ROM_ASSET_LOAD_TEXTURE(checkerboard_platform_seg8_texture_0800C840, "actors/checkerboard_platform/checkerboard_platform_side.rgba16.inc.c", 0x001f2200, 59076, 0x0000c840, 1024);
+ROM_ASSET_LOAD_TEXTURE(checkerboard_platform_seg8_texture_0800C840, "actors/checkerboard_platform/checkerboard_platform_side.rgba16.inc.c", 0x001f0530, 59088, 0x0000c840, 1024);
 
 // 0x0800CC40
-ROM_ASSET_LOAD_TEXTURE(checkerboard_platform_seg8_texture_0800CC40, "actors/checkerboard_platform/checkerboard_platform.rgba16.inc.c", 0x001f2200, 59076, 0x0000cc40, 2048);
+ROM_ASSET_LOAD_TEXTURE(checkerboard_platform_seg8_texture_0800CC40, "actors/checkerboard_platform/checkerboard_platform.rgba16.inc.c", 0x001f0530, 59088, 0x0000cc40, 2048);
 
 // 0x0800D440
-ROM_ASSET_LOAD_VTX(checkerboard_platform_seg8_vertex_0800D440, 0x001f2200, 59076, 0x0000d440, 128);
+ROM_ASSET_LOAD_VTX(checkerboard_platform_seg8_vertex_0800D440, 0x001f0530, 59088, 0x0000d440, 128);
 
 // 0x0800D4C0
-ROM_ASSET_LOAD_VTX(checkerboard_platform_seg8_vertex_0800D4C0, 0x001f2200, 59076, 0x0000d4c0, 256);
+ROM_ASSET_LOAD_VTX(checkerboard_platform_seg8_vertex_0800D4C0, 0x001f0530, 59088, 0x0000d4c0, 256);
 
 // 0x0800D5C0 - 0x0800D618
 const Gfx checkerboard_platform_seg8_dl_0800D5C0[] = {

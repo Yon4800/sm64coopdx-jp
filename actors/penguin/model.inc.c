@@ -26,22 +26,22 @@ static const Lights1 penguin_seg5_lights_05002DC8 = gdSPDefLights1(
 );
 
 // 0x05002DE0
-ROM_ASSET_LOAD_TEXTURE(penguin_seg5_texture_05002DE0, "actors/penguin/penguin_eye_open.rgba16.inc.c", 0x00160670, 20585, 0x00002de0, 2048);
+ROM_ASSET_LOAD_TEXTURE(penguin_seg5_texture_05002DE0, "actors/penguin/penguin_eye_open.rgba16.inc.c", 0x0015ea70, 20592, 0x00002de0, 2048);
 
 // 0x050035E0
-ROM_ASSET_LOAD_TEXTURE(penguin_seg5_texture_050035E0, "actors/penguin/penguin_eye_half_closed.rgba16.inc.c", 0x00160670, 20585, 0x000035e0, 2048);
+ROM_ASSET_LOAD_TEXTURE(penguin_seg5_texture_050035E0, "actors/penguin/penguin_eye_half_closed.rgba16.inc.c", 0x0015ea70, 20592, 0x000035e0, 2048);
 
 // 0x05003DE0
-ROM_ASSET_LOAD_TEXTURE(penguin_seg5_texture_05003DE0, "actors/penguin/penguin_eye_closed.rgba16.inc.c", 0x00160670, 20585, 0x00003de0, 2048);
+ROM_ASSET_LOAD_TEXTURE(penguin_seg5_texture_05003DE0, "actors/penguin/penguin_eye_closed.rgba16.inc.c", 0x0015ea70, 20592, 0x00003de0, 2048);
 
 // 0x050045E0
-ROM_ASSET_LOAD_TEXTURE(penguin_seg5_texture_050045E0, "actors/penguin/penguin_eye_angry.rgba16.inc.c", 0x00160670, 20585, 0x000045e0, 2048);
+ROM_ASSET_LOAD_TEXTURE(penguin_seg5_texture_050045E0, "actors/penguin/penguin_eye_angry.rgba16.inc.c", 0x0015ea70, 20592, 0x000045e0, 2048);
 
 // 0x05004DE0
-ROM_ASSET_LOAD_TEXTURE(penguin_seg5_texture_05004DE0, "actors/penguin/penguin_eye_angry_unused.rgba16.inc.c", 0x00160670, 20585, 0x00004de0, 2048);
+ROM_ASSET_LOAD_TEXTURE(penguin_seg5_texture_05004DE0, "actors/penguin/penguin_eye_angry_unused.rgba16.inc.c", 0x0015ea70, 20592, 0x00004de0, 2048);
 
 // 0x050055E0
-ROM_ASSET_LOAD_TEXTURE(penguin_seg5_texture_050055E0, "actors/penguin/penguin_beak.rgba16.inc.c", 0x00160670, 20585, 0x000055e0, 2048);
+ROM_ASSET_LOAD_TEXTURE(penguin_seg5_texture_050055E0, "actors/penguin/penguin_beak.rgba16.inc.c", 0x0015ea70, 20592, 0x000055e0, 2048);
 
 // 0x05005DE0
 static const Lights1 penguin_seg5_lights_05005DE0 = gdSPDefLights1(
@@ -62,22 +62,22 @@ static const Lights1 penguin_seg5_lights_05005E10 = gdSPDefLights1(
 );
 
 // 0x05005E28
-ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05005E28, 0x00160670, 20585, 0x00005e28, 128);
+ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05005E28, 0x0015ea70, 20592, 0x00005e28, 128);
 
 // 0x05005EA8
-ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05005EA8, 0x00160670, 20585, 0x00005ea8, 64);
+ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05005EA8, 0x0015ea70, 20592, 0x00005ea8, 64);
 
 // 0x05005EE8
-ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05005EE8, 0x00160670, 20585, 0x00005ee8, 256);
+ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05005EE8, 0x0015ea70, 20592, 0x00005ee8, 256);
 
 // 0x05005FE8
-ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05005FE8, 0x00160670, 20585, 0x00005fe8, 256);
+ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05005FE8, 0x0015ea70, 20592, 0x00005fe8, 256);
 
 // 0x050060E8
-ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_050060E8, 0x00160670, 20585, 0x000060e8, 112);
+ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_050060E8, 0x0015ea70, 20592, 0x000060e8, 112);
 
 // 0x05006158
-ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05006158, 0x00160670, 20585, 0x00006158, 48);
+ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05006158, 0x0015ea70, 20592, 0x00006158, 48);
 
 // 0x05006188 - 0x050061C8
 const Gfx penguin_seg5_dl_05006188[] = {
@@ -212,52 +212,52 @@ const Gfx penguin_seg5_dl_050064E8[] = {
 };
 
 // 0x05006518
-ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05006518, 0x00160670, 20585, 0x00006518, 160);
+ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05006518, 0x0015ea70, 20592, 0x00006518, 160);
 
 // 0x050065B8
-ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_050065B8, 0x00160670, 20585, 0x000065b8, 160);
+ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_050065B8, 0x0015ea70, 20592, 0x000065b8, 160);
 
 // 0x05006658
-ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05006658, 0x00160670, 20585, 0x00006658, 240);
+ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05006658, 0x0015ea70, 20592, 0x00006658, 240);
 
 // 0x05006748
-ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05006748, 0x00160670, 20585, 0x00006748, 240);
+ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05006748, 0x0015ea70, 20592, 0x00006748, 240);
 
 // 0x05006838
-ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05006838, 0x00160670, 20585, 0x00006838, 80);
+ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05006838, 0x0015ea70, 20592, 0x00006838, 80);
 
 // 0x05006888
-ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05006888, 0x00160670, 20585, 0x00006888, 256);
+ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05006888, 0x0015ea70, 20592, 0x00006888, 256);
 
 // 0x05006988
-ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05006988, 0x00160670, 20585, 0x00006988, 240);
+ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05006988, 0x0015ea70, 20592, 0x00006988, 240);
 
 // 0x05006A78
-ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05006A78, 0x00160670, 20585, 0x00006a78, 240);
+ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05006A78, 0x0015ea70, 20592, 0x00006a78, 240);
 
 // 0x05006B68
-ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05006B68, 0x00160670, 20585, 0x00006b68, 256);
+ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05006B68, 0x0015ea70, 20592, 0x00006b68, 256);
 
 // 0x05006C68
-ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05006C68, 0x00160670, 20585, 0x00006c68, 256);
+ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05006C68, 0x0015ea70, 20592, 0x00006c68, 256);
 
 // 0x05006D68
-ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05006D68, 0x00160670, 20585, 0x00006d68, 128);
+ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05006D68, 0x0015ea70, 20592, 0x00006d68, 128);
 
 // 0x05006DE8
-ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05006DE8, 0x00160670, 20585, 0x00006de8, 64);
+ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05006DE8, 0x0015ea70, 20592, 0x00006de8, 64);
 
 // 0x05006E28
-ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05006E28, 0x00160670, 20585, 0x00006e28, 240);
+ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05006E28, 0x0015ea70, 20592, 0x00006e28, 240);
 
 // 0x05006F18
-ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05006F18, 0x00160670, 20585, 0x00006f18, 256);
+ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05006F18, 0x0015ea70, 20592, 0x00006f18, 256);
 
 // 0x05007018
-ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05007018, 0x00160670, 20585, 0x00007018, 144);
+ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_05007018, 0x0015ea70, 20592, 0x00007018, 144);
 
 // 0x050070A8
-ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_050070A8, 0x00160670, 20585, 0x000070a8, 240);
+ROM_ASSET_LOAD_VTX(penguin_seg5_vertex_050070A8, 0x0015ea70, 20592, 0x000070a8, 240);
 
 // 0x05007198 - 0x050071E8
 const Gfx penguin_seg5_dl_05007198[] = {

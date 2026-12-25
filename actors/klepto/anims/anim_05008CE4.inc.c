@@ -1,9 +1,9 @@
 #include "pc/rom_assets.h"
 // 0x05008A30
-ROM_ASSET_LOAD_ANIM(klepto_seg5_animvalue_05008A30, 0x00145e90, 48337, 0x00008a30, 368);
+ROM_ASSET_LOAD_ANIM(klepto_seg5_animvalue_05008A30, 0x00144290, 48352, 0x00008a30, 368);
 
 // 0x05008BA0
-ROM_ASSET_LOAD_ANIM(klepto_seg5_animindex_05008BA0, 0x00145e90, 48337, 0x00008ba0, 324);
+ROM_ASSET_LOAD_ANIM(klepto_seg5_animindex_05008BA0, 0x00144290, 48352, 0x00008ba0, 324);
 
 // 0x05008CE4
 static const struct Animation klepto_seg5_anim_05008CE4 = {

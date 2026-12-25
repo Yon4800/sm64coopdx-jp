@@ -8,13 +8,13 @@ static const Lights1 wooden_signpost_seg3_lights_0302C940 = gdSPDefLights1(
 );
 
 // 0x0302C958
-ROM_ASSET_LOAD_VTX(wooden_signpost_seg3_vertex_0302C958, 0x00201410, 96653, 0x0002c958, 112);
+ROM_ASSET_LOAD_VTX(wooden_signpost_seg3_vertex_0302C958, 0x001ff740, 96656, 0x0002c958, 112);
 
 // 0x0302C9C8
-ROM_ASSET_LOAD_TEXTURE(wooden_signpost_seg3_texture_0302C9C8, "actors/wooden_signpost/wooden_signpost_back.rgba16.inc.c", 0x00201410, 96653, 0x0002c9c8, 2048);
+ROM_ASSET_LOAD_TEXTURE(wooden_signpost_seg3_texture_0302C9C8, "actors/wooden_signpost/wooden_signpost_back.rgba16.inc.c", 0x001ff740, 96656, 0x0002c9c8, 2048);
 
 // 0x0302D1C8
-ROM_ASSET_LOAD_TEXTURE(wooden_signpost_seg3_texture_0302D1C8, "actors/wooden_signpost/wooden_signpost_front.rgba16.inc.c", 0x00201410, 96653, 0x0002d1c8, 2048);
+ROM_ASSET_LOAD_TEXTURE(wooden_signpost_seg3_texture_0302D1C8, "actors/wooden_signpost/wooden_signpost_front.rgba16.inc.c", 0x001ff740, 96656, 0x0002d1c8, 2048);
 
 // 0x0302D9C8 - 0x0302DA48
 const Gfx wooden_signpost_seg3_dl_0302D9C8[] = {
@@ -55,13 +55,13 @@ static const Lights1 wooden_signpost_seg3_lights_0302DAA8 = gdSPDefLights1(
 );
 
 // 0x0302DAC0
-ROM_ASSET_LOAD_VTX(wooden_signpost_seg3_vertex_0302DAC0, 0x00201410, 96653, 0x0002dac0, 256);
+ROM_ASSET_LOAD_VTX(wooden_signpost_seg3_vertex_0302DAC0, 0x001ff740, 96656, 0x0002dac0, 256);
 
 // 0x0302DBC0
-ROM_ASSET_LOAD_VTX(wooden_signpost_seg3_vertex_0302DBC0, 0x00201410, 96653, 0x0002dbc0, 64);
+ROM_ASSET_LOAD_VTX(wooden_signpost_seg3_vertex_0302DBC0, 0x001ff740, 96656, 0x0002dbc0, 64);
 
 // 0x0302DC00
-ROM_ASSET_LOAD_VTX(wooden_signpost_seg3_vertex_0302DC00, 0x00201410, 96653, 0x0002dc00, 64);
+ROM_ASSET_LOAD_VTX(wooden_signpost_seg3_vertex_0302DC00, 0x001ff740, 96656, 0x0002dc00, 64);
 
 // 0x0302DC40 - 0x0302DCD0
 const Gfx wooden_signpost_seg3_dl_0302DC40[] = {

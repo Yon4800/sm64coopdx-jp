@@ -2,25 +2,25 @@
 // Coin
 
 // 0x030056C0
-ROM_ASSET_LOAD_VTX(coin_seg3_vertex_030056C0, 0x00201410, 96653, 0x000056c0, 64);
+ROM_ASSET_LOAD_VTX(coin_seg3_vertex_030056C0, 0x001ff740, 96656, 0x000056c0, 64);
 
 // 0x03005700
-ROM_ASSET_LOAD_VTX(coin_seg3_vertex_03005700, 0x00201410, 96653, 0x00005700, 64);
+ROM_ASSET_LOAD_VTX(coin_seg3_vertex_03005700, 0x001ff740, 96656, 0x00005700, 64);
 
 // 0x03005740
-ROM_ASSET_LOAD_VTX(coin_seg3_vertex_03005740, 0x00201410, 96653, 0x00005740, 64);
+ROM_ASSET_LOAD_VTX(coin_seg3_vertex_03005740, 0x001ff740, 96656, 0x00005740, 64);
 
 // 0x03005780
-ROM_ASSET_LOAD_TEXTURE(coin_seg3_texture_03005780, "actors/coin/coin_front.ia16.inc.c", 0x00201410, 96653, 0x00005780, 2048);
+ROM_ASSET_LOAD_TEXTURE(coin_seg3_texture_03005780, "actors/coin/coin_front.ia16.inc.c", 0x001ff740, 96656, 0x00005780, 2048);
 
 // 0x03005F80
-ROM_ASSET_LOAD_TEXTURE(coin_seg3_texture_03005F80, "actors/coin/coin_tilt_right.ia16.inc.c", 0x00201410, 96653, 0x00005f80, 2048);
+ROM_ASSET_LOAD_TEXTURE(coin_seg3_texture_03005F80, "actors/coin/coin_tilt_right.ia16.inc.c", 0x001ff740, 96656, 0x00005f80, 2048);
 
 // 0x03006780
-ROM_ASSET_LOAD_TEXTURE(coin_seg3_texture_03006780, "actors/coin/coin_side.ia16.inc.c", 0x00201410, 96653, 0x00006780, 2048);
+ROM_ASSET_LOAD_TEXTURE(coin_seg3_texture_03006780, "actors/coin/coin_side.ia16.inc.c", 0x001ff740, 96656, 0x00006780, 2048);
 
 // 0x03006F80
-ROM_ASSET_LOAD_TEXTURE(coin_seg3_texture_03006F80, "actors/coin/coin_tilt_left.ia16.inc.c", 0x00201410, 96653, 0x00006f80, 2048);
+ROM_ASSET_LOAD_TEXTURE(coin_seg3_texture_03006F80, "actors/coin/coin_tilt_left.ia16.inc.c", 0x001ff740, 96656, 0x00006f80, 2048);
 
 // 0x03007780 - 0x030077D0
 const Gfx coin_seg3_dl_03007780[] = {

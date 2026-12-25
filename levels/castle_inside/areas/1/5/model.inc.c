@@ -1,5 +1,5 @@
 #include "pc/rom_assets.h"
-ROM_ASSET_LOAD_VTX(dl_castle_lobby_wing_cap_light_vertex_group, 0x00396340, 232834, 0x0002a6d8, 256);
+ROM_ASSET_LOAD_VTX(dl_castle_lobby_wing_cap_light_vertex_group, 0x003948d0, 231536, 0x0002a6d8, 256);
 
 static const Gfx dl_castle_lobby_wing_cap_light_model[] = {
     gsDPSetTextureImage(G_IM_FMT_IA, G_IM_SIZ_16b, 1, texture_castle_light),

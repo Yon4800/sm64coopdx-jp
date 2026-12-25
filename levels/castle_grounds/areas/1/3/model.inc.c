@@ -1,36 +1,36 @@
 #include "pc/rom_assets.h"
 // 0x070096F8 - 0x070097F8
-ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_070096F8, 0x0044abc0, 39442, 0x000096f8, 256);
+ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_070096F8, 0x00448c80, 39072, 0x000096f8, 256);
 
 // 0x070097F8 - 0x070098D8
-ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_070097F8, 0x0044abc0, 39442, 0x000097f8, 224);
+ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_070097F8, 0x00448c80, 39072, 0x000097f8, 224);
 
 // 0x070098D8 - 0x070099B8
-ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_070098D8, 0x0044abc0, 39442, 0x000098d8, 224);
+ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_070098D8, 0x00448c80, 39072, 0x000098d8, 224);
 
 // 0x070099B8 - 0x07009AA8
-ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_070099B8, 0x0044abc0, 39442, 0x000099b8, 240);
+ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_070099B8, 0x00448c80, 39072, 0x000099b8, 240);
 
 // 0x07009AA8 - 0x07009B98
-ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_07009AA8, 0x0044abc0, 39442, 0x00009aa8, 240);
+ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_07009AA8, 0x00448c80, 39072, 0x00009aa8, 240);
 
 // 0x07009B98 - 0x07009BC8
-ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_07009B98, 0x0044abc0, 39442, 0x00009b98, 48);
+ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_07009B98, 0x00448c80, 39072, 0x00009b98, 48);
 
 // 0x07009BC8 - 0x07009CB8
-ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_07009BC8, 0x0044abc0, 39442, 0x00009bc8, 240);
+ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_07009BC8, 0x00448c80, 39072, 0x00009bc8, 240);
 
 // 0x07009CB8 - 0x07009DA8
-ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_07009CB8, 0x0044abc0, 39442, 0x00009cb8, 240);
+ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_07009CB8, 0x00448c80, 39072, 0x00009cb8, 240);
 
 // 0x07009DA8 - 0x07009E98
-ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_07009DA8, 0x0044abc0, 39442, 0x00009da8, 240);
+ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_07009DA8, 0x00448c80, 39072, 0x00009da8, 240);
 
 // 0x07009E98 - 0x07009F88
-ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_07009E98, 0x0044abc0, 39442, 0x00009e98, 240);
+ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_07009E98, 0x00448c80, 39072, 0x00009e98, 240);
 
 // 0x07009F88 - 0x07009FD8
-ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_07009F88, 0x0044abc0, 39442, 0x00009f88, 80);
+ROM_ASSET_LOAD_VTX(castle_grounds_seg7_vertex_07009F88, 0x00448c80, 39072, 0x00009f88, 80);
 
 // 0x07009FD8 - 0x0700A140
 static const Gfx castle_grounds_seg7_dl_07009FD8[] = {

@@ -4,4 +4,4 @@
 
 // TODO: this appears to be a lid for an unused box
 // 0x0700D1DC - 0x0700D20C
-ROM_ASSET_LOAD_COLLISION(jrb_seg7_collision_0700D1DC, 0x0041a760, 37817, 0x0000d1dc, 48);
+ROM_ASSET_LOAD_COLLISION(jrb_seg7_collision_0700D1DC, 0x004187c0, 37824, 0x0000d1dc, 48);

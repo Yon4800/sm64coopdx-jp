@@ -1,6 +1,6 @@
 #include "pc/rom_assets.h"
 // 0x070127C8 - 0x070128A8
-ROM_ASSET_LOAD_VTX(wdw_seg7_vertex_070127C8, 0x0040ed70, 45590, 0x000127c8, 224);
+ROM_ASSET_LOAD_VTX(wdw_seg7_vertex_070127C8, 0x0040cdd0, 45600, 0x000127c8, 224);
 
 // 0x070128A8 - 0x07012908
 static const Gfx wdw_seg7_dl_070128A8[] = {

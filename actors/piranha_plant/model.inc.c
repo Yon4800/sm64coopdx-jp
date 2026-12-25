@@ -20,25 +20,25 @@ static const Lights1 piranha_plant_seg6_lights_060113E0 = gdSPDefLights1(
 );
 
 // 0x060113F8
-ROM_ASSET_LOAD_TEXTURE(piranha_plant_seg6_texture_060113F8, "actors/piranha_plant/piranha_plant_tongue.rgba16.inc.c", 0x00188440, 199722, 0x00024438, 4096);
+ROM_ASSET_LOAD_TEXTURE(piranha_plant_seg6_texture_060113F8, "actors/piranha_plant/piranha_plant_tongue.rgba16.inc.c", 0x00186810, 199664, 0x00024438, 4096);
 
 // 0x060123F8
-ROM_ASSET_LOAD_TEXTURE(piranha_plant_seg6_texture_060123F8, "actors/piranha_plant/piranha_plant_skin.rgba16.inc.c", 0x001c4230, 80474, 0x000123f8, 2048);
+ROM_ASSET_LOAD_TEXTURE(piranha_plant_seg6_texture_060123F8, "actors/piranha_plant/piranha_plant_skin.rgba16.inc.c", 0x001c2580, 80480, 0x000123f8, 2048);
 
 // 0x06012BF8
-ROM_ASSET_LOAD_TEXTURE(piranha_plant_seg6_texture_06012BF8, "actors/piranha_plant/piranha_plant_stem.rgba16.inc.c", 0x001c4230, 80474, 0x00012bf8, 2048);
+ROM_ASSET_LOAD_TEXTURE(piranha_plant_seg6_texture_06012BF8, "actors/piranha_plant/piranha_plant_stem.rgba16.inc.c", 0x001c2580, 80480, 0x00012bf8, 2048);
 
 // 0x060133F8
-ROM_ASSET_LOAD_TEXTURE(piranha_plant_seg6_texture_060133F8, "actors/piranha_plant/piranha_plant_bottom_lip.rgba16.inc.c", 0x001c4230, 80474, 0x000133f8, 2048);
+ROM_ASSET_LOAD_TEXTURE(piranha_plant_seg6_texture_060133F8, "actors/piranha_plant/piranha_plant_bottom_lip.rgba16.inc.c", 0x001c2580, 80480, 0x000133f8, 2048);
 
 // 0x06013BF8
-ROM_ASSET_LOAD_TEXTURE(piranha_plant_seg6_texture_06013BF8, "actors/piranha_plant/piranha_plant_tooth.rgba16.inc.c", 0x001c4230, 80474, 0x00013bf8, 2048);
+ROM_ASSET_LOAD_TEXTURE(piranha_plant_seg6_texture_06013BF8, "actors/piranha_plant/piranha_plant_tooth.rgba16.inc.c", 0x001c2580, 80480, 0x00013bf8, 2048);
 
 // 0x060143F8
-ROM_ASSET_LOAD_TEXTURE(piranha_plant_seg6_texture_060143F8, "actors/piranha_plant/piranha_plant_leaf.rgba16.inc.c", 0x001c4230, 80474, 0x000143f8, 4096);
+ROM_ASSET_LOAD_TEXTURE(piranha_plant_seg6_texture_060143F8, "actors/piranha_plant/piranha_plant_leaf.rgba16.inc.c", 0x001c2580, 80480, 0x000143f8, 4096);
 
 // 0x060153F8
-ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_060153F8, 0x001c4230, 80474, 0x000153f8, 64);
+ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_060153F8, 0x001c2580, 80480, 0x000153f8, 64);
 
 // 0x06015438 - 0x06015480
 const Gfx piranha_plant_seg6_dl_06015438[] = {
@@ -71,7 +71,7 @@ const Gfx piranha_plant_seg6_dl_06015480[] = {
 };
 
 // 0x060154F0
-ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_060154F0, 0x001c4230, 80474, 0x000154f0, 64);
+ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_060154F0, 0x001c2580, 80480, 0x000154f0, 64);
 
 // 0x06015530 - 0x06015578
 const Gfx piranha_plant_seg6_dl_06015530[] = {
@@ -104,10 +104,10 @@ const Gfx piranha_plant_seg6_dl_06015578[] = {
 };
 
 // 0x060155E8
-ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_060155E8, 0x001c4230, 80474, 0x000155e8, 224);
+ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_060155E8, 0x001c2580, 80480, 0x000155e8, 224);
 
 // 0x060156C8
-ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_060156C8, 0x001c4230, 80474, 0x000156c8, 208);
+ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_060156C8, 0x001c2580, 80480, 0x000156c8, 208);
 
 // 0x06015798 - 0x06015850
 const Gfx piranha_plant_seg6_dl_06015798[] = {
@@ -146,25 +146,25 @@ const Gfx piranha_plant_seg6_dl_06015850[] = {
 };
 
 // 0x060158B0
-ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_060158B0, 0x001c4230, 80474, 0x000158b0, 224);
+ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_060158B0, 0x001c2580, 80480, 0x000158b0, 224);
 
 // 0x06015990
-ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_06015990, 0x001c4230, 80474, 0x00015990, 240);
+ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_06015990, 0x001c2580, 80480, 0x00015990, 240);
 
 // 0x06015A80
-ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_06015A80, 0x001c4230, 80474, 0x00015a80, 192);
+ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_06015A80, 0x001c2580, 80480, 0x00015a80, 192);
 
 // 0x06015B40
-ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_06015B40, 0x001c4230, 80474, 0x00015b40, 256);
+ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_06015B40, 0x001c2580, 80480, 0x00015b40, 256);
 
 // 0x06015C40
-ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_06015C40, 0x001c4230, 80474, 0x00015c40, 256);
+ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_06015C40, 0x001c2580, 80480, 0x00015c40, 256);
 
 // 0x06015D40
-ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_06015D40, 0x001c4230, 80474, 0x00015d40, 128);
+ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_06015D40, 0x001c2580, 80480, 0x00015d40, 128);
 
 // 0x06015DC0
-ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_06015DC0, 0x001c4230, 80474, 0x00015dc0, 128);
+ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_06015DC0, 0x001c2580, 80480, 0x00015dc0, 128);
 
 // 0x06015E40 - 0x06015EA8
 const Gfx piranha_plant_seg6_dl_06015E40[] = {
@@ -273,28 +273,28 @@ const Gfx piranha_plant_seg6_dl_06016120[] = {
 };
 
 // 0x06016190
-ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_06016190, 0x001c4230, 80474, 0x00016190, 224);
+ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_06016190, 0x001c2580, 80480, 0x00016190, 224);
 
 // 0x06016270
-ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_06016270, 0x001c4230, 80474, 0x00016270, 240);
+ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_06016270, 0x001c2580, 80480, 0x00016270, 240);
 
 // 0x06016360
-ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_06016360, 0x001c4230, 80474, 0x00016360, 256);
+ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_06016360, 0x001c2580, 80480, 0x00016360, 256);
 
 // 0x06016460
-ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_06016460, 0x001c4230, 80474, 0x00016460, 48);
+ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_06016460, 0x001c2580, 80480, 0x00016460, 48);
 
 // 0x06016490
-ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_06016490, 0x001c4230, 80474, 0x00016490, 240);
+ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_06016490, 0x001c2580, 80480, 0x00016490, 240);
 
 // 0x06016580
-ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_06016580, 0x001c4230, 80474, 0x00016580, 256);
+ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_06016580, 0x001c2580, 80480, 0x00016580, 256);
 
 // 0x06016680
-ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_06016680, 0x001c4230, 80474, 0x00016680, 96);
+ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_06016680, 0x001c2580, 80480, 0x00016680, 96);
 
 // 0x060166E0
-ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_060166E0, 0x001c4230, 80474, 0x000166e0, 112);
+ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_060166E0, 0x001c2580, 80480, 0x000166e0, 112);
 
 // 0x06016750 - 0x060167B8
 const Gfx piranha_plant_seg6_dl_06016750[] = {
@@ -416,7 +416,7 @@ const Gfx piranha_plant_seg6_dl_06016A78[] = {
 };
 
 // 0x06016AE8
-ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_06016AE8, 0x001c4230, 80474, 0x00016ae8, 192);
+ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_06016AE8, 0x001c2580, 80480, 0x00016ae8, 192);
 
 // 0x06016BA8 - 0x06016C10
 const Gfx piranha_plant_seg6_dl_06016BA8[] = {
@@ -449,7 +449,7 @@ const Gfx piranha_plant_seg6_dl_06016C10[] = {
 };
 
 // 0x06016C70
-ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_06016C70, 0x001c4230, 80474, 0x00016c70, 192);
+ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_06016C70, 0x001c2580, 80480, 0x00016c70, 192);
 
 // 0x06016D30 - 0x06016D98
 const Gfx piranha_plant_seg6_dl_06016D30[] = {
@@ -482,7 +482,7 @@ const Gfx piranha_plant_seg6_dl_06016D98[] = {
 };
 
 // 0x06016DF8
-ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_06016DF8, 0x001c4230, 80474, 0x00016df8, 192);
+ROM_ASSET_LOAD_VTX(piranha_plant_seg6_vertex_06016DF8, 0x001c2580, 80480, 0x00016df8, 192);
 
 // 0x06016EB8 - 0x06016F20
 const Gfx piranha_plant_seg6_dl_06016EB8[] = {

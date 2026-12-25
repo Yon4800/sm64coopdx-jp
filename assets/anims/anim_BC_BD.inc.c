@@ -28,7 +28,7 @@ static const struct Animation anim_BD[] = {
 };
 
 
-ROM_ASSET_LOAD_ANIM(anim_BC_BD_indices, 0x0056e3ac, 252, 0x00000000, 252);
+ROM_ASSET_LOAD_ANIM(anim_BC_BD_indices, 0x0056c34c, 252, 0x00000000, 252);
 
-ROM_ASSET_LOAD_ANIM(anim_BC_BD_values, 0x0056e4a8, 1528, 0x00000000, 1528);
+ROM_ASSET_LOAD_ANIM(anim_BC_BD_values, 0x0056c448, 1528, 0x00000000, 1528);
 

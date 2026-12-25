@@ -11,91 +11,91 @@
 
 // SM64 (US/JP/EU/SH) Segment 02
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_0, "textures/segment2/segment2.00000.rgba16.inc.c", 0x00108a40, 48390, 0x00000000, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_0, "textures/segment2/segment2.00000.rgba16.inc.c", 0x001076d0, 46208, 0x00000000, 512);
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_1, "textures/segment2/segment2.00200.rgba16.inc.c", 0x00108a40, 48390, 0x00000200, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_1, "textures/segment2/segment2.00200.rgba16.inc.c", 0x001076d0, 46208, 0x00000200, 512);
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_2, "textures/segment2/segment2.00400.rgba16.inc.c", 0x00108a40, 48390, 0x00000400, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_2, "textures/segment2/segment2.00400.rgba16.inc.c", 0x001076d0, 46208, 0x00000400, 512);
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_3, "textures/segment2/segment2.00600.rgba16.inc.c", 0x00108a40, 48390, 0x00000600, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_3, "textures/segment2/segment2.00600.rgba16.inc.c", 0x001076d0, 46208, 0x00000600, 512);
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_4, "textures/segment2/segment2.00800.rgba16.inc.c", 0x00108a40, 48390, 0x00000800, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_4, "textures/segment2/segment2.00800.rgba16.inc.c", 0x001076d0, 46208, 0x00000800, 512);
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_5, "textures/segment2/segment2.00A00.rgba16.inc.c", 0x00108a40, 48390, 0x00000a00, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_5, "textures/segment2/segment2.00A00.rgba16.inc.c", 0x001076d0, 46208, 0x00000a00, 512);
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_6, "textures/segment2/segment2.00C00.rgba16.inc.c", 0x00108a40, 48390, 0x00000c00, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_6, "textures/segment2/segment2.00C00.rgba16.inc.c", 0x001076d0, 46208, 0x00000c00, 512);
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_7, "textures/segment2/segment2.00E00.rgba16.inc.c", 0x00108a40, 48390, 0x00000e00, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_7, "textures/segment2/segment2.00E00.rgba16.inc.c", 0x001076d0, 46208, 0x00000e00, 512);
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_8, "textures/segment2/segment2.01000.rgba16.inc.c", 0x00108a40, 48390, 0x00001000, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_8, "textures/segment2/segment2.01000.rgba16.inc.c", 0x001076d0, 46208, 0x00001000, 512);
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_9, "textures/segment2/segment2.01200.rgba16.inc.c", 0x00108a40, 48390, 0x00001200, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_9, "textures/segment2/segment2.01200.rgba16.inc.c", 0x001076d0, 46208, 0x00001200, 512);
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_A, "textures/segment2/segment2.01400.rgba16.inc.c", 0x00108a40, 48390, 0x00001400, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_A, "textures/segment2/segment2.01400.rgba16.inc.c", 0x001076d0, 46208, 0x00001400, 512);
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_B, "textures/segment2/segment2.01600.rgba16.inc.c", 0x00108a40, 48390, 0x00001600, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_B, "textures/segment2/segment2.01600.rgba16.inc.c", 0x001076d0, 46208, 0x00001600, 512);
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_C, "textures/segment2/segment2.01800.rgba16.inc.c", 0x00108a40, 48390, 0x00001800, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_C, "textures/segment2/segment2.01800.rgba16.inc.c", 0x001076d0, 46208, 0x00001800, 512);
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_D, "textures/segment2/segment2.01A00.rgba16.inc.c", 0x00108a40, 48390, 0x00001a00, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_D, "textures/segment2/segment2.01A00.rgba16.inc.c", 0x001076d0, 46208, 0x00001a00, 512);
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_E, "textures/segment2/segment2.01C00.rgba16.inc.c", 0x00108a40, 48390, 0x00001c00, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_E, "textures/segment2/segment2.01C00.rgba16.inc.c", 0x001076d0, 46208, 0x00001c00, 512);
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_F, "textures/segment2/segment2.01E00.rgba16.inc.c", 0x00108a40, 48390, 0x00001e00, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_F, "textures/segment2/segment2.01E00.rgba16.inc.c", 0x001076d0, 46208, 0x00001e00, 512);
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_G, "textures/segment2/segment2.02000.rgba16.inc.c", 0x00108a40, 48390, 0x00002000, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_G, "textures/segment2/segment2.02000.rgba16.inc.c", 0x001076d0, 46208, 0x00002000, 512);
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_H, "textures/segment2/segment2.02200.rgba16.inc.c", 0x00108a40, 48390, 0x00002200, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_H, "textures/segment2/segment2.02200.rgba16.inc.c", 0x001076d0, 46208, 0x00002200, 512);
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_I, "textures/segment2/segment2.02400.rgba16.inc.c", 0x00108a40, 48390, 0x00002400, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_I, "textures/segment2/segment2.02400.rgba16.inc.c", 0x001076d0, 46208, 0x00002400, 512);
 
 ALIGNED8 const Texture texture_hud_char_J[] = {
 #include "textures/segment2/custom_hud_j.rgba16.inc.c"
 };
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_K, "textures/segment2/segment2.02800.rgba16.inc.c", 0x00108a40, 48390, 0x00002600, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_K, "textures/segment2/segment2.02800.rgba16.inc.c", 0x001076d0, 46208, 0x00002800, 512);
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_L, "textures/segment2/segment2.02A00.rgba16.inc.c", 0x00108a40, 48390, 0x00002800, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_L, "textures/segment2/segment2.02A00.rgba16.inc.c", 0x001076d0, 46208, 0x00002a00, 512);
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_M, "textures/segment2/segment2.02C00.rgba16.inc.c", 0x00108a40, 48390, 0x00002a00, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_M, "textures/segment2/segment2.02C00.rgba16.inc.c", 0x001076d0, 46208, 0x00002c00, 512);
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_N, "textures/segment2/segment2.02E00.rgba16.inc.c", 0x00108a40, 48390, 0x00002c00, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_N, "textures/segment2/segment2.02E00.rgba16.inc.c", 0x001076d0, 46208, 0x00002e00, 512);
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_O, "textures/segment2/segment2.03000.rgba16.inc.c", 0x00108a40, 48390, 0x00002e00, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_O, "textures/segment2/segment2.03000.rgba16.inc.c", 0x001076d0, 46208, 0x00003000, 512);
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_P, "textures/segment2/segment2.03200.rgba16.inc.c", 0x00108a40, 48390, 0x00003000, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_P, "textures/segment2/segment2.03200.rgba16.inc.c", 0x001076d0, 46208, 0x00003200, 512);
 
 ALIGNED8 const Texture texture_hud_char_Q[] = {
 #include "textures/segment2/custom_hud_q.rgba16.inc.c"
 };
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_R, "textures/segment2/segment2.03600.rgba16.inc.c", 0x00108a40, 48390, 0x00003200, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_R, "textures/segment2/segment2.03600.rgba16.inc.c", 0x001076d0, 46208, 0x00003600, 512);
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_S, "textures/segment2/segment2.03800.rgba16.inc.c", 0x00108a40, 48390, 0x00003400, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_S, "textures/segment2/segment2.03800.rgba16.inc.c", 0x001076d0, 46208, 0x00003800, 512);
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_T, "textures/segment2/segment2.03A00.rgba16.inc.c", 0x00108a40, 48390, 0x00003600, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_T, "textures/segment2/segment2.03A00.rgba16.inc.c", 0x001076d0, 46208, 0x00003a00, 512);
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_U, "textures/segment2/segment2.03C00.rgba16.inc.c", 0x00108a40, 48390, 0x00003800, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_U, "textures/segment2/segment2.03C00.rgba16.inc.c", 0x001076d0, 46208, 0x00003c00, 512);
 
 ALIGNED8 const Texture texture_hud_char_V[] = {
 #include "textures/segment2/custom_hud_v.rgba16.inc.c"
 };
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_W, "textures/segment2/segment2.04000.rgba16.inc.c", 0x00108a40, 48390, 0x00003a00, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_W, "textures/segment2/segment2.04000.rgba16.inc.c", 0x001076d0, 46208, 0x00004000, 512);
 
 ALIGNED8 const Texture texture_hud_char_X[] = {
 #include "textures/segment2/custom_hud_x.rgba16.inc.c"
 };
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_Y, "textures/segment2/segment2.04400.rgba16.inc.c", 0x00108a40, 48390, 0x00003c00, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_Y, "textures/segment2/segment2.04400.rgba16.inc.c", 0x001076d0, 46208, 0x00004400, 512);
 
 ALIGNED8 const Texture texture_hud_char_Z[] = {
 #include "textures/segment2/custom_hud_z.rgba16.inc.c"
 };
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_apostrophe, "textures/segment2/segment2.04800.rgba16.inc.c", 0x00108a40, 48390, 0x00003e00, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_apostrophe, "textures/segment2/segment2.04800.rgba16.inc.c", 0x001076d0, 46208, 0x00004800, 512);
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_double_quote, "textures/segment2/segment2.04A00.rgba16.inc.c", 0x00108a40, 48390, 0x00004000, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_double_quote, "textures/segment2/segment2.04A00.rgba16.inc.c", 0x001076d0, 46208, 0x00004a00, 512);
 
 #ifdef VERSION_EU
 ALIGNED8 const Texture texture_hud_char_umlaut[] = {
@@ -111,7 +111,7 @@ ALIGNED8 const Texture texture_hud_char_hashtag[] = {
 #include "textures/segment2/custom_hud_hashtag.rgba16.inc.c" // originally JP !!
 };
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_question, "textures/segment2/segment2.05000.rgba16.inc.c", 0x002a65b0, 22255, 0x0000a1d0, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_question, "textures/segment2/segment2.05000.rgba16.inc.c", 0x001076d0, 46208, 0x00005000, 512);
 
 ALIGNED8 const Texture texture_hud_char_ampersand[] = {
 #include "textures/segment2/custom_hud_ampersand.rgba16.inc.c" // beta & no longer in use, new non beta & was made for all versions
@@ -125,13 +125,13 @@ ALIGNED8 const Texture texture_hud_char_slash[] = {
 #include "textures/segment2/custom_hud_slash.rgba16.inc.c"
 };
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_multiply, "textures/segment2/segment2.05600.rgba16.inc.c", 0x00108a40, 48390, 0x00004200, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_multiply, "textures/segment2/segment2.05600.rgba16.inc.c", 0x001076d0, 46208, 0x00005600, 512);
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_coin, "textures/segment2/segment2.05800.rgba16.inc.c", 0x00108a40, 48390, 0x00004400, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_coin, "textures/segment2/segment2.05800.rgba16.inc.c", 0x001076d0, 46208, 0x00005800, 512);
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_mario_head, "textures/segment2/segment2.05A00.rgba16.inc.c", 0x00108a40, 48390, 0x00004600, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_mario_head, "textures/segment2/segment2.05A00.rgba16.inc.c", 0x001076d0, 46208, 0x00005a00, 512);
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_star, "textures/segment2/segment2.05C00.rgba16.inc.c", 0x00108a40, 48390, 0x00004800, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_star, "textures/segment2/segment2.05C00.rgba16.inc.c", 0x001076d0, 46208, 0x00005c00, 512);
 
 ALIGNED8 const Texture texture_hud_char_period[] = {
 #include "textures/segment2/custom_hud_period.rgba16.inc.c"
@@ -157,397 +157,397 @@ ALIGNED8 const Texture texture_hud_char_plus[] = {
 #include "textures/segment2/custom_hud_plus.rgba16.inc.c"
 };
 
-ROM_ASSET_LOAD_TEXTURE(texture_credits_char_3, "textures/segment2/segment2.06200.rgba16.inc.c", 0x00108a40, 48390, 0x00004a00, 128);
+ROM_ASSET_LOAD_TEXTURE(texture_credits_char_3, "textures/segment2/segment2.06200.rgba16.inc.c", 0x001076d0, 46208, 0x00006200, 128);
 
-ROM_ASSET_LOAD_TEXTURE(texture_credits_char_4, "textures/segment2/segment2.06280.rgba16.inc.c", 0x00108a40, 48390, 0x00004a80, 128);
+ROM_ASSET_LOAD_TEXTURE(texture_credits_char_4, "textures/segment2/segment2.06280.rgba16.inc.c", 0x001076d0, 46208, 0x00006280, 128);
 
-ROM_ASSET_LOAD_TEXTURE(texture_credits_char_6, "textures/segment2/segment2.06300.rgba16.inc.c", 0x00108a40, 48390, 0x00004b00, 128);
+ROM_ASSET_LOAD_TEXTURE(texture_credits_char_6, "textures/segment2/segment2.06300.rgba16.inc.c", 0x001076d0, 46208, 0x00006300, 128);
 
-ROM_ASSET_LOAD_TEXTURE(texture_credits_char_A, "textures/segment2/segment2.06380.rgba16.inc.c", 0x00108a40, 48390, 0x00004b80, 128);
+ROM_ASSET_LOAD_TEXTURE(texture_credits_char_A, "textures/segment2/segment2.06380.rgba16.inc.c", 0x001076d0, 46208, 0x00006380, 128);
 
-ROM_ASSET_LOAD_TEXTURE(texture_credits_char_B, "textures/segment2/segment2.06400.rgba16.inc.c", 0x00108a40, 48390, 0x00004c00, 128);
+ROM_ASSET_LOAD_TEXTURE(texture_credits_char_B, "textures/segment2/segment2.06400.rgba16.inc.c", 0x001076d0, 46208, 0x00006400, 128);
 
-ROM_ASSET_LOAD_TEXTURE(texture_credits_char_C, "textures/segment2/segment2.06480.rgba16.inc.c", 0x00108a40, 48390, 0x00004c80, 128);
+ROM_ASSET_LOAD_TEXTURE(texture_credits_char_C, "textures/segment2/segment2.06480.rgba16.inc.c", 0x001076d0, 46208, 0x00006480, 128);
 
-ROM_ASSET_LOAD_TEXTURE(texture_credits_char_D, "textures/segment2/segment2.06500.rgba16.inc.c", 0x00108a40, 48390, 0x00004d00, 128);
+ROM_ASSET_LOAD_TEXTURE(texture_credits_char_D, "textures/segment2/segment2.06500.rgba16.inc.c", 0x001076d0, 46208, 0x00006500, 128);
 
-ROM_ASSET_LOAD_TEXTURE(texture_credits_char_E, "textures/segment2/segment2.06580.rgba16.inc.c", 0x00108a40, 48390, 0x00004d80, 128);
+ROM_ASSET_LOAD_TEXTURE(texture_credits_char_E, "textures/segment2/segment2.06580.rgba16.inc.c", 0x001076d0, 46208, 0x00006580, 128);
 
-ROM_ASSET_LOAD_TEXTURE(texture_credits_char_F, "textures/segment2/segment2.06600.rgba16.inc.c", 0x00108a40, 48390, 0x00004e00, 128);
+ROM_ASSET_LOAD_TEXTURE(texture_credits_char_F, "textures/segment2/segment2.06600.rgba16.inc.c", 0x001076d0, 46208, 0x00006600, 128);
 
-ROM_ASSET_LOAD_TEXTURE(texture_credits_char_G, "textures/segment2/segment2.06680.rgba16.inc.c", 0x00108a40, 48390, 0x00004e80, 128);
+ROM_ASSET_LOAD_TEXTURE(texture_credits_char_G, "textures/segment2/segment2.06680.rgba16.inc.c", 0x001076d0, 46208, 0x00006680, 128);
 
-ROM_ASSET_LOAD_TEXTURE(texture_credits_char_H, "textures/segment2/segment2.06700.rgba16.inc.c", 0x00108a40, 48390, 0x00004f00, 128);
+ROM_ASSET_LOAD_TEXTURE(texture_credits_char_H, "textures/segment2/segment2.06700.rgba16.inc.c", 0x001076d0, 46208, 0x00006700, 128);
 
-ROM_ASSET_LOAD_TEXTURE(texture_credits_char_I, "textures/segment2/segment2.06780.rgba16.inc.c", 0x00108a40, 48390, 0x00004f80, 128);
+ROM_ASSET_LOAD_TEXTURE(texture_credits_char_I, "textures/segment2/segment2.06780.rgba16.inc.c", 0x001076d0, 46208, 0x00006780, 128);
 
-ROM_ASSET_LOAD_TEXTURE(texture_credits_char_J, "textures/segment2/segment2.06800.rgba16.inc.c", 0x00108a40, 48390, 0x00005000, 128);
+ROM_ASSET_LOAD_TEXTURE(texture_credits_char_J, "textures/segment2/segment2.06800.rgba16.inc.c", 0x001076d0, 46208, 0x00006800, 128);
 
-ROM_ASSET_LOAD_TEXTURE(texture_credits_char_K, "textures/segment2/segment2.06880.rgba16.inc.c", 0x00108a40, 48390, 0x00005080, 128);
+ROM_ASSET_LOAD_TEXTURE(texture_credits_char_K, "textures/segment2/segment2.06880.rgba16.inc.c", 0x001076d0, 46208, 0x00006880, 128);
 
-ROM_ASSET_LOAD_TEXTURE(texture_credits_char_L, "textures/segment2/segment2.06900.rgba16.inc.c", 0x00108a40, 48390, 0x00005100, 128);
+ROM_ASSET_LOAD_TEXTURE(texture_credits_char_L, "textures/segment2/segment2.06900.rgba16.inc.c", 0x001076d0, 46208, 0x00006900, 128);
 
-ROM_ASSET_LOAD_TEXTURE(texture_credits_char_M, "textures/segment2/segment2.06980.rgba16.inc.c", 0x00108a40, 48390, 0x00005180, 128);
+ROM_ASSET_LOAD_TEXTURE(texture_credits_char_M, "textures/segment2/segment2.06980.rgba16.inc.c", 0x001076d0, 46208, 0x00006980, 128);
 
-ROM_ASSET_LOAD_TEXTURE(texture_credits_char_N, "textures/segment2/segment2.06A00.rgba16.inc.c", 0x00108a40, 48390, 0x00005200, 128);
+ROM_ASSET_LOAD_TEXTURE(texture_credits_char_N, "textures/segment2/segment2.06A00.rgba16.inc.c", 0x001076d0, 46208, 0x00006a00, 128);
 
-ROM_ASSET_LOAD_TEXTURE(texture_credits_char_O, "textures/segment2/segment2.06A80.rgba16.inc.c", 0x00108a40, 48390, 0x00005280, 128);
+ROM_ASSET_LOAD_TEXTURE(texture_credits_char_O, "textures/segment2/segment2.06A80.rgba16.inc.c", 0x001076d0, 46208, 0x00006a80, 128);
 
-ROM_ASSET_LOAD_TEXTURE(texture_credits_char_P, "textures/segment2/segment2.06B00.rgba16.inc.c", 0x00108a40, 48390, 0x00005300, 128);
+ROM_ASSET_LOAD_TEXTURE(texture_credits_char_P, "textures/segment2/segment2.06B00.rgba16.inc.c", 0x001076d0, 46208, 0x00006b00, 128);
 
-ROM_ASSET_LOAD_TEXTURE(texture_credits_char_Q, "textures/segment2/segment2.06B80.rgba16.inc.c", 0x00108a40, 48390, 0x00005380, 128);
+ROM_ASSET_LOAD_TEXTURE(texture_credits_char_Q, "textures/segment2/segment2.06B80.rgba16.inc.c", 0x001076d0, 46208, 0x00006b80, 128);
 
-ROM_ASSET_LOAD_TEXTURE(texture_credits_char_R, "textures/segment2/segment2.06C00.rgba16.inc.c", 0x00108a40, 48390, 0x00005400, 128);
+ROM_ASSET_LOAD_TEXTURE(texture_credits_char_R, "textures/segment2/segment2.06C00.rgba16.inc.c", 0x001076d0, 46208, 0x00006c00, 128);
 
-ROM_ASSET_LOAD_TEXTURE(texture_credits_char_S, "textures/segment2/segment2.06C80.rgba16.inc.c", 0x00108a40, 48390, 0x00005480, 128);
+ROM_ASSET_LOAD_TEXTURE(texture_credits_char_S, "textures/segment2/segment2.06C80.rgba16.inc.c", 0x001076d0, 46208, 0x00006c80, 128);
 
-ROM_ASSET_LOAD_TEXTURE(texture_credits_char_T, "textures/segment2/segment2.06D00.rgba16.inc.c", 0x00108a40, 48390, 0x00005500, 128);
+ROM_ASSET_LOAD_TEXTURE(texture_credits_char_T, "textures/segment2/segment2.06D00.rgba16.inc.c", 0x001076d0, 46208, 0x00006d00, 128);
 
-ROM_ASSET_LOAD_TEXTURE(texture_credits_char_U, "textures/segment2/segment2.06D80.rgba16.inc.c", 0x00108a40, 48390, 0x00005580, 128);
+ROM_ASSET_LOAD_TEXTURE(texture_credits_char_U, "textures/segment2/segment2.06D80.rgba16.inc.c", 0x001076d0, 46208, 0x00006d80, 128);
 
-ROM_ASSET_LOAD_TEXTURE(texture_credits_char_V, "textures/segment2/segment2.06E00.rgba16.inc.c", 0x00108a40, 48390, 0x00005600, 128);
+ROM_ASSET_LOAD_TEXTURE(texture_credits_char_V, "textures/segment2/segment2.06E00.rgba16.inc.c", 0x001076d0, 46208, 0x00006e00, 128);
 
-ROM_ASSET_LOAD_TEXTURE(texture_credits_char_W, "textures/segment2/segment2.06E80.rgba16.inc.c", 0x00108a40, 48390, 0x00005680, 128);
+ROM_ASSET_LOAD_TEXTURE(texture_credits_char_W, "textures/segment2/segment2.06E80.rgba16.inc.c", 0x001076d0, 46208, 0x00006e80, 128);
 
-ROM_ASSET_LOAD_TEXTURE(texture_credits_char_X, "textures/segment2/segment2.06F00.rgba16.inc.c", 0x00108a40, 48390, 0x00005700, 128);
+ROM_ASSET_LOAD_TEXTURE(texture_credits_char_X, "textures/segment2/segment2.06F00.rgba16.inc.c", 0x001076d0, 46208, 0x00006f00, 128);
 
-ROM_ASSET_LOAD_TEXTURE(texture_credits_char_Y, "textures/segment2/segment2.06F80.rgba16.inc.c", 0x00108a40, 48390, 0x00005780, 128);
+ROM_ASSET_LOAD_TEXTURE(texture_credits_char_Y, "textures/segment2/segment2.06F80.rgba16.inc.c", 0x001076d0, 46208, 0x00006f80, 128);
 
-ROM_ASSET_LOAD_TEXTURE(texture_credits_char_Z, "textures/segment2/segment2.07000.rgba16.inc.c", 0x00108a40, 48390, 0x00005800, 128);
+ROM_ASSET_LOAD_TEXTURE(texture_credits_char_Z, "textures/segment2/segment2.07000.rgba16.inc.c", 0x001076d0, 46208, 0x00007000, 128);
 
-ROM_ASSET_LOAD_TEXTURE(texture_credits_char_period, "textures/segment2/segment2.07080.rgba16.inc.c", 0x00108a40, 48390, 0x00005880, 128);
+ROM_ASSET_LOAD_TEXTURE(texture_credits_char_period, "textures/segment2/segment2.07080.rgba16.inc.c", 0x001076d0, 46208, 0x00007080, 128);
 
 // JP Small Font
 #if defined(VERSION_JP) || defined(VERSION_SH)
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_0, "textures/segment2/segment2.07100.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_0, "textures/segment2/segment2.07100.ia1.inc.c", 0x001076d0, 46208, 0x00007100, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_1, "textures/segment2/segment2.07110.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_1, "textures/segment2/segment2.07110.ia1.inc.c", 0x001076d0, 46208, 0x00007110, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_2, "textures/segment2/segment2.07120.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_2, "textures/segment2/segment2.07120.ia1.inc.c", 0x001076d0, 46208, 0x00007120, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_3, "textures/segment2/segment2.07130.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_3, "textures/segment2/segment2.07130.ia1.inc.c", 0x001076d0, 46208, 0x00007130, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_4, "textures/segment2/segment2.07140.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_4, "textures/segment2/segment2.07140.ia1.inc.c", 0x001076d0, 46208, 0x00007140, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_5, "textures/segment2/segment2.07150.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_5, "textures/segment2/segment2.07150.ia1.inc.c", 0x001076d0, 46208, 0x00007150, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_6, "textures/segment2/segment2.07160.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_6, "textures/segment2/segment2.07160.ia1.inc.c", 0x001076d0, 46208, 0x00007160, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_7, "textures/segment2/segment2.07170.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_7, "textures/segment2/segment2.07170.ia1.inc.c", 0x001076d0, 46208, 0x00007170, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_8, "textures/segment2/segment2.07180.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_8, "textures/segment2/segment2.07180.ia1.inc.c", 0x001076d0, 46208, 0x00007180, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_9, "textures/segment2/segment2.07190.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_9, "textures/segment2/segment2.07190.ia1.inc.c", 0x001076d0, 46208, 0x00007190, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_A, "textures/segment2/segment2.071A0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_A, "textures/segment2/segment2.071A0.ia1.inc.c", 0x001076d0, 46208, 0x000071a0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_B, "textures/segment2/segment2.071B0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_B, "textures/segment2/segment2.071B0.ia1.inc.c", 0x001076d0, 46208, 0x000071b0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_C, "textures/segment2/segment2.071C0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_C, "textures/segment2/segment2.071C0.ia1.inc.c", 0x001076d0, 46208, 0x000071c0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_D, "textures/segment2/segment2.071D0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_D, "textures/segment2/segment2.071D0.ia1.inc.c", 0x001076d0, 46208, 0x000071d0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_E, "textures/segment2/segment2.071E0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_E, "textures/segment2/segment2.071E0.ia1.inc.c", 0x001076d0, 46208, 0x000071e0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_F, "textures/segment2/segment2.071F0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_F, "textures/segment2/segment2.071F0.ia1.inc.c", 0x001076d0, 46208, 0x000071f0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_G, "textures/segment2/segment2.07200.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_G, "textures/segment2/segment2.07200.ia1.inc.c", 0x001076d0, 46208, 0x00007200, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_H, "textures/segment2/segment2.07210.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_H, "textures/segment2/segment2.07210.ia1.inc.c", 0x001076d0, 46208, 0x00007210, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_I, "textures/segment2/segment2.07220.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_I, "textures/segment2/segment2.07220.ia1.inc.c", 0x001076d0, 46208, 0x00007220, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_J, "textures/segment2/segment2.07230.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_J, "textures/segment2/segment2.07230.ia1.inc.c", 0x001076d0, 46208, 0x00007230, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_K, "textures/segment2/segment2.07240.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_K, "textures/segment2/segment2.07240.ia1.inc.c", 0x001076d0, 46208, 0x00007240, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_L, "textures/segment2/segment2.07250.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_L, "textures/segment2/segment2.07250.ia1.inc.c", 0x001076d0, 46208, 0x00007250, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_M, "textures/segment2/segment2.07260.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_M, "textures/segment2/segment2.07260.ia1.inc.c", 0x001076d0, 46208, 0x00007260, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_N, "textures/segment2/segment2.07270.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_N, "textures/segment2/segment2.07270.ia1.inc.c", 0x001076d0, 46208, 0x00007270, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_O, "textures/segment2/segment2.07280.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_O, "textures/segment2/segment2.07280.ia1.inc.c", 0x001076d0, 46208, 0x00007280, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_P, "textures/segment2/segment2.07290.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_P, "textures/segment2/segment2.07290.ia1.inc.c", 0x001076d0, 46208, 0x00007290, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_Q, "textures/segment2/segment2.072A0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_Q, "textures/segment2/segment2.072A0.ia1.inc.c", 0x001076d0, 46208, 0x000072a0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_R, "textures/segment2/segment2.072B0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_R, "textures/segment2/segment2.072B0.ia1.inc.c", 0x001076d0, 46208, 0x000072b0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_S, "textures/segment2/segment2.072C0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_S, "textures/segment2/segment2.072C0.ia1.inc.c", 0x001076d0, 46208, 0x000072c0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_T, "textures/segment2/segment2.072D0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_T, "textures/segment2/segment2.072D0.ia1.inc.c", 0x001076d0, 46208, 0x000072d0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_U, "textures/segment2/segment2.072E0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_U, "textures/segment2/segment2.072E0.ia1.inc.c", 0x001076d0, 46208, 0x000072e0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_V, "textures/segment2/segment2.072F0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_V, "textures/segment2/segment2.072F0.ia1.inc.c", 0x001076d0, 46208, 0x000072f0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_W, "textures/segment2/segment2.07300.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_W, "textures/segment2/segment2.07300.ia1.inc.c", 0x001076d0, 46208, 0x00007300, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_X, "textures/segment2/segment2.07310.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_X, "textures/segment2/segment2.07310.ia1.inc.c", 0x001076d0, 46208, 0x00007310, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_Y, "textures/segment2/segment2.07320.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_Y, "textures/segment2/segment2.07320.ia1.inc.c", 0x001076d0, 46208, 0x00007320, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_Z, "textures/segment2/segment2.07330.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_Z, "textures/segment2/segment2.07330.ia1.inc.c", 0x001076d0, 46208, 0x00007330, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_long_vowel, "textures/segment2/segment2.07340.ia1.inc.c", 0x00108a40, 48390, 0x00005df2, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_long_vowel, "textures/segment2/segment2.07340.ia1.inc.c", 0x001076d0, 46208, 0x00007340, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_exclamation, "textures/segment2/segment2.07350.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_exclamation, "textures/segment2/segment2.07350.ia1.inc.c", 0x001076d0, 46208, 0x00007350, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_dakuten, "textures/segment2/segment2.07360.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_dakuten, "textures/segment2/segment2.07360.ia1.inc.c", 0x001076d0, 46208, 0x00007360, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_handakuten, "textures/segment2/segment2.07370.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_handakuten, "textures/segment2/segment2.07370.ia1.inc.c", 0x001076d0, 46208, 0x00007370, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_percent, "textures/segment2/segment2.07380.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_percent, "textures/segment2/segment2.07380.ia1.inc.c", 0x001076d0, 46208, 0x00007380, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_question, "textures/segment2/segment2.07390.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_question, "textures/segment2/segment2.07390.ia1.inc.c", 0x001076d0, 46208, 0x00007390, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_left_right_arrow, "textures/segment2/segment2.073A0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_left_right_arrow, "textures/segment2/segment2.073A0.ia1.inc.c", 0x001076d0, 46208, 0x000073a0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_open_parentheses, "textures/segment2/segment2.073B0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_open_parentheses, "textures/segment2/segment2.073B0.ia1.inc.c", 0x001076d0, 46208, 0x000073b0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_close_open_parentheses, "textures/segment2/segment2.073C0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_close_open_parentheses, "textures/segment2/segment2.073C0.ia1.inc.c", 0x001076d0, 46208, 0x000073c0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_close_parentheses, "textures/segment2/segment2.073D0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_close_parentheses, "textures/segment2/segment2.073D0.ia1.inc.c", 0x001076d0, 46208, 0x000073d0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_coin, "textures/segment2/segment2.073E0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_coin, "textures/segment2/segment2.073E0.ia1.inc.c", 0x001076d0, 46208, 0x000073e0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_multiply, "textures/segment2/segment2.073F0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_multiply, "textures/segment2/segment2.073F0.ia1.inc.c", 0x001076d0, 46208, 0x000073f0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_star_filled, "textures/segment2/segment2.07400.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_star_filled, "textures/segment2/segment2.07400.ia1.inc.c", 0x001076d0, 46208, 0x00007400, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_star_hollow, "textures/segment2/segment2.07410.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_star_hollow, "textures/segment2/segment2.07410.ia1.inc.c", 0x001076d0, 46208, 0x00007410, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_a, "textures/segment2/segment2.07420.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_a, "textures/segment2/segment2.07420.ia1.inc.c", 0x001076d0, 46208, 0x00007420, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_i, "textures/segment2/segment2.07430.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_i, "textures/segment2/segment2.07430.ia1.inc.c", 0x001076d0, 46208, 0x00007430, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_u, "textures/segment2/segment2.07440.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_u, "textures/segment2/segment2.07440.ia1.inc.c", 0x001076d0, 46208, 0x00007440, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_c, "textures/segment2/segment2.07450.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_c, "textures/segment2/segment2.07450.ia1.inc.c", 0x001076d0, 46208, 0x00007450, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_o, "textures/segment2/segment2.07460.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_o, "textures/segment2/segment2.07460.ia1.inc.c", 0x001076d0, 46208, 0x00007460, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_ka, "textures/segment2/segment2.07470.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_ka, "textures/segment2/segment2.07470.ia1.inc.c", 0x001076d0, 46208, 0x00007470, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_ki, "textures/segment2/segment2.07480.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_ki, "textures/segment2/segment2.07480.ia1.inc.c", 0x001076d0, 46208, 0x00007480, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_ku, "textures/segment2/segment2.07490.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_ku, "textures/segment2/segment2.07490.ia1.inc.c", 0x001076d0, 46208, 0x00007490, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_ke, "textures/segment2/segment2.074A0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_ke, "textures/segment2/segment2.074A0.ia1.inc.c", 0x001076d0, 46208, 0x000074a0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_ko, "textures/segment2/segment2.074B0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_ko, "textures/segment2/segment2.074B0.ia1.inc.c", 0x001076d0, 46208, 0x000074b0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_sa, "textures/segment2/segment2.074C0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_sa, "textures/segment2/segment2.074C0.ia1.inc.c", 0x001076d0, 46208, 0x000074c0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_shi, "textures/segment2/segment2.074D0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_shi, "textures/segment2/segment2.074D0.ia1.inc.c", 0x001076d0, 46208, 0x000074d0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_su, "textures/segment2/segment2.074E0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_su, "textures/segment2/segment2.074E0.ia1.inc.c", 0x001076d0, 46208, 0x000074e0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_se, "textures/segment2/segment2.074F0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_se, "textures/segment2/segment2.074F0.ia1.inc.c", 0x001076d0, 46208, 0x000074f0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_so, "textures/segment2/segment2.07500.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_so, "textures/segment2/segment2.07500.ia1.inc.c", 0x001076d0, 46208, 0x00007500, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_ta, "textures/segment2/segment2.07510.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_ta, "textures/segment2/segment2.07510.ia1.inc.c", 0x001076d0, 46208, 0x00007510, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_chi, "textures/segment2/segment2.07520.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_chi, "textures/segment2/segment2.07520.ia1.inc.c", 0x001076d0, 46208, 0x00007520, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_tsu, "textures/segment2/segment2.07530.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_tsu, "textures/segment2/segment2.07530.ia1.inc.c", 0x001076d0, 46208, 0x00007530, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_te, "textures/segment2/segment2.07540.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_te, "textures/segment2/segment2.07540.ia1.inc.c", 0x001076d0, 46208, 0x00007540, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_to, "textures/segment2/segment2.07550.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_to, "textures/segment2/segment2.07550.ia1.inc.c", 0x001076d0, 46208, 0x00007550, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_na, "textures/segment2/segment2.07560.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_na, "textures/segment2/segment2.07560.ia1.inc.c", 0x001076d0, 46208, 0x00007560, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_ni, "textures/segment2/segment2.07570.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_ni, "textures/segment2/segment2.07570.ia1.inc.c", 0x001076d0, 46208, 0x00007570, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_nu, "textures/segment2/segment2.07580.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_nu, "textures/segment2/segment2.07580.ia1.inc.c", 0x001076d0, 46208, 0x00007580, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_ne, "textures/segment2/segment2.07590.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_ne, "textures/segment2/segment2.07590.ia1.inc.c", 0x001076d0, 46208, 0x00007590, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_no, "textures/segment2/segment2.075A0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_no, "textures/segment2/segment2.075A0.ia1.inc.c", 0x001076d0, 46208, 0x000075a0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_ha, "textures/segment2/segment2.075B0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_ha, "textures/segment2/segment2.075B0.ia1.inc.c", 0x001076d0, 46208, 0x000075b0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_hi, "textures/segment2/segment2.075C0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_hi, "textures/segment2/segment2.075C0.ia1.inc.c", 0x001076d0, 46208, 0x000075c0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_hu, "textures/segment2/segment2.075D0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_hu, "textures/segment2/segment2.075D0.ia1.inc.c", 0x001076d0, 46208, 0x000075d0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_he, "textures/segment2/segment2.075E0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_he, "textures/segment2/segment2.075E0.ia1.inc.c", 0x001076d0, 46208, 0x000075e0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_ho, "textures/segment2/segment2.075F0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_ho, "textures/segment2/segment2.075F0.ia1.inc.c", 0x001076d0, 46208, 0x000075f0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_ma, "textures/segment2/segment2.07600.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_ma, "textures/segment2/segment2.07600.ia1.inc.c", 0x001076d0, 46208, 0x00007600, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_mi, "textures/segment2/segment2.07610.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_mi, "textures/segment2/segment2.07610.ia1.inc.c", 0x001076d0, 46208, 0x00007610, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_mu, "textures/segment2/segment2.07620.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_mu, "textures/segment2/segment2.07620.ia1.inc.c", 0x001076d0, 46208, 0x00007620, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_me, "textures/segment2/segment2.07630.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_me, "textures/segment2/segment2.07630.ia1.inc.c", 0x001076d0, 46208, 0x00007630, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_mo, "textures/segment2/segment2.07640.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_mo, "textures/segment2/segment2.07640.ia1.inc.c", 0x001076d0, 46208, 0x00007640, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_ya, "textures/segment2/segment2.07650.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_ya, "textures/segment2/segment2.07650.ia1.inc.c", 0x001076d0, 46208, 0x00007650, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_yu, "textures/segment2/segment2.07660.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_yu, "textures/segment2/segment2.07660.ia1.inc.c", 0x001076d0, 46208, 0x00007660, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_yo, "textures/segment2/segment2.07670.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_yo, "textures/segment2/segment2.07670.ia1.inc.c", 0x001076d0, 46208, 0x00007670, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_ra, "textures/segment2/segment2.07680.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_ra, "textures/segment2/segment2.07680.ia1.inc.c", 0x001076d0, 46208, 0x00007680, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_ri, "textures/segment2/segment2.07690.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_ri, "textures/segment2/segment2.07690.ia1.inc.c", 0x001076d0, 46208, 0x00007690, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_ru, "textures/segment2/segment2.076A0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_ru, "textures/segment2/segment2.076A0.ia1.inc.c", 0x001076d0, 46208, 0x000076a0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_re, "textures/segment2/segment2.076B0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_re, "textures/segment2/segment2.076B0.ia1.inc.c", 0x001076d0, 46208, 0x000076b0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_ro, "textures/segment2/segment2.076C0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_ro, "textures/segment2/segment2.076C0.ia1.inc.c", 0x001076d0, 46208, 0x000076c0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_wa, "textures/segment2/segment2.076D0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_wa, "textures/segment2/segment2.076D0.ia1.inc.c", 0x001076d0, 46208, 0x000076d0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_wo, "textures/segment2/segment2.076E0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_wo, "textures/segment2/segment2.076E0.ia1.inc.c", 0x001076d0, 46208, 0x000076e0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_n, "textures/segment2/segment2.076F0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_n, "textures/segment2/segment2.076F0.ia1.inc.c", 0x001076d0, 46208, 0x000076f0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_small_e, "textures/segment2/segment2.07700.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_small_e, "textures/segment2/segment2.07700.ia1.inc.c", 0x001076d0, 46208, 0x00007700, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_small_tsu, "textures/segment2/segment2.07710.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_small_tsu, "textures/segment2/segment2.07710.ia1.inc.c", 0x001076d0, 46208, 0x00007710, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_small_ya, "textures/segment2/segment2.07720.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_small_ya, "textures/segment2/segment2.07720.ia1.inc.c", 0x001076d0, 46208, 0x00007720, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_small_yu, "textures/segment2/segment2.07730.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_small_yu, "textures/segment2/segment2.07730.ia1.inc.c", 0x001076d0, 46208, 0x00007730, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_small_yo, "textures/segment2/segment2.07740.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_small_yo, "textures/segment2/segment2.07740.ia1.inc.c", 0x001076d0, 46208, 0x00007740, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_small_a, "textures/segment2/segment2.07750.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_small_a, "textures/segment2/segment2.07750.ia1.inc.c", 0x001076d0, 46208, 0x00007750, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_small_i, "textures/segment2/segment2.07760.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_small_i, "textures/segment2/segment2.07760.ia1.inc.c", 0x001076d0, 46208, 0x00007760, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_small_o, "textures/segment2/segment2.07770.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_small_o, "textures/segment2/segment2.07770.ia1.inc.c", 0x001076d0, 46208, 0x00007770, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_small_u, "textures/segment2/segment2.07780.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_hiragana_small_u, "textures/segment2/segment2.07780.ia1.inc.c", 0x001076d0, 46208, 0x00007780, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_interpunct, "textures/segment2/segment2.07790.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_interpunct, "textures/segment2/segment2.07790.ia1.inc.c", 0x001076d0, 46208, 0x00007790, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_comma, "textures/segment2/segment2.077A0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_comma, "textures/segment2/segment2.077A0.ia1.inc.c", 0x001076d0, 46208, 0x000077a0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_a, "textures/segment2/segment2.077B0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_a, "textures/segment2/segment2.077B0.ia1.inc.c", 0x001076d0, 46208, 0x000077b0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_i, "textures/segment2/segment2.077C0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_i, "textures/segment2/segment2.077C0.ia1.inc.c", 0x001076d0, 46208, 0x000077c0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_u, "textures/segment2/segment2.077D0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_u, "textures/segment2/segment2.077D0.ia1.inc.c", 0x001076d0, 46208, 0x000077d0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_e, "textures/segment2/segment2.077E0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_e, "textures/segment2/segment2.077E0.ia1.inc.c", 0x001076d0, 46208, 0x000077e0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_o, "textures/segment2/segment2.077F0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_o, "textures/segment2/segment2.077F0.ia1.inc.c", 0x001076d0, 46208, 0x000077f0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_ka, "textures/segment2/segment2.07800.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_ka, "textures/segment2/segment2.07800.ia1.inc.c", 0x001076d0, 46208, 0x00007800, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_ki, "textures/segment2/segment2.07810.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_ki, "textures/segment2/segment2.07810.ia1.inc.c", 0x001076d0, 46208, 0x00007810, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_ku, "textures/segment2/segment2.07820.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_ku, "textures/segment2/segment2.07820.ia1.inc.c", 0x001076d0, 46208, 0x00007820, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_ke, "textures/segment2/segment2.07830.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_ke, "textures/segment2/segment2.07830.ia1.inc.c", 0x001076d0, 46208, 0x00007830, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_ko, "textures/segment2/segment2.07840.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_ko, "textures/segment2/segment2.07840.ia1.inc.c", 0x001076d0, 46208, 0x00007840, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_sa, "textures/segment2/segment2.07850.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_sa, "textures/segment2/segment2.07850.ia1.inc.c", 0x001076d0, 46208, 0x00007850, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_shi, "textures/segment2/segment2.07860.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_shi, "textures/segment2/segment2.07860.ia1.inc.c", 0x001076d0, 46208, 0x00007860, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_su, "textures/segment2/segment2.07870.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_su, "textures/segment2/segment2.07870.ia1.inc.c", 0x001076d0, 46208, 0x00007870, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_se, "textures/segment2/segment2.07880.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_se, "textures/segment2/segment2.07880.ia1.inc.c", 0x001076d0, 46208, 0x00007880, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_so, "textures/segment2/segment2.07890.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_so, "textures/segment2/segment2.07890.ia1.inc.c", 0x001076d0, 46208, 0x00007890, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_ta, "textures/segment2/segment2.078A0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_ta, "textures/segment2/segment2.078A0.ia1.inc.c", 0x001076d0, 46208, 0x000078a0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_chi, "textures/segment2/segment2.078B0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_chi, "textures/segment2/segment2.078B0.ia1.inc.c", 0x001076d0, 46208, 0x000078b0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_tsu, "textures/segment2/segment2.078C0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_tsu, "textures/segment2/segment2.078C0.ia1.inc.c", 0x001076d0, 46208, 0x000078c0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_te, "textures/segment2/segment2.078D0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_te, "textures/segment2/segment2.078D0.ia1.inc.c", 0x001076d0, 46208, 0x000078d0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_to, "textures/segment2/segment2.078E0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_to, "textures/segment2/segment2.078E0.ia1.inc.c", 0x001076d0, 46208, 0x000078e0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_na, "textures/segment2/segment2.078F0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_na, "textures/segment2/segment2.078F0.ia1.inc.c", 0x001076d0, 46208, 0x000078f0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_ni, "textures/segment2/segment2.07900.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_ni, "textures/segment2/segment2.07900.ia1.inc.c", 0x001076d0, 46208, 0x00007900, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_nu, "textures/segment2/segment2.07910.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_nu, "textures/segment2/segment2.07910.ia1.inc.c", 0x001076d0, 46208, 0x00007910, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_ne, "textures/segment2/segment2.07920.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_ne, "textures/segment2/segment2.07920.ia1.inc.c", 0x001076d0, 46208, 0x00007920, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_no, "textures/segment2/segment2.07930.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_no, "textures/segment2/segment2.07930.ia1.inc.c", 0x001076d0, 46208, 0x00007930, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_ha, "textures/segment2/segment2.07940.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_ha, "textures/segment2/segment2.07940.ia1.inc.c", 0x001076d0, 46208, 0x00007940, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_hi, "textures/segment2/segment2.07950.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_hi, "textures/segment2/segment2.07950.ia1.inc.c", 0x001076d0, 46208, 0x00007950, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_hu, "textures/segment2/segment2.07960.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_hu, "textures/segment2/segment2.07960.ia1.inc.c", 0x001076d0, 46208, 0x00007960, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_he, "textures/segment2/segment2.07970.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_he, "textures/segment2/segment2.07970.ia1.inc.c", 0x001076d0, 46208, 0x00007970, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_ho, "textures/segment2/segment2.07980.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_ho, "textures/segment2/segment2.07980.ia1.inc.c", 0x001076d0, 46208, 0x00007980, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_ma, "textures/segment2/segment2.07990.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_ma, "textures/segment2/segment2.07990.ia1.inc.c", 0x001076d0, 46208, 0x00007990, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_mi, "textures/segment2/segment2.079A0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_mi, "textures/segment2/segment2.079A0.ia1.inc.c", 0x001076d0, 46208, 0x000079a0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_mu, "textures/segment2/segment2.079B0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_mu, "textures/segment2/segment2.079B0.ia1.inc.c", 0x001076d0, 46208, 0x000079b0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_me, "textures/segment2/segment2.079C0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_me, "textures/segment2/segment2.079C0.ia1.inc.c", 0x001076d0, 46208, 0x000079c0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_mo, "textures/segment2/segment2.079D0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_mo, "textures/segment2/segment2.079D0.ia1.inc.c", 0x001076d0, 46208, 0x000079d0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_ya, "textures/segment2/segment2.079E0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_ya, "textures/segment2/segment2.079E0.ia1.inc.c", 0x001076d0, 46208, 0x000079e0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_yu, "textures/segment2/segment2.079F0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_yu, "textures/segment2/segment2.079F0.ia1.inc.c", 0x001076d0, 46208, 0x000079f0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_yo, "textures/segment2/segment2.07A00.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_yo, "textures/segment2/segment2.07A00.ia1.inc.c", 0x001076d0, 46208, 0x00007a00, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_ra, "textures/segment2/segment2.07A10.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_ra, "textures/segment2/segment2.07A10.ia1.inc.c", 0x001076d0, 46208, 0x00007a10, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_ri, "textures/segment2/segment2.07A20.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_ri, "textures/segment2/segment2.07A20.ia1.inc.c", 0x001076d0, 46208, 0x00007a20, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_ru, "textures/segment2/segment2.07A30.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_ru, "textures/segment2/segment2.07A30.ia1.inc.c", 0x001076d0, 46208, 0x00007a30, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_re, "textures/segment2/segment2.07A40.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_re, "textures/segment2/segment2.07A40.ia1.inc.c", 0x001076d0, 46208, 0x00007a40, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_ro, "textures/segment2/segment2.07A50.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_ro, "textures/segment2/segment2.07A50.ia1.inc.c", 0x001076d0, 46208, 0x00007a50, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_wa, "textures/segment2/segment2.07A60.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_wa, "textures/segment2/segment2.07A60.ia1.inc.c", 0x001076d0, 46208, 0x00007a60, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_n, "textures/segment2/segment2.07A70.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_n, "textures/segment2/segment2.07A70.ia1.inc.c", 0x001076d0, 46208, 0x00007a70, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_small_e, "textures/segment2/segment2.07A80.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_small_e, "textures/segment2/segment2.07A80.ia1.inc.c", 0x001076d0, 46208, 0x00007a80, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_small_tsu, "textures/segment2/segment2.07A90.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_small_tsu, "textures/segment2/segment2.07A90.ia1.inc.c", 0x001076d0, 46208, 0x00007a90, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_small_ya, "textures/segment2/segment2.07AA0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_small_ya, "textures/segment2/segment2.07AA0.ia1.inc.c", 0x001076d0, 46208, 0x00007aa0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_small_yu, "textures/segment2/segment2.07AB0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_small_yu, "textures/segment2/segment2.07AB0.ia1.inc.c", 0x001076d0, 46208, 0x00007ab0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_small_yo, "textures/segment2/segment2.07AC0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_small_yo, "textures/segment2/segment2.07AC0.ia1.inc.c", 0x001076d0, 46208, 0x00007ac0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_small_a, "textures/segment2/segment2.07AD0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_small_a, "textures/segment2/segment2.07AD0.ia1.inc.c", 0x001076d0, 46208, 0x00007ad0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_small_i, "textures/segment2/segment2.07AE0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_small_i, "textures/segment2/segment2.07AE0.ia1.inc.c", 0x001076d0, 46208, 0x00007ae0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_small_u, "textures/segment2/segment2.07AF0.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_small_u, "textures/segment2/segment2.07AF0.ia1.inc.c", 0x001076d0, 46208, 0x00007af0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_small_o, "textures/segment2/segment2.07B00.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_katakana_small_o, "textures/segment2/segment2.07B00.ia1.inc.c", 0x001076d0, 46208, 0x00007b00, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_double_quotation_open, "textures/segment2/segment2.07B10.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_double_quotation_open, "textures/segment2/segment2.07B10.ia1.inc.c", 0x001076d0, 46208, 0x00007b10, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_double_quotation_close, "textures/segment2/segment2.07B20.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_double_quotation_close, "textures/segment2/segment2.07B20.ia1.inc.c", 0x001076d0, 46208, 0x00007b20, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_wave_dash, "textures/segment2/segment2.07B30.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_wave_dash, "textures/segment2/segment2.07B30.ia1.inc.c", 0x001076d0, 46208, 0x00007b30, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_ellipsis, "textures/segment2/segment2.07B40.ia1.inc.c", 0x0, 0, 0x0, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_jp_ellipsis, "textures/segment2/segment2.07B40.ia1.inc.c", 0x001076d0, 46208, 0x00007b40, 16);
 
 // EU Small Font
 #elif defined(VERSION_EU)
@@ -714,9 +714,9 @@ ROM_ASSET_LOAD_TEXTURE(texture_font_char_eu_double_quote_open, "textures/segment
 
 ROM_ASSET_LOAD_TEXTURE(texture_font_char_eu_double_quote_close, "textures/segment2/font_graphics.06400.ia1.inc.c", 0x0, 0, 0x0, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_eu_colon, "textures/segment2/font_graphics.06410.ia1.inc.c", 0x00188440, 199722, 0x00014676, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_eu_colon, "textures/segment2/font_graphics.06410.ia1.inc.c", 0x00186810, 199664, 0x00014676, 16);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_EU_slash, "textures/segment2/font_graphics.06420.ia1.inc.c", 0x001c4230, 80474, 0x00020b5b, 16);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_EU_slash, "textures/segment2/font_graphics.06420.ia1.inc.c", 0x001c2580, 80480, 0x00020b5b, 16);
 
 ROM_ASSET_LOAD_TEXTURE(texture_font_char_eu_button_A, "textures/segment2/font_graphics.06430.ia1.inc.c", 0x0, 0, 0x0, 16);
 
@@ -754,200 +754,200 @@ ROM_ASSET_LOAD_TEXTURE(texture_font_char_eu_eszeet, "textures/segment2/font_grap
 
 // US Small Font
 #else
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_0, "textures/segment2/font_graphics.05900.ia4.inc.c", 0x00108a40, 48390, 0x00005900, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_0, "textures/segment2/font_graphics.05900.ia4.inc.c", 0x001076d0, 46208, 0x00005900, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_1, "textures/segment2/font_graphics.05940.ia4.inc.c", 0x00108a40, 48390, 0x00005940, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_1, "textures/segment2/font_graphics.05940.ia4.inc.c", 0x001076d0, 46208, 0x00005940, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_2, "textures/segment2/font_graphics.05980.ia4.inc.c", 0x00108a40, 48390, 0x00005980, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_2, "textures/segment2/font_graphics.05980.ia4.inc.c", 0x001076d0, 46208, 0x00005980, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_3, "textures/segment2/font_graphics.059C0.ia4.inc.c", 0x00108a40, 48390, 0x000059c0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_3, "textures/segment2/font_graphics.059C0.ia4.inc.c", 0x001076d0, 46208, 0x000059c0, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_4, "textures/segment2/font_graphics.05A00.ia4.inc.c", 0x00108a40, 48390, 0x00005a00, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_4, "textures/segment2/font_graphics.05A00.ia4.inc.c", 0x001076d0, 46208, 0x00005a00, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_5, "textures/segment2/font_graphics.05A40.ia4.inc.c", 0x00108a40, 48390, 0x00005a40, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_5, "textures/segment2/font_graphics.05A40.ia4.inc.c", 0x001076d0, 46208, 0x00005a40, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_6, "textures/segment2/font_graphics.05A80.ia4.inc.c", 0x00108a40, 48390, 0x00005a80, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_6, "textures/segment2/font_graphics.05A80.ia4.inc.c", 0x001076d0, 46208, 0x00005a80, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_7, "textures/segment2/font_graphics.05AC0.ia4.inc.c", 0x00108a40, 48390, 0x00005ac0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_7, "textures/segment2/font_graphics.05AC0.ia4.inc.c", 0x001076d0, 46208, 0x00005ac0, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_8, "textures/segment2/font_graphics.05B00.ia4.inc.c", 0x00108a40, 48390, 0x00005b00, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_8, "textures/segment2/font_graphics.05B00.ia4.inc.c", 0x001076d0, 46208, 0x00005b00, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_9, "textures/segment2/font_graphics.05B40.ia4.inc.c", 0x00108a40, 48390, 0x00005b40, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_9, "textures/segment2/font_graphics.05B40.ia4.inc.c", 0x001076d0, 46208, 0x00005b40, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_A, "textures/segment2/font_graphics.05B80.ia4.inc.c", 0x00108a40, 48390, 0x00005b80, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_A, "textures/segment2/font_graphics.05B80.ia4.inc.c", 0x001076d0, 46208, 0x00005b80, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_B, "textures/segment2/font_graphics.05BC0.ia4.inc.c", 0x00108a40, 48390, 0x00005bc0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_B, "textures/segment2/font_graphics.05BC0.ia4.inc.c", 0x001076d0, 46208, 0x00005bc0, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_C, "textures/segment2/font_graphics.05C00.ia4.inc.c", 0x00108a40, 48390, 0x00005c00, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_C, "textures/segment2/font_graphics.05C00.ia4.inc.c", 0x001076d0, 46208, 0x00005c00, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_D, "textures/segment2/font_graphics.05C40.ia4.inc.c", 0x00108a40, 48390, 0x00005c40, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_D, "textures/segment2/font_graphics.05C40.ia4.inc.c", 0x001076d0, 46208, 0x00005c40, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_E, "textures/segment2/font_graphics.05C80.ia4.inc.c", 0x00108a40, 48390, 0x00005c80, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_E, "textures/segment2/font_graphics.05C80.ia4.inc.c", 0x001076d0, 46208, 0x00005c80, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_F, "textures/segment2/font_graphics.05CC0.ia4.inc.c", 0x00108a40, 48390, 0x00005cc0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_F, "textures/segment2/font_graphics.05CC0.ia4.inc.c", 0x001076d0, 46208, 0x00005cc0, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_G, "textures/segment2/font_graphics.05D00.ia4.inc.c", 0x00108a40, 48390, 0x00005d00, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_G, "textures/segment2/font_graphics.05D00.ia4.inc.c", 0x001076d0, 46208, 0x00005d00, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_H, "textures/segment2/font_graphics.05D40.ia4.inc.c", 0x00108a40, 48390, 0x00005d40, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_H, "textures/segment2/font_graphics.05D40.ia4.inc.c", 0x001076d0, 46208, 0x00005d40, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_I, "textures/segment2/font_graphics.05D80.ia4.inc.c", 0x00108a40, 48390, 0x00005d80, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_I, "textures/segment2/font_graphics.05D80.ia4.inc.c", 0x001076d0, 46208, 0x00005d80, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_J, "textures/segment2/font_graphics.05DC0.ia4.inc.c", 0x00108a40, 48390, 0x00005dc0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_J, "textures/segment2/font_graphics.05DC0.ia4.inc.c", 0x001076d0, 46208, 0x00005dc0, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_K, "textures/segment2/font_graphics.05E00.ia4.inc.c", 0x00108a40, 48390, 0x00005e00, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_K, "textures/segment2/font_graphics.05E00.ia4.inc.c", 0x001076d0, 46208, 0x00005e00, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_L, "textures/segment2/font_graphics.05E40.ia4.inc.c", 0x00108a40, 48390, 0x00005e40, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_L, "textures/segment2/font_graphics.05E40.ia4.inc.c", 0x001076d0, 46208, 0x00005e40, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_M, "textures/segment2/font_graphics.05E80.ia4.inc.c", 0x00108a40, 48390, 0x00005e80, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_M, "textures/segment2/font_graphics.05E80.ia4.inc.c", 0x001076d0, 46208, 0x00005e80, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_N, "textures/segment2/font_graphics.05EC0.ia4.inc.c", 0x00108a40, 48390, 0x00005ec0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_N, "textures/segment2/font_graphics.05EC0.ia4.inc.c", 0x001076d0, 46208, 0x00005ec0, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_O, "textures/segment2/font_graphics.05F00.ia4.inc.c", 0x00108a40, 48390, 0x00005f00, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_O, "textures/segment2/font_graphics.05F00.ia4.inc.c", 0x001076d0, 46208, 0x00005f00, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_P, "textures/segment2/font_graphics.05F40.ia4.inc.c", 0x00108a40, 48390, 0x00005f40, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_P, "textures/segment2/font_graphics.05F40.ia4.inc.c", 0x001076d0, 46208, 0x00005f40, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_Q, "textures/segment2/font_graphics.05F80.ia4.inc.c", 0x00108a40, 48390, 0x00005f80, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_Q, "textures/segment2/font_graphics.05F80.ia4.inc.c", 0x001076d0, 46208, 0x00005f80, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_R, "textures/segment2/font_graphics.05FC0.ia4.inc.c", 0x00108a40, 48390, 0x00005fc0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_R, "textures/segment2/font_graphics.05FC0.ia4.inc.c", 0x001076d0, 46208, 0x00005fc0, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_S, "textures/segment2/font_graphics.06000.ia4.inc.c", 0x00108a40, 48390, 0x00006000, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_S, "textures/segment2/font_graphics.06000.ia4.inc.c", 0x001076d0, 46208, 0x00006000, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_T, "textures/segment2/font_graphics.06040.ia4.inc.c", 0x00108a40, 48390, 0x00006040, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_T, "textures/segment2/font_graphics.06040.ia4.inc.c", 0x001076d0, 46208, 0x00006040, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_U, "textures/segment2/font_graphics.06080.ia4.inc.c", 0x00108a40, 48390, 0x00006080, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_U, "textures/segment2/font_graphics.06080.ia4.inc.c", 0x001076d0, 46208, 0x00006080, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_V, "textures/segment2/font_graphics.060C0.ia4.inc.c", 0x00108a40, 48390, 0x000060c0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_V, "textures/segment2/font_graphics.060C0.ia4.inc.c", 0x001076d0, 46208, 0x000060c0, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_W, "textures/segment2/font_graphics.06100.ia4.inc.c", 0x00108a40, 48390, 0x00006100, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_W, "textures/segment2/font_graphics.06100.ia4.inc.c", 0x001076d0, 46208, 0x00006100, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_X, "textures/segment2/font_graphics.06140.ia4.inc.c", 0x00108a40, 48390, 0x00006140, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_X, "textures/segment2/font_graphics.06140.ia4.inc.c", 0x001076d0, 46208, 0x00006140, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_Y, "textures/segment2/font_graphics.06180.ia4.inc.c", 0x00108a40, 48390, 0x00006180, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_Y, "textures/segment2/font_graphics.06180.ia4.inc.c", 0x001076d0, 46208, 0x00006180, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_Z, "textures/segment2/font_graphics.061C0.ia4.inc.c", 0x00108a40, 48390, 0x000061c0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_Z, "textures/segment2/font_graphics.061C0.ia4.inc.c", 0x001076d0, 46208, 0x000061c0, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_a, "textures/segment2/font_graphics.06200.ia4.inc.c", 0x00108a40, 48390, 0x00006200, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_a, "textures/segment2/font_graphics.06200.ia4.inc.c", 0x001076d0, 46208, 0x00006200, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_b, "textures/segment2/font_graphics.06240.ia4.inc.c", 0x00108a40, 48390, 0x00006240, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_b, "textures/segment2/font_graphics.06240.ia4.inc.c", 0x001076d0, 46208, 0x00006240, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_c, "textures/segment2/font_graphics.06280.ia4.inc.c", 0x00108a40, 48390, 0x00006280, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_c, "textures/segment2/font_graphics.06280.ia4.inc.c", 0x001076d0, 46208, 0x00006280, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_d, "textures/segment2/font_graphics.062C0.ia4.inc.c", 0x00108a40, 48390, 0x000062c0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_d, "textures/segment2/font_graphics.062C0.ia4.inc.c", 0x001076d0, 46208, 0x000062c0, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_e, "textures/segment2/font_graphics.06300.ia4.inc.c", 0x00108a40, 48390, 0x00006300, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_e, "textures/segment2/font_graphics.06300.ia4.inc.c", 0x001076d0, 46208, 0x00006300, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_f, "textures/segment2/font_graphics.06340.ia4.inc.c", 0x00108a40, 48390, 0x00006340, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_f, "textures/segment2/font_graphics.06340.ia4.inc.c", 0x001076d0, 46208, 0x00006340, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_g, "textures/segment2/font_graphics.06380.ia4.inc.c", 0x00108a40, 48390, 0x00006380, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_g, "textures/segment2/font_graphics.06380.ia4.inc.c", 0x001076d0, 46208, 0x00006380, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_h, "textures/segment2/font_graphics.063C0.ia4.inc.c", 0x00108a40, 48390, 0x000063c0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_h, "textures/segment2/font_graphics.063C0.ia4.inc.c", 0x001076d0, 46208, 0x000063c0, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_i, "textures/segment2/font_graphics.06400.ia4.inc.c", 0x00108a40, 48390, 0x00006400, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_i, "textures/segment2/font_graphics.06400.ia4.inc.c", 0x001076d0, 46208, 0x00006400, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_j, "textures/segment2/font_graphics.06440.ia4.inc.c", 0x00108a40, 48390, 0x00006440, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_j, "textures/segment2/font_graphics.06440.ia4.inc.c", 0x001076d0, 46208, 0x00006440, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_k, "textures/segment2/font_graphics.06480.ia4.inc.c", 0x00108a40, 48390, 0x00006480, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_k, "textures/segment2/font_graphics.06480.ia4.inc.c", 0x001076d0, 46208, 0x00006480, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_l, "textures/segment2/font_graphics.064C0.ia4.inc.c", 0x00108a40, 48390, 0x000064c0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_l, "textures/segment2/font_graphics.064C0.ia4.inc.c", 0x001076d0, 46208, 0x000064c0, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_m, "textures/segment2/font_graphics.06500.ia4.inc.c", 0x00108a40, 48390, 0x00006500, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_m, "textures/segment2/font_graphics.06500.ia4.inc.c", 0x001076d0, 46208, 0x00006500, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_n, "textures/segment2/font_graphics.06540.ia4.inc.c", 0x00108a40, 48390, 0x00006540, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_n, "textures/segment2/font_graphics.06540.ia4.inc.c", 0x001076d0, 46208, 0x00006540, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_o, "textures/segment2/font_graphics.06580.ia4.inc.c", 0x00108a40, 48390, 0x00006580, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_o, "textures/segment2/font_graphics.06580.ia4.inc.c", 0x001076d0, 46208, 0x00006580, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_p, "textures/segment2/font_graphics.065C0.ia4.inc.c", 0x00108a40, 48390, 0x000065c0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_p, "textures/segment2/font_graphics.065C0.ia4.inc.c", 0x001076d0, 46208, 0x000065c0, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_q, "textures/segment2/font_graphics.06600.ia4.inc.c", 0x00108a40, 48390, 0x00006600, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_q, "textures/segment2/font_graphics.06600.ia4.inc.c", 0x001076d0, 46208, 0x00006600, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_r, "textures/segment2/font_graphics.06640.ia4.inc.c", 0x00108a40, 48390, 0x00006640, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_r, "textures/segment2/font_graphics.06640.ia4.inc.c", 0x001076d0, 46208, 0x00006640, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_s, "textures/segment2/font_graphics.06680.ia4.inc.c", 0x00108a40, 48390, 0x00006680, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_s, "textures/segment2/font_graphics.06680.ia4.inc.c", 0x001076d0, 46208, 0x00006680, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_t, "textures/segment2/font_graphics.066C0.ia4.inc.c", 0x00108a40, 48390, 0x000066c0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_t, "textures/segment2/font_graphics.066C0.ia4.inc.c", 0x001076d0, 46208, 0x000066c0, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_u, "textures/segment2/font_graphics.06700.ia4.inc.c", 0x00108a40, 48390, 0x00006700, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_u, "textures/segment2/font_graphics.06700.ia4.inc.c", 0x001076d0, 46208, 0x00006700, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_v, "textures/segment2/font_graphics.06740.ia4.inc.c", 0x00108a40, 48390, 0x00006740, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_v, "textures/segment2/font_graphics.06740.ia4.inc.c", 0x001076d0, 46208, 0x00006740, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_w, "textures/segment2/font_graphics.06780.ia4.inc.c", 0x00108a40, 48390, 0x00006780, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_w, "textures/segment2/font_graphics.06780.ia4.inc.c", 0x001076d0, 46208, 0x00006780, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_x, "textures/segment2/font_graphics.067C0.ia4.inc.c", 0x00108a40, 48390, 0x000067c0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_x, "textures/segment2/font_graphics.067C0.ia4.inc.c", 0x001076d0, 46208, 0x000067c0, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_y, "textures/segment2/font_graphics.06800.ia4.inc.c", 0x00108a40, 48390, 0x00006800, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_y, "textures/segment2/font_graphics.06800.ia4.inc.c", 0x001076d0, 46208, 0x00006800, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_z, "textures/segment2/font_graphics.06840.ia4.inc.c", 0x00108a40, 48390, 0x00006840, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_z, "textures/segment2/font_graphics.06840.ia4.inc.c", 0x001076d0, 46208, 0x00006840, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_left_right_arrow, "textures/segment2/font_graphics.06880.ia4.inc.c", 0x00108a40, 48390, 0x00006880, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_left_right_arrow, "textures/segment2/font_graphics.06880.ia4.inc.c", 0x001076d0, 46208, 0x00006880, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_exclamation, "textures/segment2/font_graphics.068C0.ia4.inc.c", 0x00108a40, 48390, 0x000068c0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_exclamation, "textures/segment2/font_graphics.068C0.ia4.inc.c", 0x001076d0, 46208, 0x000068c0, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_coin, "textures/segment2/font_graphics.06900.ia4.inc.c", 0x00108a40, 48390, 0x00006900, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_coin, "textures/segment2/font_graphics.06900.ia4.inc.c", 0x001076d0, 46208, 0x00006900, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_multiply, "textures/segment2/font_graphics.06940.ia4.inc.c", 0x00108a40, 48390, 0x00006940, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_multiply, "textures/segment2/font_graphics.06940.ia4.inc.c", 0x001076d0, 46208, 0x00006940, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_open_parentheses, "textures/segment2/font_graphics.06980.ia4.inc.c", 0x00108a40, 48390, 0x00006980, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_open_parentheses, "textures/segment2/font_graphics.06980.ia4.inc.c", 0x001076d0, 46208, 0x00006980, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_close_open_parentheses, "textures/segment2/font_graphics.069C0.ia4.inc.c", 0x00108a40, 48390, 0x000069c0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_close_open_parentheses, "textures/segment2/font_graphics.069C0.ia4.inc.c", 0x001076d0, 46208, 0x000069c0, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_close_parentheses, "textures/segment2/font_graphics.06A00.ia4.inc.c", 0x00108a40, 48390, 0x00006a00, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_close_parentheses, "textures/segment2/font_graphics.06A00.ia4.inc.c", 0x001076d0, 46208, 0x00006a00, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_tilde, "textures/segment2/font_graphics.06A40.ia4.inc.c", 0x00108a40, 48390, 0x00006a40, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_tilde, "textures/segment2/font_graphics.06A40.ia4.inc.c", 0x001076d0, 46208, 0x00006a40, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_period, "textures/segment2/font_graphics.06A80.ia4.inc.c", 0x00108a40, 48390, 0x00006a80, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_period, "textures/segment2/font_graphics.06A80.ia4.inc.c", 0x001076d0, 46208, 0x00006a80, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_percent, "textures/segment2/font_graphics.06AC0.ia4.inc.c", 0x00108a40, 48390, 0x00006ac0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_percent, "textures/segment2/font_graphics.06AC0.ia4.inc.c", 0x001076d0, 46208, 0x00006ac0, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_interpunct, "textures/segment2/font_graphics.06B00.ia4.inc.c", 0x00108a40, 48390, 0x00006b00, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_interpunct, "textures/segment2/font_graphics.06B00.ia4.inc.c", 0x001076d0, 46208, 0x00006b00, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_comma, "textures/segment2/font_graphics.06B40.ia4.inc.c", 0x00108a40, 48390, 0x00006b40, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_comma, "textures/segment2/font_graphics.06B40.ia4.inc.c", 0x001076d0, 46208, 0x00006b40, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_apostrophe, "textures/segment2/font_graphics.06B80.ia4.inc.c", 0x00108a40, 48390, 0x00006b80, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_apostrophe, "textures/segment2/font_graphics.06B80.ia4.inc.c", 0x001076d0, 46208, 0x00006b80, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_question, "textures/segment2/font_graphics.06BC0.ia4.inc.c", 0x00108a40, 48390, 0x00006bc0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_question, "textures/segment2/font_graphics.06BC0.ia4.inc.c", 0x001076d0, 46208, 0x00006bc0, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_star_filled, "textures/segment2/font_graphics.06C00.ia4.inc.c", 0x00108a40, 48390, 0x00006c00, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_star_filled, "textures/segment2/font_graphics.06C00.ia4.inc.c", 0x001076d0, 46208, 0x00006c00, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_star_hollow, "textures/segment2/font_graphics.06C40.ia4.inc.c", 0x00108a40, 48390, 0x00006c40, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_star_hollow, "textures/segment2/font_graphics.06C40.ia4.inc.c", 0x001076d0, 46208, 0x00006c40, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_double_quote_open, "textures/segment2/font_graphics.06C80.ia4.inc.c", 0x00108a40, 48390, 0x00006c80, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_double_quote_open, "textures/segment2/font_graphics.06C80.ia4.inc.c", 0x001076d0, 46208, 0x00006c80, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_double_quote_close, "textures/segment2/font_graphics.06CC0.ia4.inc.c", 0x00108a40, 48390, 0x00006cc0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_double_quote_close, "textures/segment2/font_graphics.06CC0.ia4.inc.c", 0x001076d0, 46208, 0x00006cc0, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_ellipsis, "textures/segment2/font_graphics.06D00.ia4.inc.c", 0x00108a40, 48390, 0x00006d00, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_ellipsis, "textures/segment2/font_graphics.06D00.ia4.inc.c", 0x001076d0, 46208, 0x00006d00, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_slash, "textures/segment2/font_graphics.06D40.ia4.inc.c", 0x00108a40, 48390, 0x00006d40, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_slash, "textures/segment2/font_graphics.06D40.ia4.inc.c", 0x001076d0, 46208, 0x00006d40, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_ampersand, "textures/segment2/font_graphics.06D80.ia4.inc.c", 0x00108a40, 48390, 0x00006d80, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_ampersand, "textures/segment2/font_graphics.06D80.ia4.inc.c", 0x001076d0, 46208, 0x00006d80, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_button_A, "textures/segment2/font_graphics.06DC0.ia4.inc.c", 0x00108a40, 48390, 0x00006dc0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_button_A, "textures/segment2/font_graphics.06DC0.ia4.inc.c", 0x001076d0, 46208, 0x00006dc0, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_button_B, "textures/segment2/font_graphics.06E00.ia4.inc.c", 0x00108a40, 48390, 0x00006e00, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_button_B, "textures/segment2/font_graphics.06E00.ia4.inc.c", 0x001076d0, 46208, 0x00006e00, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_button_C, "textures/segment2/font_graphics.06E40.ia4.inc.c", 0x00108a40, 48390, 0x00006e40, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_button_C, "textures/segment2/font_graphics.06E40.ia4.inc.c", 0x001076d0, 46208, 0x00006e40, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_button_Z, "textures/segment2/font_graphics.06E80.ia4.inc.c", 0x00108a40, 48390, 0x00006e80, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_button_Z, "textures/segment2/font_graphics.06E80.ia4.inc.c", 0x001076d0, 46208, 0x00006e80, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_button_R, "textures/segment2/font_graphics.06EC0.ia4.inc.c", 0x00108a40, 48390, 0x00006ec0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_button_R, "textures/segment2/font_graphics.06EC0.ia4.inc.c", 0x001076d0, 46208, 0x00006ec0, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_button_C_up, "textures/segment2/font_graphics.06F00.ia4.inc.c", 0x00108a40, 48390, 0x00006f00, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_button_C_up, "textures/segment2/font_graphics.06F00.ia4.inc.c", 0x001076d0, 46208, 0x00006f00, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_button_C_down, "textures/segment2/font_graphics.06F40.ia4.inc.c", 0x00108a40, 48390, 0x00006f40, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_button_C_down, "textures/segment2/font_graphics.06F40.ia4.inc.c", 0x001076d0, 46208, 0x00006f40, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_button_C_left, "textures/segment2/font_graphics.06F80.ia4.inc.c", 0x00108a40, 48390, 0x00006f80, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_button_C_left, "textures/segment2/font_graphics.06F80.ia4.inc.c", 0x001076d0, 46208, 0x00006f80, 64);
 
-ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_button_C_right, "textures/segment2/font_graphics.06FC0.ia4.inc.c", 0x00108a40, 48390, 0x00006fc0, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_font_char_us_button_C_right, "textures/segment2/font_graphics.06FC0.ia4.inc.c", 0x001076d0, 46208, 0x00006fc0, 64);
 #endif
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_camera, "textures/segment2/segment2.07B50.rgba16.inc.c", 0x00108a40, 48390, 0x00007000, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_camera, "textures/segment2/segment2.07B50.rgba16.inc.c", 0x001076d0, 46208, 0x00007b50, 512);
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_lakitu, "textures/segment2/segment2.07D50.rgba16.inc.c", 0x00108a40, 48390, 0x00007200, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_lakitu, "textures/segment2/segment2.07D50.rgba16.inc.c", 0x001076d0, 46208, 0x00007d50, 512);
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_no_camera, "textures/segment2/segment2.07F50.rgba16.inc.c", 0x00108a40, 48390, 0x00007400, 512);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_no_camera, "textures/segment2/segment2.07F50.rgba16.inc.c", 0x001076d0, 46208, 0x00007f50, 512);
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_arrow_up, "textures/segment2/segment2.08150.rgba16.inc.c", 0x00108a40, 48390, 0x00007600, 128);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_arrow_up, "textures/segment2/segment2.08150.rgba16.inc.c", 0x001076d0, 46208, 0x00008150, 128);
 
-ROM_ASSET_LOAD_TEXTURE(texture_hud_char_arrow_down, "textures/segment2/segment2.081D0.rgba16.inc.c", 0x00108a40, 48390, 0x00007680, 128);
+ROM_ASSET_LOAD_TEXTURE(texture_hud_char_arrow_down, "textures/segment2/segment2.081D0.rgba16.inc.c", 0x001076d0, 46208, 0x000081d0, 128);
 
 // TODO: move these out of the font
 extern ALIGNED8 const Texture texture_hud_char_luigi_head[];
@@ -1320,7 +1320,7 @@ const Gfx dl_rgba16_text_end[] = {
 };
 
 // 0x0200EDA8 - 0x0200EDE8
-ROM_ASSET_LOAD_VTX(vertex_text_bg_box, 0x00108a40, 48390, 0x00011c08, 64);
+ROM_ASSET_LOAD_VTX(vertex_text_bg_box, 0x001076d0, 46208, 0x0000eda8, 64);
 
 // 0x0200EDE8 - 0x0200EE28
 const Gfx dl_draw_text_bg_box[] = {
@@ -1343,7 +1343,7 @@ static const Vtx vertex_ia8_char[] = {
     {{{     0,     16,      0}, 0, {     0,      0}, {0xff, 0xff, 0xff, 0xff}}},
 };
 #else
-ROM_ASSET_LOAD_VTX(vertex_ia8_char, 0x00108a40, 48390, 0x00011c88, 64);
+ROM_ASSET_LOAD_VTX(vertex_ia8_char, 0x001076d0, 46208, 0x0000ee28, 64);
 #endif
 // !EU
 #endif
@@ -1445,7 +1445,7 @@ const Gfx dl_ia_text_end[] = {
 #endif
 
 // 0x0200EF30 - 0x0200EF60
-ROM_ASSET_LOAD_VTX(vertex_triangle, 0x00108a40, 48390, 0x00011d90, 48);
+ROM_ASSET_LOAD_VTX(vertex_triangle, 0x001076d0, 46208, 0x0000ef30, 48);
 
 // 0x0200EF60 - 0x0200EFB0
 const Gfx dl_draw_triangle[] = {
@@ -1462,7 +1462,7 @@ const Gfx dl_draw_triangle[] = {
 };
 
 // 0x0200EFB0 - 0x0200EFF0
-ROM_ASSET_LOAD_VTX(vertex_billboard_num, 0x00108a40, 48390, 0x00011e10, 64);
+ROM_ASSET_LOAD_VTX(vertex_billboard_num, 0x001076d0, 46208, 0x0000efb0, 64);
 
 // 0x0200EFF0 - 0x0200F038
 const Gfx dl_billboard_num_begin[] = {
@@ -1691,27 +1691,27 @@ define_dl_billboard_num3(xx7, 7, 5);
 define_dl_billboard_num3(xx8, 8, 5);
 define_dl_billboard_num3(xx9, 9, 5);
 
-ROM_ASSET_LOAD_TEXTURE(texture_shadow_quarter_circle, "textures/segment2/shadow_quarter_circle.ia8.inc.c", 0x00108a40, 48390, 0x000120b8, 256);
+ROM_ASSET_LOAD_TEXTURE(texture_shadow_quarter_circle, "textures/segment2/shadow_quarter_circle.ia8.inc.c", 0x001076d0, 46208, 0x0000f258, 256);
 
-ROM_ASSET_LOAD_TEXTURE(texture_shadow_quarter_square, "textures/segment2/shadow_quarter_square.ia8.inc.c", 0x00108a40, 48390, 0x000121b8, 256);
+ROM_ASSET_LOAD_TEXTURE(texture_shadow_quarter_square, "textures/segment2/shadow_quarter_square.ia8.inc.c", 0x001076d0, 46208, 0x0000f358, 256);
 
-ROM_ASSET_LOAD_TEXTURE(texture_transition_star_half, "textures/segment2/segment2.0F458.ia8.inc.c", 0x00108a40, 48390, 0x000122b8, 2048);
+ROM_ASSET_LOAD_TEXTURE(texture_transition_star_half, "textures/segment2/segment2.0F458.ia8.inc.c", 0x001076d0, 46208, 0x0000f458, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(texture_transition_circle_half, "textures/segment2/segment2.0FC58.ia8.inc.c", 0x00108a40, 48390, 0x00012ab8, 2048);
+ROM_ASSET_LOAD_TEXTURE(texture_transition_circle_half, "textures/segment2/segment2.0FC58.ia8.inc.c", 0x001076d0, 46208, 0x0000fc58, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(texture_transition_mario, "textures/segment2/segment2.10458.ia8.inc.c", 0x00108a40, 48390, 0x000132b8, 4096);
+ROM_ASSET_LOAD_TEXTURE(texture_transition_mario, "textures/segment2/segment2.10458.ia8.inc.c", 0x001076d0, 46208, 0x00010458, 4096);
 
-ROM_ASSET_LOAD_TEXTURE(texture_transition_bowser_half, "textures/segment2/segment2.11458.ia8.inc.c", 0x00108a40, 48390, 0x000142b8, 2048);
+ROM_ASSET_LOAD_TEXTURE(texture_transition_bowser_half, "textures/segment2/segment2.11458.ia8.inc.c", 0x001076d0, 46208, 0x00011458, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(texture_waterbox_water, "textures/segment2/segment2.11C58.rgba16.inc.c", 0x00108a40, 48390, 0x00014ab8, 2048);
+ROM_ASSET_LOAD_TEXTURE(texture_waterbox_water, "textures/segment2/segment2.11C58.rgba16.inc.c", 0x001076d0, 46208, 0x00011c58, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(texture_waterbox_jrb_water, "textures/segment2/segment2.12458.rgba16.inc.c", 0x00108a40, 48390, 0x000152b8, 2048);
+ROM_ASSET_LOAD_TEXTURE(texture_waterbox_jrb_water, "textures/segment2/segment2.12458.rgba16.inc.c", 0x001076d0, 46208, 0x00012458, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(texture_waterbox_unknown_water, "textures/segment2/segment2.12C58.rgba16.inc.c", 0x00108a40, 48390, 0x00015ab8, 2048);
+ROM_ASSET_LOAD_TEXTURE(texture_waterbox_unknown_water, "textures/segment2/segment2.12C58.rgba16.inc.c", 0x001076d0, 46208, 0x00012c58, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(texture_waterbox_mist, "textures/segment2/segment2.13458.ia16.inc.c", 0x00108a40, 48390, 0x000162b8, 2048);
+ROM_ASSET_LOAD_TEXTURE(texture_waterbox_mist, "textures/segment2/segment2.13458.ia16.inc.c", 0x001076d0, 46208, 0x00013458, 2048);
 
-ROM_ASSET_LOAD_TEXTURE(texture_waterbox_lava, "textures/segment2/segment2.13C58.rgba16.inc.c", 0x00108a40, 48390, 0x00016ab8, 2048);
+ROM_ASSET_LOAD_TEXTURE(texture_waterbox_lava, "textures/segment2/segment2.13C58.rgba16.inc.c", 0x001076d0, 46208, 0x00013c58, 2048);
 
 // 0x02014470 - 0x020144B0
 static const Mtx matrix_identity = {
@@ -1886,7 +1886,7 @@ const Gfx dl_waterbox_end[] = {
 };
 
 // 0x02014838 - 0x02014878
-ROM_ASSET_LOAD_TEXTURE(texture_ia8_up_arrow, "textures/segment2/segment2.14838.ia8.inc.c", 0x00108a40, 48390, 0x00017698, 64);
+ROM_ASSET_LOAD_TEXTURE(texture_ia8_up_arrow, "textures/segment2/segment2.14838.ia8.inc.c", 0x001076d0, 46208, 0x00014838, 64);
 
 // 0x02014878 - 0x020148B0
 const Gfx dl_ia8_up_arrow_begin[] = {

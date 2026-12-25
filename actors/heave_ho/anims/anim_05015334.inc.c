@@ -1,9 +1,9 @@
 #include "pc/rom_assets.h"
 // 0x05015130
-ROM_ASSET_LOAD_ANIM(heave_ho_seg5_animvalue_05015130, 0x0012a7e0, 32879, 0x00015130, 312);
+ROM_ASSET_LOAD_ANIM(heave_ho_seg5_animvalue_05015130, 0x00128be0, 32880, 0x00015130, 312);
 
 // 0x05015268
-ROM_ASSET_LOAD_ANIM(heave_ho_seg5_animindex_05015268, 0x0012a7e0, 32879, 0x00015268, 204);
+ROM_ASSET_LOAD_ANIM(heave_ho_seg5_animindex_05015268, 0x00128be0, 32880, 0x00015268, 204);
 
 // 0x05015334
 static const struct Animation heave_ho_seg5_anim_05015334 = {

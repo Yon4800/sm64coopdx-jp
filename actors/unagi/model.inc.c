@@ -50,28 +50,28 @@ UNUSED static const Lights1 unagi_lights_unused8 = gdSPDefLights1(
 );
 
 // 0x0500AF20
-ROM_ASSET_LOAD_TEXTURE(unagi_seg5_texture_0500AF20, "actors/unagi/unagi_body.rgba16.inc.c", 0x0013b910, 41727, 0x0000af20, 2048);
+ROM_ASSET_LOAD_TEXTURE(unagi_seg5_texture_0500AF20, "actors/unagi/unagi_body.rgba16.inc.c", 0x00139d10, 41728, 0x0000af20, 2048);
 
 // 0x0500B720
-ROM_ASSET_LOAD_TEXTURE(unagi_seg5_texture_0500B720, "actors/unagi/unagi_eye.rgba16.inc.c", 0x0013b910, 41727, 0x0000b720, 512);
+ROM_ASSET_LOAD_TEXTURE(unagi_seg5_texture_0500B720, "actors/unagi/unagi_eye.rgba16.inc.c", 0x00139d10, 41728, 0x0000b720, 512);
 
 // 0x0500B920
-ROM_ASSET_LOAD_TEXTURE(unagi_seg5_texture_0500B920, "actors/unagi/unagi_head_base.rgba16.inc.c", 0x0013b910, 41727, 0x0000b920, 2048);
+ROM_ASSET_LOAD_TEXTURE(unagi_seg5_texture_0500B920, "actors/unagi/unagi_head_base.rgba16.inc.c", 0x00139d10, 41728, 0x0000b920, 2048);
 
 // 0x0500C120
-ROM_ASSET_LOAD_TEXTURE(unagi_seg5_texture_0500C120, "actors/unagi/unagi_tooth.rgba16.inc.c", 0x0013b910, 41727, 0x0000c120, 512);
+ROM_ASSET_LOAD_TEXTURE(unagi_seg5_texture_0500C120, "actors/unagi/unagi_tooth.rgba16.inc.c", 0x00139d10, 41728, 0x0000c120, 512);
 
 // 0x0500C320
-ROM_ASSET_LOAD_TEXTURE(unagi_seg5_texture_0500C320, "actors/unagi/unagi_mouth.rgba16.inc.c", 0x0013b910, 41727, 0x0000c320, 128);
+ROM_ASSET_LOAD_TEXTURE(unagi_seg5_texture_0500C320, "actors/unagi/unagi_mouth.rgba16.inc.c", 0x00139d10, 41728, 0x0000c320, 128);
 
 // 0x0500C3A0
-ROM_ASSET_LOAD_TEXTURE(unagi_seg5_texture_0500C3A0, "actors/unagi/unagi_tail.rgba16.inc.c", 0x0013b910, 41727, 0x0000c3a0, 2048);
+ROM_ASSET_LOAD_TEXTURE(unagi_seg5_texture_0500C3A0, "actors/unagi/unagi_tail.rgba16.inc.c", 0x00139d10, 41728, 0x0000c3a0, 2048);
 
 // 0x0500CBA0
-ROM_ASSET_LOAD_VTX(unagi_seg5_vertex_0500CBA0, 0x0013b910, 41727, 0x0000cba0, 112);
+ROM_ASSET_LOAD_VTX(unagi_seg5_vertex_0500CBA0, 0x00139d10, 41728, 0x0000cba0, 112);
 
 // 0x0500CC10
-ROM_ASSET_LOAD_VTX(unagi_seg5_vertex_0500CC10, 0x0013b910, 41727, 0x0000cc10, 208);
+ROM_ASSET_LOAD_VTX(unagi_seg5_vertex_0500CC10, 0x00139d10, 41728, 0x0000cc10, 208);
 
 // 0x0500CCE0 - 0x0500CD30
 const Gfx unagi_seg5_dl_0500CCE0[] = {
@@ -134,10 +134,10 @@ const Gfx unagi_seg5_dl_0500CDD0[] = {
 };
 
 // 0x0500CEA8
-ROM_ASSET_LOAD_VTX(unagi_seg5_vertex_0500CEA8, 0x0013b910, 41727, 0x0000cea8, 176);
+ROM_ASSET_LOAD_VTX(unagi_seg5_vertex_0500CEA8, 0x00139d10, 41728, 0x0000cea8, 176);
 
 // 0x0500CF58
-ROM_ASSET_LOAD_VTX(unagi_seg5_vertex_0500CF58, 0x0013b910, 41727, 0x0000cf58, 48);
+ROM_ASSET_LOAD_VTX(unagi_seg5_vertex_0500CF58, 0x00139d10, 41728, 0x0000cf58, 48);
 
 // 0x0500CF88 - 0x0500D038
 const Gfx unagi_seg5_dl_0500CF88[] = {
@@ -195,7 +195,7 @@ const Gfx unagi_seg5_dl_0500D050[] = {
 };
 
 // 0x0500D120
-ROM_ASSET_LOAD_VTX(unagi_seg5_vertex_0500D120, 0x0013b910, 41727, 0x0000d120, 160);
+ROM_ASSET_LOAD_VTX(unagi_seg5_vertex_0500D120, 0x00139d10, 41728, 0x0000d120, 160);
 
 // 0x0500D1C0 - 0x0500D268
 const Gfx unagi_seg5_dl_0500D1C0[] = {
@@ -242,7 +242,7 @@ const Gfx unagi_seg5_dl_0500D268[] = {
 };
 
 // 0x0500D320
-ROM_ASSET_LOAD_VTX(unagi_seg5_vertex_0500D320, 0x0013b910, 41727, 0x0000d320, 160);
+ROM_ASSET_LOAD_VTX(unagi_seg5_vertex_0500D320, 0x00139d10, 41728, 0x0000d320, 160);
 
 // 0x0500D3C0 - 0x0500D468
 const Gfx unagi_seg5_dl_0500D3C0[] = {
@@ -289,7 +289,7 @@ const Gfx unagi_seg5_dl_0500D468[] = {
 };
 
 // 0x0500D520
-ROM_ASSET_LOAD_VTX(unagi_seg5_vertex_0500D520, 0x0013b910, 41727, 0x0000d520, 160);
+ROM_ASSET_LOAD_VTX(unagi_seg5_vertex_0500D520, 0x00139d10, 41728, 0x0000d520, 160);
 
 // 0x0500D5C0 - 0x0500D668
 const Gfx unagi_seg5_dl_0500D5C0[] = {
@@ -336,7 +336,7 @@ const Gfx unagi_seg5_dl_0500D668[] = {
 };
 
 // 0x0500D720
-ROM_ASSET_LOAD_VTX(unagi_seg5_vertex_0500D720, 0x0013b910, 41727, 0x0000d720, 128);
+ROM_ASSET_LOAD_VTX(unagi_seg5_vertex_0500D720, 0x00139d10, 41728, 0x0000d720, 128);
 
 // 0x0500D7A0 - 0x0500D828
 const Gfx unagi_seg5_dl_0500D7A0[] = {
@@ -381,13 +381,13 @@ const Gfx unagi_seg5_dl_0500D828[] = {
 };
 
 // 0x0500D8E0
-ROM_ASSET_LOAD_VTX(unagi_seg5_vertex_0500D8E0, 0x0013b910, 41727, 0x0000d8e0, 160);
+ROM_ASSET_LOAD_VTX(unagi_seg5_vertex_0500D8E0, 0x00139d10, 41728, 0x0000d8e0, 160);
 
 // 0x0500D980
-ROM_ASSET_LOAD_VTX(unagi_seg5_vertex_0500D980, 0x0013b910, 41727, 0x0000d980, 240);
+ROM_ASSET_LOAD_VTX(unagi_seg5_vertex_0500D980, 0x00139d10, 41728, 0x0000d980, 240);
 
 // 0x0500DA70
-ROM_ASSET_LOAD_VTX(unagi_seg5_vertex_0500DA70, 0x0013b910, 41727, 0x0000da70, 240);
+ROM_ASSET_LOAD_VTX(unagi_seg5_vertex_0500DA70, 0x00139d10, 41728, 0x0000da70, 240);
 
 // 0x0500DB60 - 0x0500DBC0
 const Gfx unagi_seg5_dl_0500DB60[] = {
@@ -462,7 +462,7 @@ const Gfx unagi_seg5_dl_0500DD08[] = {
 };
 
 // 0x0500DDE0
-ROM_ASSET_LOAD_VTX(unagi_seg5_vertex_0500DDE0, 0x0013b910, 41727, 0x0000dde0, 144);
+ROM_ASSET_LOAD_VTX(unagi_seg5_vertex_0500DDE0, 0x00139d10, 41728, 0x0000dde0, 144);
 
 // 0x0500DE70 - 0x0500DEB8
 const Gfx unagi_seg5_dl_0500DE70[] = {
@@ -503,7 +503,7 @@ const Gfx unagi_seg5_dl_0500DEB8[] = {
 };
 
 // 0x0500DF70
-ROM_ASSET_LOAD_VTX(unagi_seg5_vertex_0500DF70, 0x0013b910, 41727, 0x0000df70, 192);
+ROM_ASSET_LOAD_VTX(unagi_seg5_vertex_0500DF70, 0x00139d10, 41728, 0x0000df70, 192);
 
 // 0x0500E030 - 0x0500E088
 const Gfx unagi_seg5_dl_0500E030[] = {
@@ -545,7 +545,7 @@ const Gfx unagi_seg5_dl_0500E088[] = {
 };
 
 // 0x0500E140
-ROM_ASSET_LOAD_VTX(unagi_seg5_vertex_0500E140, 0x0013b910, 41727, 0x0000e140, 192);
+ROM_ASSET_LOAD_VTX(unagi_seg5_vertex_0500E140, 0x00139d10, 41728, 0x0000e140, 192);
 
 // 0x0500E200 - 0x0500E258
 const Gfx unagi_seg5_dl_0500E200[] = {

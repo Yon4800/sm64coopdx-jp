@@ -1,9 +1,9 @@
 #include "pc/rom_assets.h"
-ROM_ASSET_LOAD_VTX(dl_castle_aquarium_light_vertex_group_1, 0x00396340, 232834, 0x00037e38, 256);
+ROM_ASSET_LOAD_VTX(dl_castle_aquarium_light_vertex_group_1, 0x003948d0, 231536, 0x00037e38, 256);
 
-ROM_ASSET_LOAD_VTX(dl_castle_aquarium_light_vertex_group_2, 0x00396340, 232834, 0x00037f38, 256);
+ROM_ASSET_LOAD_VTX(dl_castle_aquarium_light_vertex_group_2, 0x003948d0, 231536, 0x00037f38, 256);
 
-ROM_ASSET_LOAD_VTX(dl_castle_aquarium_light_vertex_group_3, 0x00396340, 232834, 0x00038038, 208);
+ROM_ASSET_LOAD_VTX(dl_castle_aquarium_light_vertex_group_3, 0x003948d0, 231536, 0x00038038, 208);
 
 static const Gfx dl_castle_aquarium_light_model[] = {
     gsDPSetTextureImage(G_IM_FMT_IA, G_IM_SIZ_16b, 1, texture_castle_light),

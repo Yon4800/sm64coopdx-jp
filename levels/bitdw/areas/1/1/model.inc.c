@@ -1,6 +1,6 @@
 #include "pc/rom_assets.h"
 // 0x07002000 - 0x07002080
-ROM_ASSET_LOAD_VTX(bitdw_seg7_vertex_07002000, 0x00454e00, 29021, 0x00002000, 128);
+ROM_ASSET_LOAD_VTX(bitdw_seg7_vertex_07002000, 0x00452d40, 29024, 0x00002000, 128);
 
 // 0x07002080 - 0x070020C8
 static const Gfx bitdw_seg7_dl_07002080[] = {

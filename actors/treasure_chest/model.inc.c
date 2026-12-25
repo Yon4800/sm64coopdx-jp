@@ -8,40 +8,40 @@ static const Lights1 treasure_chest_seg6_lights_06013F90 = gdSPDefLights1(
 );
 
 // 0x06013FA8
-ROM_ASSET_LOAD_TEXTURE(treasure_chest_seg6_texture_06013FA8, "actors/treasure_chest/treasure_chest_lock.rgba16.inc.c", 0x001b9cc0, 41188, 0x00013fa8, 2048);
+ROM_ASSET_LOAD_TEXTURE(treasure_chest_seg6_texture_06013FA8, "actors/treasure_chest/treasure_chest_lock.rgba16.inc.c", 0x001b8010, 41200, 0x00013fa8, 2048);
 
 // 0x060147A8
-ROM_ASSET_LOAD_TEXTURE(treasure_chest_seg6_texture_060147A8, "actors/treasure_chest/treasure_chest_side.rgba16.inc.c", 0x001b9cc0, 41188, 0x000147a8, 2048);
+ROM_ASSET_LOAD_TEXTURE(treasure_chest_seg6_texture_060147A8, "actors/treasure_chest/treasure_chest_side.rgba16.inc.c", 0x001b8010, 41200, 0x000147a8, 2048);
 
 // 0x06014FA8
-ROM_ASSET_LOAD_TEXTURE(treasure_chest_seg6_texture_06014FA8, "actors/treasure_chest/treasure_chest_lock_top.rgba16.inc.c", 0x001b9cc0, 41188, 0x00014fa8, 2048);
+ROM_ASSET_LOAD_TEXTURE(treasure_chest_seg6_texture_06014FA8, "actors/treasure_chest/treasure_chest_lock_top.rgba16.inc.c", 0x001b8010, 41200, 0x00014fa8, 2048);
 
 // 0x060157A8
-ROM_ASSET_LOAD_TEXTURE(treasure_chest_seg6_texture_060157A8, "actors/treasure_chest/treasure_chest_front.rgba16.inc.c", 0x001b9cc0, 41188, 0x000157a8, 4096);
+ROM_ASSET_LOAD_TEXTURE(treasure_chest_seg6_texture_060157A8, "actors/treasure_chest/treasure_chest_front.rgba16.inc.c", 0x001b8010, 41200, 0x000157a8, 4096);
 
 // 0x060167A8
-ROM_ASSET_LOAD_VTX(treasure_chest_seg6_vertex_060167A8, 0x001b9cc0, 41188, 0x000167a8, 64);
+ROM_ASSET_LOAD_VTX(treasure_chest_seg6_vertex_060167A8, 0x001b8010, 41200, 0x000167a8, 64);
 
 // 0x060167E8
-ROM_ASSET_LOAD_VTX(treasure_chest_seg6_vertex_060167E8, 0x001b9cc0, 41188, 0x000167e8, 256);
+ROM_ASSET_LOAD_VTX(treasure_chest_seg6_vertex_060167E8, 0x001b8010, 41200, 0x000167e8, 256);
 
 // 0x060168E8
-ROM_ASSET_LOAD_VTX(treasure_chest_seg6_vertex_060168E8, 0x001b9cc0, 41188, 0x000168e8, 48);
+ROM_ASSET_LOAD_VTX(treasure_chest_seg6_vertex_060168E8, 0x001b8010, 41200, 0x000168e8, 48);
 
 // 0x06016918
-ROM_ASSET_LOAD_VTX(treasure_chest_seg6_vertex_06016918, 0x001b9cc0, 41188, 0x00016918, 240);
+ROM_ASSET_LOAD_VTX(treasure_chest_seg6_vertex_06016918, 0x001b8010, 41200, 0x00016918, 240);
 
 // 0x06016A08
-ROM_ASSET_LOAD_VTX(treasure_chest_seg6_vertex_06016A08, 0x001b9cc0, 41188, 0x00016a08, 240);
+ROM_ASSET_LOAD_VTX(treasure_chest_seg6_vertex_06016A08, 0x001b8010, 41200, 0x00016a08, 240);
 
 // 0x06016AF8
-ROM_ASSET_LOAD_VTX(treasure_chest_seg6_vertex_06016AF8, 0x001b9cc0, 41188, 0x00016af8, 128);
+ROM_ASSET_LOAD_VTX(treasure_chest_seg6_vertex_06016AF8, 0x001b8010, 41200, 0x00016af8, 128);
 
 // 0x06016B78
-ROM_ASSET_LOAD_VTX(treasure_chest_seg6_vertex_06016B78, 0x001b9cc0, 41188, 0x00016b78, 256);
+ROM_ASSET_LOAD_VTX(treasure_chest_seg6_vertex_06016B78, 0x001b8010, 41200, 0x00016b78, 256);
 
 // 0x06016C78
-ROM_ASSET_LOAD_VTX(treasure_chest_seg6_vertex_06016C78, 0x001b9cc0, 41188, 0x00016c78, 224);
+ROM_ASSET_LOAD_VTX(treasure_chest_seg6_vertex_06016C78, 0x001b8010, 41200, 0x00016c78, 224);
 
 // 0x06016D58 - 0x06016DA0
 const Gfx treasure_chest_seg6_dl_06016D58[] = {
@@ -134,28 +134,28 @@ const Gfx treasure_chest_seg6_dl_06016F90[] = {
 };
 
 // 0x06017030
-ROM_ASSET_LOAD_VTX(treasure_chest_seg6_vertex_06017030, 0x001b9cc0, 41188, 0x00017030, 224);
+ROM_ASSET_LOAD_VTX(treasure_chest_seg6_vertex_06017030, 0x001b8010, 41200, 0x00017030, 224);
 
 // 0x06017110
-ROM_ASSET_LOAD_VTX(treasure_chest_seg6_vertex_06017110, 0x001b9cc0, 41188, 0x00017110, 240);
+ROM_ASSET_LOAD_VTX(treasure_chest_seg6_vertex_06017110, 0x001b8010, 41200, 0x00017110, 240);
 
 // 0x06017200
-ROM_ASSET_LOAD_VTX(treasure_chest_seg6_vertex_06017200, 0x001b9cc0, 41188, 0x00017200, 240);
+ROM_ASSET_LOAD_VTX(treasure_chest_seg6_vertex_06017200, 0x001b8010, 41200, 0x00017200, 240);
 
 // 0x060172F0
-ROM_ASSET_LOAD_VTX(treasure_chest_seg6_vertex_060172F0, 0x001b9cc0, 41188, 0x000172f0, 64);
+ROM_ASSET_LOAD_VTX(treasure_chest_seg6_vertex_060172F0, 0x001b8010, 41200, 0x000172f0, 64);
 
 // 0x06017330
-ROM_ASSET_LOAD_VTX(treasure_chest_seg6_vertex_06017330, 0x001b9cc0, 41188, 0x00017330, 240);
+ROM_ASSET_LOAD_VTX(treasure_chest_seg6_vertex_06017330, 0x001b8010, 41200, 0x00017330, 240);
 
 // 0x06017420
-ROM_ASSET_LOAD_VTX(treasure_chest_seg6_vertex_06017420, 0x001b9cc0, 41188, 0x00017420, 112);
+ROM_ASSET_LOAD_VTX(treasure_chest_seg6_vertex_06017420, 0x001b8010, 41200, 0x00017420, 112);
 
 // 0x06017490
-ROM_ASSET_LOAD_VTX(treasure_chest_seg6_vertex_06017490, 0x001b9cc0, 41188, 0x00017490, 256);
+ROM_ASSET_LOAD_VTX(treasure_chest_seg6_vertex_06017490, 0x001b8010, 41200, 0x00017490, 256);
 
 // 0x06017590
-ROM_ASSET_LOAD_VTX(treasure_chest_seg6_vertex_06017590, 0x001b9cc0, 41188, 0x00017590, 240);
+ROM_ASSET_LOAD_VTX(treasure_chest_seg6_vertex_06017590, 0x001b8010, 41200, 0x00017590, 240);
 
 // 0x06017680 - 0x06017790
 const Gfx treasure_chest_seg6_dl_06017680[] = {

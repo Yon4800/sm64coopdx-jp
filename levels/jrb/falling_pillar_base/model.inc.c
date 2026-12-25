@@ -6,7 +6,7 @@ static const Lights1 jrb_seg7_lights_0700AEF0 = gdSPDefLights1(
 );
 
 // 0x0700AF08 - 0x0700AF58
-ROM_ASSET_LOAD_VTX(jrb_seg7_vertex_0700AF08, 0x0041a760, 37817, 0x0000af08, 80);
+ROM_ASSET_LOAD_VTX(jrb_seg7_vertex_0700AF08, 0x004187c0, 37824, 0x0000af08, 80);
 
 // 0x0700AF58 - 0x0700AFB0
 static const Gfx jrb_seg7_dl_0700AF58[] = {

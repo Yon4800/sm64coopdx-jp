@@ -10,13 +10,13 @@ static const Lights1 book_seg5_lights_05002558 = gdSPDefLights1(
 );
 
 // 0x05002570
-ROM_ASSET_LOAD_TEXTURE(book_seg5_texture_05002570, "actors/book/book_cover.rgba16.inc.c", 0x00166c60, 26968, 0x00001060, 2048);
+ROM_ASSET_LOAD_TEXTURE(book_seg5_texture_05002570, "actors/book/book_cover.rgba16.inc.c", 0x00165060, 26976, 0x00001060, 2048);
 
 // 0x05002D70
-ROM_ASSET_LOAD_VTX(book_seg5_vertex_05002D70, 0x00166c60, 26968, 0x00002d70, 192);
+ROM_ASSET_LOAD_VTX(book_seg5_vertex_05002D70, 0x00165060, 26976, 0x00002d70, 192);
 
 // 0x05002E30
-ROM_ASSET_LOAD_VTX(book_seg5_vertex_05002E30, 0x00166c60, 26968, 0x00002e30, 192);
+ROM_ASSET_LOAD_VTX(book_seg5_vertex_05002E30, 0x00165060, 26976, 0x00002e30, 192);
 
 // 0x05002EF0 - 0x05002F58
 const Gfx book_seg5_dl_05002EF0[] = {

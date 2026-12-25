@@ -2,10 +2,10 @@
 // Leaves
 
 // 0x0301CBA0
-ROM_ASSET_LOAD_VTX(leaves_seg3_vertex_0301CBA0, 0x00201410, 96653, 0x0001cba0, 64);
+ROM_ASSET_LOAD_VTX(leaves_seg3_vertex_0301CBA0, 0x001ff740, 96656, 0x0001cba0, 64);
 
 // 0x0301CBE0
-ROM_ASSET_LOAD_TEXTURE(leaves_seg3_texture_0301CBE0, "actors/leaves/leaf.rgba16.inc.c", 0x00201410, 96653, 0x0001cbe0, 512);
+ROM_ASSET_LOAD_TEXTURE(leaves_seg3_texture_0301CBE0, "actors/leaves/leaf.rgba16.inc.c", 0x001ff740, 96656, 0x0001cbe0, 512);
 
 // 0x0301CDE0 - 0x0301CE70
 const Gfx leaves_seg3_dl_0301CDE0[] = {
