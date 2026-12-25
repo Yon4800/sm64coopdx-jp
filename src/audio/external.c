@@ -1576,6 +1576,11 @@ static void update_game_sound(void) {
                     }
                 }
 #ifdef VERSION_JP
+                else if (gSequencePlayers[SEQ_PLAYER_SFX].channels[channelIndex]->layers[0] == NULL) {
+                    update_background_music_after_sound(bank, soundIndex);
+                    sSoundBanks[bank][soundIndex].soundStatus = SOUND_STATUS_STOPPED;
+                    delete_sound_from_bank(bank, soundIndex);
+                }
                 // If the sound was marked for deletion (bits set to NO_SOUND), then stop playing it
                 // and delete it
                 else if (soundStatus == SOUND_STATUS_STOPPED) {
