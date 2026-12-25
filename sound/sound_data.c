@@ -2,7 +2,7 @@
 #include "pc/rom_assets.h"
 
 #define SAMPLES_SIZE 0x5b8200
-#define SEQUENCES_SIZE 0x1ca00
+#define SEQUENCES_SIZE 0x1d000
 
 unsigned char gSoundDataADSR[] = {
 #include "sound/sound_data.ctl.inc.c"
